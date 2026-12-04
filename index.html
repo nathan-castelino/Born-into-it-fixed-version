@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Born Into It, Part 2: Born here</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+:root{--rule:color-mix(in srgb,currentColor 24%,transparent)}
+body{margin:0;background:#08090C;color:#F3F4F6;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+*,*::before,*::after{box-sizing:border-box}
+h1,h2,h3,h4,p,figure,blockquote,ul,ol{margin:0}
+h1,h2,h3,h4{font-weight:inherit;text-wrap:balance}
+p,li,blockquote{text-wrap:pretty}
+button{font:inherit}
+::selection{background:#B31942;color:#FFFFFF}
+a{color:#FFFFFF;text-decoration-color:#B31942;text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:#FFFFFF;text-decoration-color:#FFFFFF}
+a:focus-visible,button:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+.t-paper a{color:#0C0E12;text-decoration-color:#B31942}
+.t-paper a:hover{color:#B31942}
+.t-paper a:focus-visible,.t-paper button:focus-visible{outline-color:#0A3161}
+.site{background:#08090C;overflow-x:clip}
+
+.sprog{position:fixed;top:0;left:0;right:0;z-index:60;height:5px;background:linear-gradient(90deg,#B31942 0 33.3%,#FFFFFF 33.3% 66.6%,#0A3161 66.6%);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+.util{background:#0A3161;color:#FFFFFF}
+.util-in{max-width:1240px;margin:0 auto;padding:7px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 18px;font-size:13px;font-weight:600;line-height:1.5}
+.util-r{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
+.util a{color:#FFFFFF;text-decoration-color:#FFFFFF}
+.hdr{position:sticky;top:0;z-index:50;background:#08090C;border-bottom:1px solid #1F2127}
+.hdr-in{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;min-height:72px}
+.logo{display:inline-flex;align-items:center;gap:12px;padding:12px 0;color:#FFFFFF;text-decoration:none;font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:34px;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.logo-m{display:flex;flex-direction:column;gap:3px;flex:none}
+.logo-m i{display:block;width:26px;height:6px;background:#B31942}
+.logo-m i:nth-child(2){background:#FFFFFF}
+.logo-m i:nth-child(3){background:#0A3161;box-shadow:0 0 0 1px #FFFFFF}
+.logo-p{padding:3px 7px 2px;background:#B31942;color:#FFFFFF;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-size:12px;font-weight:900;letter-spacing:.06em}
+.logo:hover{color:#FFFFFF}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-left:auto}
+.nl{padding:14px 0 10px;border-bottom:4px solid transparent;color:#C3C5CA;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.nl:hover{color:#FFFFFF;border-bottom-color:#B31942}
+.hcta{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;background:#FFFFFF;color:#08090C;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;transition:background-color .2s,color .2s}
+.hcta:hover{background:#B31942;color:#FFFFFF}
+
+.t-dark{background:#08090C;color:#F3F4F6}
+.t-paper{background:#FFFFFF;color:#0C0E12}
+.t-blue{background:#0A3161;color:#FFFFFF}
+.t-red{background:#B31942;color:#FFFFFF}
+.blk{padding:112px 0;scroll-margin-top:72px}
+.blk.tight{padding:72px 0}
+.in{width:100%;max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:30px}
+
+.disp{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;line-height:.9;letter-spacing:.008em;text-transform:uppercase}
+.h-xl{font-size:clamp(76px,12vw,196px)}
+.h-l{font-size:clamp(54px,6.8vw,108px)}
+.h-m{font-size:clamp(38px,4.4vw,62px)}
+.h-s{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(30px,2.8vw,40px);line-height:.98;letter-spacing:.01em;text-transform:uppercase}
+.lede{max-width:780px;font-size:clamp(20px,1.75vw,24px);font-weight:500;line-height:1.45;letter-spacing:-.006em}
+.body{max-width:760px;font-size:18.5px;line-height:1.62}
+.sbody{font-size:16px;line-height:1.6}
+.t-dark .lede,.t-dark .body{color:#E6E7EA}
+.t-paper .lede,.t-paper .body{color:#24262B}
+.src{font-size:13px;font-weight:500;line-height:1.5}
+.t-dark .src{color:#A9ABB1}.t-paper .src{color:#595C62}.t-blue .src,.t-red .src{color:#FFFFFF}
+.kick{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;padding:6px 10px 5px;background:#B31942;color:#FFFFFF;font-size:13px;font-weight:800;line-height:1.2;letter-spacing:.04em;text-transform:uppercase}
+.t-red .kick{background:#FFFFFF;color:#B31942}
+.t-blue .kick{background:#FFFFFF;color:#0A3161}
+.lbl{font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.05em;text-transform:uppercase}
+.t-dark .lbl{color:#A9ABB1}.t-paper .lbl{color:#595C62}.t-blue .lbl,.t-red .lbl{color:#FFFFFF}
+.mx{max-width:820px}
+mark{padding:0 .12em;background:#B31942;color:#FFFFFF}
+.ch-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:22px;line-height:1;letter-spacing:.06em;opacity:.85}
+
+.note{max-width:820px;display:flex;flex-direction:column;gap:8px;padding:18px 0 0;border-top:4px solid #FFFFFF}
+.note .lbl{color:#FFFFFF}
+.t-paper .note{border-top-color:#0A3161}.t-paper .note .lbl{color:#0A3161}
+.callout{max-width:900px;display:flex;flex-direction:column;gap:10px;padding:22px 26px 24px;background:#0A3161;color:#FFFFFF}
+.callout .h-s{color:#FFFFFF}
+.callout .body{color:#FFFFFF}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid currentColor;border-radius:0;background:transparent;color:inherit;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-size:14px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.btn:hover{background:#FFFFFF;border-color:#FFFFFF;color:#08090C}
+.b-fill{background:#B31942;border-color:#B31942;color:#FFFFFF}
+.t-blue .b-fill{background:#FFFFFF;border-color:#FFFFFF;color:#0A3161}
+.t-blue .b-fill:hover{background:#B31942;border-color:#B31942;color:#FFFFFF}
+.t-paper .btn:hover{background:#0C0E12;border-color:#0C0E12;color:#FFFFFF}
+.t-paper .b-fill:hover{background:#0A3161;border-color:#0A3161;color:#FFFFFF}
+.t-red .btn:hover{background:#FFFFFF;border-color:#FFFFFF;color:#B31942}
+.self{align-self:flex-start}
+
+.tg{display:flex;flex-wrap:wrap;gap:6px 26px;border-bottom:1px solid var(--rule)}
+.tgb{min-height:44px;padding:0 2px;border:0;border-bottom:4px solid transparent;background:none;color:inherit;font-size:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;opacity:.7;cursor:pointer;transition:opacity .2s,border-color .2s}
+.tgb:hover{opacity:1}
+.tgb.on{opacity:1;border-bottom-color:#B31942}
+.t-blue .tgb.on,.t-red .tgb.on{border-bottom-color:#FFFFFF}
+.tg-s{gap:8px;border-bottom:0;margin-top:-4px}
+.tg-s .tgb{min-height:38px;padding:0 16px;border:2px solid currentColor;border-radius:999px;font-size:12.5px;opacity:.55}
+.tg-s .tgb.on{opacity:1;background:#0C0E12;border-color:#0C0E12;color:#FFFFFF}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:28px 34px}
+.stat{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1px solid var(--rule)}
+.t-dark .stat{border-top:4px solid #B31942}
+.sn{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(56px,6vw,92px);line-height:.92;letter-spacing:.005em;color:#FFFFFF}
+.t-paper .sn{color:#B31942}.t-paper .sn.b{color:#0A3161}
+.st{font-size:15px;font-weight:600;line-height:1.45}
+.t-dark .st{color:#E6E7EA}
+
+.pq{display:flex;flex-direction:column;gap:14px;max-width:900px;padding-left:clamp(0px,3vw,40px)}
+.pq-t{font-size:clamp(26px,2.7vw,38px);font-weight:800;line-height:1.18;letter-spacing:-.015em}
+.pq-t::before{content:"\201C"}
+.pq-t::after{content:"\201D"}
+.pq-by{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:34px 48px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px 40px}
+.col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.item{display:flex;flex-direction:column;gap:8px;padding-top:16px;border-top:1px solid var(--rule)}
+.t-red .item{border-top:3px solid #FFFFFF}
+.toc{display:flex;flex-wrap:wrap;gap:10px 28px}
+.toc a{padding:4px 0;color:#FFFFFF;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-decoration:underline;text-decoration-color:#B31942;text-decoration-thickness:3px;text-underline-offset:6px}
+.toc a:hover{text-decoration-color:#FFFFFF}
+.sub{padding-top:40px;border-top:6px solid #0A3161}
+.t-red .sub{border-top-color:#FFFFFF}
+.t-paper .callout .lbl{color:#FFFFFF}
+.callout sup.ref a,.t-paper .callout sup.ref a{color:#FFFFFF}
+
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:700px;display:flex;flex-direction:column;justify-content:flex-end;padding:140px 0 88px;background:#08090C;color:#FFFFFF}
+.hero .in{gap:26px}
+.hero .lede{color:#E6E7EA}
+.flag{position:absolute;left:0;right:0;bottom:0;height:18px;display:flex;flex-direction:column}
+.flag i{display:block;flex:1;transform-origin:0 50%;animation:grow 1.4s cubic-bezier(.16,1,.3,1) both}
+.flag i:nth-child(1){background:#B31942}.flag i:nth-child(2){background:#FFFFFF;animation-delay:.12s}.flag i:nth-child(3){background:#0A3161;animation-delay:.24s}
+
+.mes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px 40px}
+.me{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:3px solid #B31942;max-width:780px}
+.t-paper .me{border-top-color:#0A3161}
+.t-red .me,.t-blue .me{border-top-color:#FFFFFF}
+.me-k{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.t-dark .me-k,.t-blue .me-k,.t-red .me-k{color:#FFFFFF}.t-paper .me-k{color:#0A3161}
+.me-t{display:flex;flex-direction:column;gap:12px}
+.me-t p{font-size:18px;line-height:1.55}
+.t-dark .me-t p{color:#E6E7EA}.t-paper .me-t p{color:#1B1D22}.t-blue .me-t p,.t-red .me-t p{color:#FFFFFF}
+
+.tlc{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px 48px;padding-top:28px;border-top:1px solid var(--rule)}
+.tl-y{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:clamp(88px,10vw,160px);line-height:.86;color:#B31942}
+.tl-b{display:flex;flex-direction:column;gap:16px;max-width:760px}
+.tl-c{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#595C62}
+
+.bars{display:flex;flex-direction:column;gap:14px}
+.bars-h{font-size:14px;font-weight:800;line-height:1.4;letter-spacing:.03em;text-transform:uppercase}
+.bar{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) minmax(0,56px);align-items:center;gap:14px}
+.bl{font-size:15px;font-weight:700}
+.btk{display:block;height:26px;background:#ECEDF0}
+.t-blue .btk{background:rgba(255,255,255,.16)}
+.bf{display:block;height:100%;background:#0A3161;transform-origin:left center;animation:grow 1.1s .4s cubic-bezier(.16,1,.3,1) both}
+.bf.r{background:#B31942}
+.t-blue .bf,.t-blue .bf.r{background:#FFFFFF}
+.bv{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:30px;line-height:1;text-align:right}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:48px;padding:0 18px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#FFFFFF;font-size:15px;font-weight:700;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.chip:hover{border-color:#FFFFFF}
+.chip.on,.chip.hit{background:#FFFFFF;border-color:#FFFFFF;color:#0A3161}
+.chip.miss{background:#B31942;border:2px dashed #FFFFFF;color:#FFFFFF}
+.reveal{display:flex;flex-direction:column;gap:14px;padding-top:22px;border-top:1px solid var(--rule)}
+.reveal-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:clamp(60px,7vw,104px);line-height:.9;color:#FFFFFF;text-transform:uppercase}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;font-weight:700}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:18px;height:14px}
+.key .k1{background:#FFFFFF}.key .k2{background:#B31942;outline:2px dashed #FFFFFF;outline-offset:-2px}
+
+.inc{display:flex;flex-direction:column}
+.inc-r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:20px 0;border-top:1px solid var(--rule)}
+.inc-y{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:32px;line-height:1;color:#B31942}
+
+.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:30px 48px}
+.side{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:6px solid #B31942}
+.side.b{border-top-color:#0A3161}
+.t-red .side,.t-blue .side{border-top-color:#FFFFFF}
+
+.qs{display:flex;flex-direction:column}
+.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 30px;align-items:center;padding:18px 0;border-top:1px solid var(--rule)}
+.q-t{font-size:18px;font-weight:700;line-height:1.4}
+.q-n{margin-right:10px;font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:24px;font-weight:400;opacity:.85}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{min-height:44px;padding:0 12px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#FFFFFF;font-size:12.5px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;cursor:pointer}
+.opt:hover{border-color:#FFFFFF}
+.opt.on{background:#FFFFFF;border-color:#FFFFFF;color:#B31942}
+.res{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px 44px;padding-top:24px;border-top:1px solid var(--rule)}
+.res-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:clamp(64px,7vw,110px);line-height:.88;text-transform:uppercase}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:2px;margin-top:6px}
+.grp{display:flex;flex-direction:column;gap:4px;padding:14px 14px 16px;background:rgba(0,0,0,.24)}
+.grp.on{background:#FFFFFF;color:#B31942}
+.grp-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:44px;line-height:1}
+.grp-t{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+
+.mir{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);gap:20px 24px;align-items:stretch;padding-top:26px;border-top:1px solid var(--rule)}
+.mir-s{display:flex;flex-direction:column;gap:12px;min-width:0}
+.mir-c{display:inline-flex;align-self:flex-start;padding:5px 10px 4px;font-size:12.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.mir-c.in{background:#0C0E12;color:#FFFFFF}
+.mir-c.us{background:#0A3161;color:#FFFFFF}
+.mir-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:clamp(66px,7vw,112px);line-height:.88}
+.mir-s:last-child .mir-n{color:#0A3161}
+.mir-mid{display:flex;align-items:center;justify-content:center}
+.mir-mid span{display:block;width:2px;height:100%;min-height:120px;background:repeating-linear-gradient(#B31942 0 10px,transparent 10px 18px)}
+.same{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:18px 0 0;border-top:1px solid var(--rule)}
+.same .lbl{color:#B31942}
+
+.ring{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;position:relative}
+.ring-b{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:150px;padding:16px 16px 18px;border:2px solid #2F3239;background:#121419;color:#F3F4F6;text-align:left;cursor:pointer;transition:border-color .2s,background-color .2s,color .2s}
+.ring-b:hover{border-color:#FFFFFF}
+.ring-b.on{background:#B31942;border-color:#B31942;color:#FFFFFF}
+.ring-n{font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:48px;line-height:.9}
+.ring-l{font-size:15px;font-weight:800;line-height:1.3;letter-spacing:.02em;text-transform:uppercase}
+.ring-b:not(:last-child)::after{content:"";position:absolute;top:50%;right:-10px;width:10px;height:2px;background:#FFFFFF}
+.ring-back{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#FFFFFF}
+.ring-back::before{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#B31942 0 10px,transparent 10px 16px)}
+.ring-back::after{content:"";width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-right:12px solid #B31942;order:-1}
+.cyc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;padding-top:26px;border-top:1px solid var(--rule)}
+.cyc-h{grid-column:1/-1;display:flex;flex-direction:column;gap:12px}
+@media (max-width:860px){.ring{grid-template-columns:repeat(2,minmax(0,1fr))}.ring-b:not(:last-child)::after{display:none}.cyc,.mir{grid-template-columns:1fr}.mir-mid{display:none}}
+
+sup.ref{font-size:.62em;line-height:0;vertical-align:super;margin-left:1px;white-space:nowrap;font-style:normal}
+sup.ref a{font-weight:800;text-decoration:none}
+sup.ref a:hover{text-decoration:underline}
+.t-dark sup.ref a,.t-blue sup.ref a,.t-red sup.ref a{color:#FFFFFF}
+.t-paper sup.ref a{color:#0A3161}
+.srcl{margin:0;padding:0;list-style:none;columns:2 440px;column-gap:44px}
+.srcl li{break-inside:avoid;display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid #E4E5E8;font-size:14px;line-height:1.5;scroll-margin-top:90px}
+.srcl li:target{background:#FBE7EC}
+.srcn{color:#B31942;font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:21px;line-height:1.15}
+.srct{min-width:0;color:#313338;overflow-wrap:anywhere}
+.srct a{color:#0A3161;font-weight:600}
+.srch{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
+
+.ftr{background:#08090C;border-top:8px solid #B31942;color:#B6B8BD}
+.ftr-in{max-width:1240px;margin:0 auto;padding:30px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;font-size:14px;line-height:1.5}
+.ftr a{color:#FFFFFF;font-weight:700}
+.ftr-l{display:flex;flex-wrap:wrap;gap:6px 20px}
+
+@media (max-width:700px){.tlc,.res,.inc-r,.q{grid-template-columns:1fr}.bar{grid-template-columns:minmax(0,110px) minmax(0,1fr) minmax(0,48px)}}
+
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes heroIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes titleIn{from{opacity:0;letter-spacing:.14em;filter:blur(10px)}to{opacity:1;letter-spacing:.008em;filter:blur(0)}}
+@keyframes rvUp{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
+@keyframes rvTitle{from{opacity:0;transform:translateY(80px)}to{opacity:1;transform:none}}
+@keyframes sprog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero .in > *{animation:heroIn 1s cubic-bezier(.16,1,.3,1) both}
+.hero .in > h1{animation:titleIn 1.3s cubic-bezier(.16,1,.3,1) both}
+.hero .in > :nth-child(2){animation-delay:.2s}
+.hero .in > :nth-child(3){animation-delay:.35s}
+.hero .in > :nth-child(n+4){animation-delay:.5s}
+@media (prefers-reduced-motion:no-preference){
+@supports (animation-timeline:view()){
+.sprog{animation:sprog linear both;animation-timeline:scroll(root block)}
+.blk .in > :is(h3,.lede,.body,.src,.bars,.tg,.tlc,.chips,.key,.reveal,.inc,.sides,.qs,.res,.mir,.same,.ring,.ring-back,.cyc,.mes,.me,.pq,.srch,.srcl,.row,.note,.callout,.sub){animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 240px}
+.blk .in > h2.disp{animation:rvTitle linear both;animation-timeline:view();animation-range:entry 0% entry 300px}
+.blk :is(.grid2,.grid3,.stats) > *{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 220px}
+.blk .bf{animation:grow linear both;animation-timeline:view();animation-range:entry 60% cover 45%}
+}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.t-blue .sub{border-top-color:#FFFFFF}
+.bf.dim{background:#6C83A6}.t-blue .bf.dim{background:rgba(255,255,255,.42)}
+.pollb .bf{transition:width .6s cubic-bezier(.16,1,.3,1)}
+.pollb .w5{width:5%}.pollb .w6{width:6%}.pollb .w7{width:7%}.pollb .w8{width:8%}.pollb .w9{width:9%}.pollb .w11{width:11%}.pollb .w15{width:15%}.pollb .w17{width:17%}.pollb .w27{width:27%}.pollb .w35{width:35%}.pollb .w42{width:42%}.pollb .w43{width:43%}.pollb .w45{width:45%}.pollb .w47{width:47%}
+.poll-l{font-size:18px;font-weight:700;line-height:1.45;max-width:62ch}
+.fin{display:flex;flex-direction:column;gap:22px;max-width:1120px}
+.fin-l{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(40px,4.6vw,68px);line-height:.98;letter-spacing:.005em;text-transform:uppercase;color:#FFFFFF}
+.fin-x{align-self:flex-start;margin-top:22px;padding-bottom:10px;border-bottom:14px solid #B31942;font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(72px,12vw,190px);line-height:.86;letter-spacing:.005em;text-transform:uppercase;color:#FFFFFF}
+.fin-s .in{gap:56px}
+.blk .in > .fin > *{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 220px}
+.hero-pic{position:absolute;top:24px;right:24px;z-index:1;width:min(380px,calc(100% - 48px));animation:heroIn 1s .6s cubic-bezier(.16,1,.3,1) both}
+.hero-pic img{display:block;width:100%;height:auto}
+@media (max-width:700px){.hero-pic{position:relative;top:auto;right:auto;width:auto;margin:0 24px 28px}}
+.photo{max-width:900px}
+.photo img{display:block;width:100%;height:auto}
+.photo-c{max-width:780px;margin-top:-14px;font-size:13.5px;font-weight:500;line-height:1.5;opacity:.85}
+.blk .in > :is(.photo,.photo-c){animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 240px}
+@media (prefers-reduced-motion:no-preference){
+html.no-sda .blk .in > :is(h3,.lede,.body,.src,.bars,.tg,.tlc,.chips,.key,.reveal,.inc,.sides,.qs,.res,.mir,.same,.ring,.ring-back,.cyc,.mes,.me,.pq,.srch,.srcl,.row,.note,.callout,.sub){animation:rvUp .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > :is(h3,.lede,.body,.src,.bars,.tg,.tlc,.chips,.key,.reveal,.inc,.sides,.qs,.res,.mir,.same,.ring,.ring-back,.cyc,.mes,.me,.pq,.srch,.srcl,.row,.note,.callout,.sub).sda-in{animation-play-state:running}
+html.no-sda .blk .in > h2.disp{animation:rvTitle .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > h2.disp.sda-in{animation-play-state:running}
+html.no-sda .blk :is(.grid2,.grid3,.stats) > *{animation:rvUp .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk :is(.grid2,.grid3,.stats) > *.sda-in{animation-play-state:running}
+html.no-sda .blk .bf{animation:grow .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .bf.sda-in{animation-play-state:running}
+}
+
+</style>
+<script src="../assets/js/view.js"></script>
+<script type="application/json" id="view-template">[{"e":"div","a":{"class":"site"},"c":["\n",{"e":"div","a":{"class":"sprog","aria-hidden":"true"}},"\n",{"e":"div","a":{"class":"util"},"c":[{"e":"div","a":{"class":"util-in"},"c":[{"e":"p","c":["Content note: this page describes hate crimes and killings, without graphic detail. Slurs are described, never printed."]},{"e":"div","a":{"class":"util-r"},"c":[{"e":"a","a":{"href":"../india/index.html"},"c":["Part 1: India"]}]}]}]},"\n",{"e":"header","a":{"class":"hdr"},"c":["\n",{"e":"div","a":{"class":"hdr-in"},"c":["\n",{"e":"a","a":{"href":"#top","class":"logo"},"c":[{"e":"span","a":{"class":"logo-m","aria-hidden":"true"},"c":[{"e":"i"},{"e":"i"},{"e":"i"}]},"Born Into It ",{"e":"span","a":{"class":"logo-p"},"c":["PART 2"]}]},"\n",{"e":"nav","a":{"class":"nav","aria-label":"Sections"},"c":["\n",{"e":"a","a":{"href":"#hate","class":"nl"},"c":["Anti-Indian hate"]},"\n",{"e":"a","a":{"href":"#asian","class":"nl"},"c":["Asian?"]},"\n",{"e":"a","a":{"href":"#hindu","class":"nl"},"c":["Hindu, Muslim, Sikh"]},"\n",{"e":"a","a":{"href":"#cn","class":"nl"},"c":["Christian nationalism"]},"\n",{"e":"a","a":{"href":"#mirror","class":"nl"},"c":["The mirror"]},"\n",{"e":"a","a":{"href":"#cycle","class":"nl"},"c":["The cycle"]},"\n",{"e":"a","a":{"href":"#sources","class":"nl"},"c":["Sources"]},"\n"]},"\n",{"e":"a","a":{"href":"../india/index.html","class":"hcta"},"c":["Part 1: India"]},"\n"]},"\n"]},"\n",{"e":"main","a":{"id":"top"},"c":["\n\n",{"e":"header","a":{"class":"hero t-dark"},"c":["\n",{"e":"div","a":{"class":"hero-pic"},"c":[{"e":"img","a":{"src":"../assets/img/us-flag.png","alt":"The American flag"}}]},"\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"kick"},"c":["Part 2 · America"]},"\n",{"e":"h1","a":{"class":"disp h-xl"},"c":["Born here"]},"\n",{"e":"p","a":{"class":"lede"},"c":["Part 1 was about India and mostly my parents' story. This part of the story is about the country I was born in, the great United States of America. In India, Hindu nationalists say a Catholic isn't truly Indian. Here, some people say a brown person isn't fully American. Same idea, different flag."]},"\n",{"e":"div","a":{"class":"note"},"c":[{"e":"p","a":{"class":"lbl"},"c":["Before you start"]},{"e":"p","a":{"class":"body"},"c":["This isn't the only racism in America. Black, Latino, Native, Arab, East Asian and many other Americans face it too, some of it far older and far worse. At the end of the day though, racism is racism no matter how big or small, and I will be focusing on racism that affects Indians and South Asians in general, which is what this presentation is about."]}]},"\n",{"e":"div","a":{"class":"stats"},"c":["\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["49%"]},{"e":"p","a":{"class":"st"},"c":["of Indian Americans faced discrimination in the past year. Skin color was the most common reason.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["64%"]},{"e":"p","a":{"class":"st"},"c":["of Indian Americans born in the U.S. said so, more than those born abroad.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["240%"]},{"e":"p","a":{"class":"st"},"c":["more hateful posts about South Asians on Twitter/X per month in June 2026 than in January 2024",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn b"},"c":["3 in 10"]},{"e":"p","a":{"class":"st"},"c":["Americans are Christian nationalism adherents or sympathizers, by one survey’s measure.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-3"},"c":["[3]"]}]}]}]},"\n"]},"\n",{"e":"nav","a":{"class":"toc","aria-label":"On this page"},"c":[{"e":"a","a":{"href":"#hate"},"c":["1 · Anti-Indian hate"]},{"e":"a","a":{"href":"#asian"},"c":["2 · Asian?"]},{"e":"a","a":{"href":"#hindu"},"c":["3 · Anti-Hindu, anti-Muslim & anti-Sikh hate"]},{"e":"a","a":{"href":"#cn"},"c":["4 · Christian nationalism"]},{"e":"a","a":{"href":"#mirror"},"c":["5 · The mirror"]},{"e":"a","a":{"href":"#cycle"},"c":["6 · The cycle"]}]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["I am a Catholic Indian, I was born in El Camino Hospital, I am a second generation immigrant, and the first person in my family to be born in the US. Sunnyvale is a very multicultural city, and that's one of the parts I love about it. Racism isn't a big issue here, but to act like it doesn't exist is false, and with relatives in other less accepting parts of America, this is what makes my intersectionality special. In India, my religion Catholicism is what makes it debated whether I am Indian. Here in the US my skin color is what makes me debated."]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"flag","aria-hidden":"true"},"c":[{"e":"i"},{"e":"i"},{"e":"i"}]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-paper","id":"hate","aria-labelledby":"hate-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 1"]},"\n",{"e":"h2","a":{"id":"hate-h","class":"disp h-l"},"c":["“Get out of my country”"]},"\n",{"e":"p","a":{"class":"lede"},"c":["Indians, like every immigrant group that came before and after it, have been told that they don't belong here. Whether by the government or the ordinary (racist) person, the rite of passage for every immigrant group would happen to Indian Americans too. No surprise there."]},"\n",{"e":"div","a":{"class":"tg","role":"group","aria-label":"Pick a year"},"c":["\n",{"f":["tlTabs"],"as":"t","c":[{"e":"button","a":{"type":"button","class":{"v":["t","cls"]},"aria-pressed":{"v":["t","on"]}},"o":{"onClick":["t","pick"]},"c":[{"h":[["t","label"]]}]}]},"\n"]},"\n",{"e":"article","a":{"class":"tlc","aria-live":"polite"},"c":["\n",{"e":"p","a":{"class":"tl-y"},"c":[{"h":[["tl","yr"]]}]},"\n",{"e":"div","a":{"class":"tl-b"},"c":["\n",{"e":"p","a":{"class":"tl-c"},"c":[{"h":[["tl","where"]]}]},"\n",{"e":"h3","a":{"class":"h-s"},"c":[{"h":[["tl","title"]]}]},"\n",{"e":"p","a":{"class":"body"},"c":[{"f":["tl","t"],"as":"sg1","c":[{"h":[["sg1","t"]]},{"f":["sg1","refs"],"as":"rf1","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf1","href"]}},"c":[{"h":[["rf1","lab"]]}]}]}]}]}]},"\n",{"e":"button","a":{"type":"button","class":"btn b-fill self"},"o":{"onClick":["tlNext"]},"c":[{"h":[["tl","nextLabel"]]}]},"\n"]},"\n"]},"\n",{"e":"h3","a":{"class":"h-s"},"c":["What Indian Americans report"]},"\n",{"e":"div","a":{"class":"grid2"},"c":["\n",{"e":"div","a":{"class":"bars"},"c":["\n",{"e":"p","a":{"class":"bars-h"},"c":["Faced discrimination in the past year, 2024"]},"\n",{"e":"div","a":{"class":"bars","role":"img","aria-label":"Born in the U.S., 64%. Foreign-born citizens, 38%. Not citizens, 42%."},"c":["\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Born in the U.S."]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf r","style":"width:64%"}}]},{"e":"span","a":{"class":"bv"},"c":["64%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Born abroad, citizen"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:38%"}}]},{"e":"span","a":{"class":"bv"},"c":["38%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Not a citizen"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:42%"}}]},{"e":"span","a":{"class":"bv"},"c":["42%"]}]},"\n"]},"\n",{"e":"p","a":{"class":"src"},"c":["Survey of 1,206 Indian Americans, fall 2024.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"col"},"c":["\n",{"e":"p","a":{"class":"body"},"c":["Funnily enough, the people who are most likely to say they were treated badly in the US were the ones born in the US, people like me. The most common kind was skin color (31%), then by country of origin (20%), then religion (19%).",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["Online it's way worse, and it's where I see racism in the US since I live in a multicultural city. Researchers counted more than 542,000 hateful posts about South Asians on Twitter/X from January 2025 to 2026 June. Nearly half said that South Asians were invading the country and/or stealing jobs, and one anti-Indian slur showed up in almost a third of them.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["I’ve been called some anti-Indian slurs like currymuncher, both from the so called “friendly racism”. I never really got it as much when people would be racist to each other but as friendly joke, that's a whole other debate. I have faced some limited racism but never in a physical manner. It was just some limited name calling. I've mostly seen it online. If you're on the internet enough you will see a demeaning “meme” about South Asians, and that's really where I felt in truth saw real racism, and the things they say about Indians on platforms like TikTok or Twitter go from caricatures, to stealing jobs, scammers, or just calling for all South Asians to be deported."]}]}]},"\n\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-blue","id":"asian","aria-labelledby":"asian-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 2"]},"\n",{"e":"h2","a":{"id":"asian-h","class":"disp h-l"},"c":["Asian, but not “Asian”"]},"\n",{"e":"p","a":{"class":"lede"},"c":["When people in America say “Asian,” most picture East Asia. Try it: tap every group you think of as Asian, then check."]},"\n",{"e":"div","a":{"class":"chips","role":"group","aria-label":"Groups"},"c":["\n",{"f":["chips"],"as":"c","c":[{"e":"button","a":{"type":"button","class":{"v":["c","cls"]},"aria-pressed":{"v":["c","on"]}},"o":{"onClick":["c","pick"]},"c":[{"h":[["c","label"]]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"row","style":"display:flex;flex-wrap:wrap;gap:12px"},"c":["\n",{"e":"button","a":{"type":"button","class":"btn b-fill"},"o":{"onClick":["asianCheck"]},"c":["Check my answer"]},"\n",{"e":"button","a":{"type":"button","class":"btn"},"o":{"onClick":["asianReset"]},"c":["Start over"]},"\n"]},"\n",{"i":["asianShow"],"c":["\n",{"e":"div","a":{"class":"reveal","aria-live":"polite"},"c":["\n",{"e":"p","a":{"class":"reveal-n"},"c":[{"h":[["asianHead"]]}]},"\n",{"e":"p","a":{"class":"key"},"c":[{"e":"span","c":[{"e":"i","a":{"class":"k1"}},"You picked it"]},{"e":"span","c":[{"e":"i","a":{"class":"k2"}},"You left it out"]}]},"\n",{"e":"p","a":{"class":"body"},"c":[{"f":["asianText"],"as":"sg2","c":[{"h":[["sg2","t"]]},{"f":["sg2","refs"],"as":"rf2","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf2","href"]}},"c":[{"h":[["rf2","lab"]]}]}]}]}]}]},"\n"]},"\n"]},"\n",{"e":"h3","a":{"class":"disp h-m sub"},"c":["Who America thinks is Asian"]},"\n",{"e":"p","a":{"class":"body"},"c":["In a 2016 national survey, people heard a list of groups and said whether each one was likely to be Asian or Asian American. Pick who was answering.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-41"},"c":["[41]"]}]}]},"\n",{"e":"div","a":{"class":"tg","role":"group","aria-label":"Who was answering"},"c":["\n",{"f":["pollTabs"],"as":"p","c":[{"e":"button","a":{"type":"button","class":{"v":["p","cls"]},"aria-pressed":{"v":["p","on"]}},"o":{"onClick":["p","pick"]},"c":[{"h":[["p","label"]]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"bars pollb","aria-live":"polite"},"c":["\n",{"e":"p","a":{"class":"bars-h"},"c":["Said the group is “not likely” to be Asian"]},"\n",{"e":"div","a":{"class":"bars","role":"img","aria-label":{"v":["pollAria"]}},"c":["\n",{"f":["pollBars"],"as":"b","c":[{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":[{"h":[["b","label"]]}]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":{"v":["b","cls"]}}}]},{"e":"span","a":{"class":"bv"},"c":[{"h":[["b","v"]]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"poll-l"},"c":[{"h":[["pollLine"]]}]},"\n",{"e":"p","a":{"class":"src"},"c":["A full bar is 100%. Survey of 4,393 Asian American adults plus smaller samples of white, Black and Latino adults, November 2016 to March 2017.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-41"},"c":["[41]"]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":["Look at the massive gap between East Asians (including Southeast Asians) vs South Asians.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-41"},"c":["[41]"]}]}," Now do we notice a difference here? Oh, Indians are actually from the Indian subcontinent and that's why they are not Asians. Japan is on a damn island and they are suddenly not Asian. Let's say the real reason for South Asians is because we aren't pale. We have brown skin, and when minorities were allowed representation in America, it was never Indians, it was always Chinese, Japanese, and Korean people. So now when people think of Asians, they don't think of brown or Turkic people, they think of people who are pale (or yellowish, I never saw the yellow color though)."]},"\n",{"e":"div","a":{"class":"grid2"},"c":["\n",{"e":"div","a":{"class":"bars"},"c":["\n",{"e":"p","a":{"class":"bars-h"},"c":["Asian Americans who count each group as Asian, 2022–23"]},"\n",{"e":"div","a":{"class":"bars","role":"img","aria-label":"East Asians 89%, Southeast Asians 88%, South Asians 67%, Central Asians 43%."},"c":["\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["East Asians"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf dim","style":"width:89%"}}]},{"e":"span","a":{"class":"bv"},"c":["89%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Southeast Asians"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf dim","style":"width:88%"}}]},{"e":"span","a":{"class":"bv"},"c":["88%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["South Asians"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:67%"}}]},{"e":"span","a":{"class":"bv"},"c":["67%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Central Asians"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf dim","style":"width:43%"}}]},{"e":"span","a":{"class":"bv"},"c":["43%"]}]},"\n"]},"\n",{"e":"p","a":{"class":"src"},"c":["A full bar is 100%. Survey of 7,006 Asian American adults, July 2022 to January 2023.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-42"},"c":["[42]"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"col"},"c":["\n",{"e":"p","a":{"class":"body"},"c":["Indian Americans are about 4.8 million people, one in five Asian Americans",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-9"},"c":["[9]"]}]},". 91% of Indian Americans said they count as Asians. Meanwhile, only 53% of Koreans, 51% of Japanese, and 48% of Vietnamese people agreed that South Asians are Asians.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-42"},"c":["[42]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["Asked to name a famous Asian American in 2023, Americans most often picked Jackie Chan, who isn’t American, then Bruce Lee, who died in 1973, then Kamala Harris.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-43"},"c":["[43]"]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"grid2"},"c":["\n",{"e":"div","a":{"class":"bars"},"c":["\n",{"e":"p","a":{"class":"bars-h"},"c":["The one label that fits best, Indian Americans, 2024"]},"\n",{"e":"div","a":{"class":"bars","role":"img","aria-label":"Indian American 26%, Asian Indian 22%, Indian 20%, Asian American 14%, South Asian American 7%, American 5%."},"c":["\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Indian American"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:26%"}}]},{"e":"span","a":{"class":"bv"},"c":["26%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Asian Indian"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:22%"}}]},{"e":"span","a":{"class":"bv"},"c":["22%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Indian"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:20%"}}]},{"e":"span","a":{"class":"bv"},"c":["20%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["Asian American"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf r","style":"width:14%"}}]},{"e":"span","a":{"class":"bv"},"c":["14%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["South Asian American"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:7%"}}]},{"e":"span","a":{"class":"bv"},"c":["7%"]}]},"\n",{"e":"div","a":{"class":"bar"},"c":[{"e":"span","a":{"class":"bl"},"c":["American"]},{"e":"span","a":{"class":"btk"},"c":[{"e":"span","a":{"class":"bf","style":"width:5%"}}]},{"e":"span","a":{"class":"bv"},"c":["5%"]}]},"\n"]},"\n",{"e":"p","a":{"class":"src"},"c":["A full bar is 100%. “Asian American” rose 8 points since 2020.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"col"},"c":["\n",{"e":"p","a":{"class":"body"},"c":["At the same time, while Indian Americans still say they are Asians, they certainly don't say the label fits best, with only 14 percent saying they would primarily identify as Asian.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["This matters for how the hate gets noticed. In January 2025, online anti-Asian slurs hit their highest amount since 2022, but most of this was driven by hate against South Asians.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-10"},"c":["[10]"]}]}," The posts don't separate the nationalities either though, with Indian, Pakistanis, and Bangladeshis getting treated as the same along with Hindu, Muslims, Sikhs, and Christians too.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["For the divide between 91% of Indians saying they are Asians while only 14% primarily identify as Asians, I can explain it from experience. When I was young, I never knew I was Asian. We were all just Indians. I remember back then there was this Bangladeshi kid in elementary school who would always get annoyed at the teacher because she called him Indian. I only learned I was Asian when you had to fill out a race on the state testing, but I'll talk about that story in the next text section. This shows how non-East Asians are treated though. When I was growing up, the Asians were Chinese, Japanese, and Koreans. To put it offensively, the Asians the politically incorrect term yellow and I was brown not yellow how was I Asian? Now as I grew up, I realized the second reason why Indians believed they were Asians but did not identify by it. Whenever I said I was Asian to other kids in middle school they would say “no you're not, you're Indian”. When I pointed out that India was in Asia, they would say but “Asians are pale” or the best “you just don't seem Asian”. The thing is the East Asian identity that came to the US on boats had a large head start compared to other Asians, which then caused the image that Asians were only East Asians since they were the only ones with representation. I remember back then the only time there would be an Indian on a TV show it would be a token one who was always the nerd, which funnily enough was the situation Asian Americans were in a few decades earlier. Nowadays I just identify as South Asian or, to be honest, just American. I've been called white washed (partly because I am but a lot of Hindu Indians call me that just because I have a white name with a “white” religion) by the Indian American community that I go by the broader term South Asian, while for the American part with all the citizens I make of America here I can't believe I'm quoting the political devil here, “You can go to live in France, but you cannot become a Frenchman. You can go to live in Germany or Turkey or Japan, but you cannot become a German, a Turk, or a Japanese. But anyone, from any corner of the Earth, can come to live in America and become an American.”-Ronald Reagan. America, despite all its faults, is truly a unique nation with its multiculturalism, and no matter the forces that act against it in this desire, it's always prevailed in the end, whether it be the Irish, Africans, Mexicans, East Asians, Italians, and nowadays Arabs, Hispanics(again), and South Asians. I believe that America will pull through as it has done before, and while America is far from perfect, there truly is no other nation where anyone can be no matter their skin color, religion, or traditions can all be equally part of the culture of one flag."]}]}]},"\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["Now for a specific experience of this was in 5th grade, I think due to COVID this was the first time we did the Chromebook school testing. As you know, these testing softwares require entering a race. Now this was back when Columbus Day was still a holiday or on its way out, so the testing software called Native Americans, American Indians. Now young me, being naive, saw an American Indian, and I was like, yeah that's who I am. The teacher walked past when I was doing it and she was like, oh Nathan, you're wrong, Indians go in the Asian category. Now the part which confused me is the races have little example countries listed, and for Asian there were three Chinese, Japanese, and Korean. So I told the teacher, but I’m none of those things. I don't look anything like them. Then she said, yeah I know, but India is in Asia, then I said, well Indians are Indian, so why can't I choose Indians? So that is how I learned that natives were called Indians before. This does show how an Asian kid could grow up and literally not know that he was Asian due to society's depiction of Asians."]}]}]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-paper","id":"hindu","aria-labelledby":"hindu-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 3"]},"\n",{"e":"h2","a":{"id":"hindu-h","class":"disp h-l"},"c":["Hate for Hindus, Muslims and Sikhs, here"]},"\n",{"e":"p","a":{"class":"lede"},"c":["In India, Hindu nationalists go after religious minorities. People in America who post hate about South Asians here don't care. They couldn't be less bothered about if they are Hindu, Muslim, Sikh, or even Christian.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}," But there is still religious hate against non-Christians the same way there is non-Hindu hate in India."]},"\n",{"e":"h3","a":{"class":"disp h-m"},"c":["Anti-Hindu hate"]},"\n",{"e":"p","a":{"class":"body"},"c":["About half of Indian Americans are Hindu.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-9"},"c":["[9]"]}]}," From 2022 to March 2025, Hindu temples across the country were vandalized or broken into at least 10 times, by one count.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-11"},"c":["[11]"]}]}]},"\n",{"e":"div","a":{"class":"inc"},"c":["\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Jun 2025"]},{"e":"p","a":{"class":"body"},"c":["Over several nights, someone fires on the Sri Sri Radha Krishna Temple in Spanish Fork, Utah. Police recover about 20 shell casings. Bullets hit the carved arches and a window of the main worship hall.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-44"},"c":["[44]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Sep 2025"]},{"e":"p","a":{"class":"body"},"c":["A Republican running for Congress in Texas posts a video of the 90-foot Hanuman statue in Sugar Land and calls it “a false statue of a false Hindu God,” adding that America is a Christian nation.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-45"},"c":["[45]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["2025"]},{"e":"p","a":{"class":"body"},"c":["Preliminary FBI data show 28 anti-Hindu hate crime incidents, the highest ever recorded, according to an Asian American civil rights group.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-13"},"c":["[13]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Oct 2026"]},{"e":"p","a":{"class":"body"},"c":["Vandals throw bricks at a Hindu temple in Richmond Heights, Ohio, breaking windows while people pray inside.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-46"},"c":["[46]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Oct 2026"]},{"e":"p","a":{"class":"body"},"c":["A 19-year-old drives to the Sri Venkateswara Swami Temple in Aurora, Illinois, with a rifle and body armor, but his gun jams and he leaves. After his arrest, authorities find a gas canister marked with a slur for South Asians and items with Nazi symbols.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-46"},"c":["[46]"]}]}]}]},"\n"]},"\n",{"e":"figure","a":{"class":"photo"},"c":[{"e":"img","a":{"src":"../assets/img/temple-graffiti.png","alt":"The sign of Vijay’s Sherawali Temple in Hayward, California, spray-painted with “Khalistan Zindabad” and an attack on India’s prime minister","loading":"lazy"}}]},"\n",{"e":"p","a":{"class":"photo-c"},"c":["Vijay’s Sherawali Temple in Hayward, California, January 2024. It honors the goddess Durga and is run by a family of immigrants from Fiji. “Khalistan Zindabad” means “long live Khalistan,” a Sikh separatist cause that comes up again in the Sikh section. Photo: Hindu American Foundation.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-12"},"c":["[12]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["This is an image of a graffitied temple sign. Now explicitly this is not an anti-Hindu message. The first line is Modi is a terrorist (maybe correct) and Khalistan Zindabad, which means long live Khalistan. Now this is a very complicated issue about if the Sikhs need a separate country from India and is a topic so complex that I don't even have a solid opinion on it. But the temple volunteers said the things that truly matter, they are Americans, they are Hindus, they are not representatives of India.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-11"},"c":["[11]"]}]}]},"\n",{"e":"h3","a":{"class":"h-s"},"c":["Stretching the word “Hinduphobia”"]},"\n",{"e":"p","a":{"class":"body"},"c":["Anti-Hindu hate is real, and the attacks above prove it. The fight is over what else gets called Hinduphobia."]},"\n",{"e":"div","a":{"class":"sides"},"c":["\n",{"e":"div","a":{"class":"side"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["The plain meaning"]},"\n",{"e":"p","a":{"class":"body"},"c":["In Georgia, they passed a plain definition of it to condemn it. It categorizes it as “antagonistic, destructive, and derogatory attitudes and behaviors” towards Hinduism and Hindus, which can show as prejudice, fear, or hatred.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-56"},"c":["[56]"]}]}," By that meaning, every attack above still counts."]},"\n"]},"\n",{"e":"div","a":{"class":"side b"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["The stretched meaning"]},"\n",{"e":"p","a":{"class":"body"},"c":["The stretch meaning, the same resolution addressed the fact some academics make Hinduphobia worse by accusing Hindu texts and practices of violence and oppression.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-56"},"c":["[56]"]}]}," The Hindu American Foundation then stretched it further and called a 2021 scholars’ conference on Hindu nationalism Hinduphobic.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-57"},"c":["[57]"]}]}," The definition got stretched again when Hindu groups in California called California’s anti-caste bill as anti-Hindu.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-15"},"c":["[15]"]}]}," Now let's look back at where we started, the definition of Hinduphobia went from people who are prejudiced against Hindus to people who address Hindu nationalism, an ideology that my own family has faced and that hurts other minority groups, and a bill saying a class system that is used in a Hindu majority country is bad. You can see how this weakens the meaning of the word. There is also another religious group that has had this issue recently, and let's say they are a bit in the news for the past 3 years."]},"\n"]},"\n"]},"\n",{"e":"h3","a":{"class":"h-s"},"c":["The same fight over antisemitism"]},"\n",{"e":"div","a":{"class":"sides"},"c":["\n",{"e":"div","a":{"class":"side"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["The plain meaning"]},"\n",{"e":"p","a":{"class":"body"},"c":["The most widely used definition as defined by the IHRA says simply, “Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews. Rhetorical and physical manifestations of antisemitism are directed toward Jewish or non-Jewish individuals and/or their property, toward Jewish community institutions and religious facilities”. It also says criticism of Israel, like the criticism aimed at any other country, isn't antisemitic.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-59"},"c":["[59]"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"side b"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["The stretched meaning"]},"\n",{"e":"p","a":{"class":"body"},"c":["The definition says criticism of Israel like any other country’s isn’t antisemitic, yet seven of its 11 examples involve Israel, and several apply only to Israel.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-59"},"c":["[59]"]}]}," Kenneth Stern, its lead drafter, says pro-Israel groups have “weaponized” it to shut down speech on campus, treating criticism of Israel and anti-Zionism as antisemitism.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-60"},"c":["[60]"]}]}]},"\n"]},"\n"]},"\n",{"e":"h3","a":{"class":"h-s"},"c":["The apartheid test"]},"\n",{"e":"p","a":{"class":"body"},"c":["In class we read ",{"e":"i","c":["Born a Crime"]},", Trevor Noah’s memoir of growing up in apartheid South Africa, where his own birth broke the law.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-66"},"c":["[66]"]}]}," Almost everyone now agrees that system was evil."]},"\n",{"e":"p","a":{"class":"body"},"c":["Human Rights Watch, B’Tselem and Amnesty International have all concluded that Israel's treatment of Palestinians is apartheid under international law.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-67"},"c":["[67]"]}]}," In 2024, the International Court of Justice found that Israel's near complete separation of settlers and Palestinians in the West Bank and East Jerusalem breaks the treaty banning racial segregation and apartheid, though they never specified which of the two it is.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-69"},"c":["[69]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["Israel rejects the label. Even before the Amnesty International report came out, its foreign ministry called it “false, biased and antisemitic.”",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-67"},"c":["[67]"]}]}," That is the stretch at its finest. Calling a finding made under international law antisemitic doesn't show it's wrong, and it drains the word of its meaning for the times it's really needed."]},"\n",{"e":"p","a":{"class":"lbl"},"c":["Where the stretch has landed"]},"\n",{"e":"div","a":{"class":"inc"},"c":["\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["2013"]},{"e":"p","a":{"class":"body"},"c":["The Education Department throws out a complaint claiming that campus protests critical of Israel’s policies made UC Berkeley hostile for Jewish students. A federal judge had already ruled the same protests were speech protected by the Constitution.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-61"},"c":["[61]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["2023–24"]},{"e":"p","a":{"class":"body"},"c":["The ADL, a major Jewish civil rights group, broadens its count of antisemitic incidents to include about 1,300 pro-Palestinian rallies with “anti-Zionist chants and slogans.” Its CEO has said anti-Zionism is as dangerous to Jews as white supremacy.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-62"},"c":["[62]"]}]}," He also called Jewish Voice for Peace, a Jewish group behind many ceasefire protests, one of several “hate groups.”",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-63"},"c":["[63]"]}]}," The ADL says it doesn’t count plain criticism of Israel.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-64"},"c":["[64]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["2025"]},{"e":"p","a":{"class":"body"},"c":["Immigration agents detain Rümeysa Öztürk, a Tufts PhD student, after she co-wrote a student op-ed urging Tufts to cut ties with companies linked to Israel. A State Department memo from that month found no evidence she had engaged in antisemitic activity.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-65"},"c":["[65]"]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":[{"e":"mark","c":["Why this backfires:"]}," both stretches hurt the people they claim to protect. Stern says the overuse “harms our ability to identify actual antisemitism”.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-60"},"c":["[60]"]}]}," Hindus for Human Rights makes the same case about Hinduphobia; using the word to silence critics of Hindu nationalism weakens their community’s fight against real bigotry.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-58"},"c":["[58]"]}]}," When every critic gets called a bigot, the word stops meaning anything. The families attacked at their temples and synagogues are the ones who lose, and the only ones who win are actual antisemites and anti-Hindus when the word is inflated enough to lose its meaning."]},"\n",{"e":"div","a":{"class":"callout"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["What the other side says"]},"\n",{"e":"p","a":{"class":"body"},"c":["The Hindu American Foundation uses the same logic of stretched antisemitism to justify their definition of Hinduphobia. It says it uses the same test that separates fair criticism of Israel from unfair criticism and that a conference about Hindutva and how to dismantle it is Hinduphobic.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-57"},"c":["[57]"]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":["Part 1 connects here. California’s SB 403 would have banned caste discrimination outright. It passed the Senate 31 to 5 and the Assembly 55 to 3, and Governor Newsom vetoed it in 2023, saying existing law already covered caste.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-15"},"c":["[15]"]}]}," Among Indian Americans, only 7% reported caste discrimination themselves, but most supported banning it.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]},"\n\n",{"e":"h3","a":{"class":"disp h-m sub"},"c":["Anti-Muslim hate"]},"\n",{"e":"div","a":{"class":"callout"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["Why this is here"]},"\n",{"e":"p","a":{"class":"body"},"c":["A lot of South Asians are Muslim. Pakistan and Bangladesh are mostly Muslim, 14.2% of India is Muslim,",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-16"},"c":["[16]"]}]}," and more of America’s Muslim immigrants come from South Asia (35%) than from any other region.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-17"},"c":["[17]"]}]}]},"\n",{"e":"p","a":{"class":"body"},"c":["But anti-Muslim hate in America is mostly pointed at Arabs, and it is in no way only a South Asian issue. About 41% of U.S. Muslims are white, a group that includes Arab and Middle Eastern Americans, 28% are Asian and 20% are Black.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-17"},"c":["[17]"]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":["South Asians get caught in it when we’re mistaken for Arabs. The man who killed Balbir Singh Sodhi four days after 9/11 said he was lashing out at “Arabs.”",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-18"},"c":["[18]"]}]}]},"\n",{"e":"div","a":{"class":"stats"},"c":["\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["8,683"]},{"e":"p","a":{"class":"st"},"c":["complaints of anti-Muslim discrimination to CAIR, a Muslim civil rights group, in 2025, its most since it started publishing in 1996.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-19"},"c":["[19]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn b"},"c":["228"]},{"e":"p","a":{"class":"st"},"c":["anti-Muslim hate crimes counted by the FBI in 2024.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-20"},"c":["[20]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["137"]},{"e":"p","a":{"class":"st"},"c":["anti-Arab hate crimes in 2024, the most the FBI has ever recorded.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-20"},"c":["[20]"]}]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"inc"},"c":["\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Oct 2023"]},{"e":"p","a":{"class":"body"},"c":["In Plainfield, Illinois, days after the war in Gaza began, a landlord attacked a Palestinian American mother and her 6 year old son, Wadee Alfayoumi, who died. In 2025, the landlord was convicted of murder and hate crimes and was locked up for 53 years.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-21"},"c":["[21]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Jul 2025"]},{"e":"p","a":{"class":"body"},"c":["In Utah, an Indian Muslim mall kiosk worker is stabbed repeatedly. Federal prosecutors charge it as a hate crime.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["2025"]},{"e":"p","a":{"class":"body"},"c":["When Zohran Mamdani, a South Asian Muslim, won New York City’s mayoral primary and then the election, anti-South Asian and anti-Muslim abuse online spiked.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-2"},"c":["[2]"]}]}]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["May 2026"]},{"e":"p","a":{"class":"body"},"c":["Two teenagers attack the Islamic Center of San Diego, which also runs a school. Security guard Amin Abdullah trades fire with them and starts a lockdown, saving the 140 children inside. He would die along with Mansour Kaziha and Nadir Awad.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-47"},"c":["[47]"]}]},{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-48"},"c":["[48]"]}]}," The shooters, who met online, shared white supremacist views, livestreamed the attack wearing Nazi symbols, then would kill themselves in a car blocks away.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-51"},"c":["[51]"]}]},{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-49"},"c":["[49]"]}]}," Their writings praise the Atomwaffen Division, a neo-Nazi terror group, and they had also planned attacks on a Jewish temple and a mostly Black high school.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-50"},"c":["[50]"]}]},{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-47"},"c":["[47]"]}]}," Thankfully, due to Amin Abdullah, they never got to get inside of the mosque and they got scared off enough that they didn't commit the other attacks either, instead deciding to take the easy way out instead of facing the law."]}]},"\n",{"e":"div","a":{"class":"inc-r"},"c":[{"e":"p","a":{"class":"inc-y"},"c":["Aug 2026"]},{"e":"p","a":{"class":"body"},"c":["A 17 year old girl in North Carolina is charged as an adult with murder. Prosecutors say she had talked online with one of the shooters since January, and that they shared admiration for mass shooters and called for violence against religious and racial minorities. They say he video-called her from a phone on his helmet during the attack so she could record and share it. She also allegedly sent him one of the patches to wear.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-52"},"c":["[52]"]}]},{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-47"},"c":["[47]"]}]}," The FBI says she had several chances to warn authorities and that she knew beforehand.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-53"},"c":["[53]"]}]}," Her lawyer claims she only knew once it started happening.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-54"},"c":["[54]"]}]},{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-55"},"c":["[55]"]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":[{"e":"mark","c":["Both things are true:"]}," Hindus and Muslims both face real hate here, and Hindu nationalism hurts Muslims and Christians in India. Criticizing Hindu nationalism isn’t hating Hindus."]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["I remember back in middle school, funnily enough his name was Islam. He was Iraqi, and since this was the beginning of middle school, you could imagine what was told to him. My old friends ran a kind of soccer league at lunch and he joined and the thing is once you got to know him, he was a nice kid, but the thing is, we would get in trouble a lot for getting into fights. When I talked to him more, I understood why. A lot of these kids would say racist things to him. Now a lot of these kids probably thought these were jokes, but there was a reason why he would get mad at this. He was actually a refugee of sorts from Iraq and his family apparently had fought for Baathist Iraq, but that isn't the reason he was here. His home was taken by ISIS militants and his own brother had died. Now I can't remember if his brother died in a US missile strike gone wrong or by ISIS themselves, but that's the reason he is here. From this point of view, his family had come from a place destroyed by conflict and, to be fair, US intervention for the last 30 years, so no wonder people calling him a terrorist even as a twisted joke, he would respond in that way."]}]}]},"\n"]},"\n\n",{"e":"h3","a":{"class":"disp h-m sub"},"c":["Anti-Sikh hate"]},"\n",{"e":"p","a":{"class":"body"},"c":["Sikhs are some of the most visible South Asians in America, and their turbans get them mistaken for Muslims or Arabs. The first deadly hate crime after 9/11 and the 2012 Oak Creek shooting both targeted Sikhs (see Chapter 1).",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-6"},"c":["[6]"]}]}]},"\n",{"e":"div","a":{"class":"stats"},"c":["\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["3rd"]},{"e":"p","a":{"class":"st"},"c":["most-targeted religious group in the FBI’s 2024 hate crime data, behind Jews and Muslims, with 153 anti-Sikh victims.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-22"},"c":["[22]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn b"},"c":["226"]},{"e":"p","a":{"class":"st"},"c":["anti-Sikh hate crime incidents in 2025, the highest ever recorded, in preliminary FBI data.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-13"},"c":["[13]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["94.9M"]},{"e":"p","a":{"class":"st"},"c":["views of hateful posts about Sikhs and Indians after an August 2025 Florida truck crash involving a Sikh driver.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-23"},"c":["[23]"]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":["India’s politics split the community here too. Pro-Khalistan graffiti has shown up on Hindu temples, and activists warned against blaming all Sikhs for it before police knew who did it.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-12"},"c":["[12]"]}]}]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-red","id":"cn","aria-labelledby":"cn-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 4"]},"\n",{"e":"h2","a":{"id":"cn-h","class":"disp h-l"},"c":["Christian nationalism: a front for white nationalism"]},"\n",{"e":"p","a":{"class":"lede"},"c":["Christian nationalism is the idea that America belongs to Christians and its government should keep it that way and should adhere to its principles. Religious fanaticism is bad, obviously. But the bigger problem is what this movement is really for, using religion as a front for white nationalism."]},"\n\n",{"e":"h3","a":{"class":"h-s"},"c":["Ok, to get this part out of the way, yes the religion part is a problem too."]},"\n",{"e":"div","a":{"class":"grid3"},"c":["\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["Prayer that used to be required"]},{"e":"p","a":{"class":"sbody"},"c":["Many public schools once started the day with prayer and Bible study. Pennsylvania required at least 10 Bible passages every morning. In 1962 and 63, the Supreme Court ruled that school prayer and Bible reading required by the government is unconstitutional.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-24"},"c":["[24]"]}]}]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["Prayer coming back"]},{"e":"p","a":{"class":"sbody"},"c":["In 2025, Texas passed a law making every school board vote on a daily period of prayer and Bible reading. Students need a parent’s permission to take part though.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-25"},"c":["[25]"]}]}]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["The Ten Commandments"]},{"e":"p","a":{"class":"sbody"},"c":["Louisiana, Texas, Arkansas, and Alabama have passed laws putting the Ten Commandments in public classrooms. A federal appeals court upheld the Texas law in April 2026.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-26"},"c":["[26]"]}]}," Texas requires a version drawn from the Protestant King James Bible in every classroom, and Christian, Jewish, Hindu, Baha’i, Unitarian Universalist and nonreligious families ask the Supreme Court to step in.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-27"},"c":["[27]"]}]}," As of today, the court hasn’t yet decided whether to take the case, and with a 6-3 conservative majority, it looks likely that it wouldn't change anything anyways.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-28"},"c":["[28]"]}]}]}]},"\n"]},"\n",{"e":"figure","a":{"class":"photo"},"c":[{"e":"img","a":{"src":"../assets/img/ten-commandments-school.png","alt":"A framed Ten Commandments poster on a school hallway wall as students walk past","loading":"lazy"}}]},"\n",{"e":"p","a":{"class":"photo-c"},"c":["The Ten Commandments on a school hallway wall."]},"\n\n",{"e":"h3","a":{"class":"h-s"},"c":["Who counts as a Christian nationalist?"]},"\n",{"e":"p","a":{"class":"body"},"c":["PRRI, a polling group, sorts Americans into four groups using five statements. Here they are in plain words.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-3"},"c":["[3]"]}]}," Answer all five."]},"\n",{"e":"div","a":{"class":"qs"},"c":["\n",{"f":["cnQs"],"as":"q","c":[{"e":"div","a":{"class":"q"},"c":[{"e":"p","a":{"class":"q-t"},"c":[{"e":"span","a":{"class":"q-n"},"c":[{"h":[["q","n"]]}]},{"h":[["q","text"]]}]},{"e":"div","a":{"class":"opts","role":"group","aria-label":{"v":["q","aria"]}},"c":[{"f":["q","opts"],"as":"o","c":[{"e":"button","a":{"type":"button","class":{"v":["o","cls"]},"aria-pressed":{"v":["o","on"]}},"o":{"onClick":["o","pick"]},"c":[{"h":[["o","label"]]}]}]}]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"res","aria-live":"polite"},"c":["\n",{"e":"div","a":{"class":"col"},"c":[{"e":"p","a":{"class":"lbl"},"c":[{"h":[["cnKick"]]}]},{"e":"p","a":{"class":"res-n"},"c":[{"h":[["cnName"]]}]}]},"\n",{"e":"div","a":{"class":"col"},"c":["\n",{"e":"p","a":{"class":"body"},"c":[{"h":[["cnText"]]}]},"\n",{"e":"div","a":{"class":"groups"},"c":["\n",{"f":["cnGroups"],"as":"g","c":[{"e":"div","a":{"class":{"v":["g","cls"]}},"c":[{"e":"p","a":{"class":"grp-n"},"c":[{"h":[["g","share"]]}]},{"e":"p","a":{"class":"grp-t"},"c":[{"h":[["g","name"]]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"src"},"c":["Share of Americans in each group, 2025. A rough version of PRRI’s scale, not its exact scoring.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-3"},"c":["[3]"]}]}]},"\n",{"e":"button","a":{"type":"button","class":"btn self"},"o":{"onClick":["cnReset"]},"c":["Clear my answers"]},"\n"]},"\n"]},"\n\n",{"e":"h3","a":{"class":"disp h-m sub"},"c":["The real story: a front for white nationalism"]},"\n",{"e":"p","a":{"class":"body"},"c":["The faith talk is the cover. Look at who the movement is most afraid of: less people of other faiths than people of other races."]},"\n",{"e":"div","a":{"class":"grid2"},"c":["\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["1 · The tell"]},{"e":"p","a":{"class":"body"},"c":["Most immigrants to the US are already Christian at 58%.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-29"},"c":["[29]"]}]}," If this movement were about faith, they’d be welcome. Instead, most adherents at 67% and sympathizers at 53% agree that “immigrants are invading our country and replacing our cultural and ethnic background.”.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-3"},"c":["[3]"]}]}," Ethnic background is race, not religion. They also repeatedly say that people who cross from the Mexican border are invading our country, while literally almost all of Latin Americans are Christians.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-73"},"c":["[73]"]}]}]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["2 · The words"]},{"e":"p","a":{"class":"body"},"c":["69% of adherents agreed that immigrants entering illegally are “poisoning the blood of our country.”",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-30"},"c":["[30]"]}]}," That isn't about religion, it is about race."]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["3 · The history"]},{"e":"p","a":{"class":"body"},"c":["A hundred years ago, the Ku Klux Klan signed up millions of white Protestants and went after Catholic immigrants.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-31"},"c":["[31]"]}]}," That changed over time though. Today Catholics are a big part of the Christian nationalist movement; Vice President JD Vance is a Catholic convert tied to Catholic integralism, and Steve Bannon, one of the main minds behind the Trump campaign, a Catholic, calls himself a Christian nationalist.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-32"},"c":["[32]"]}]}," Once the Irish and Italian-Americans, the old Catholic immigrants of the day, started to be recognized as white, they were in. At the end of the day, the line was race, but over time who was white expanded."]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["4 · The scholars"]},{"e":"p","a":{"class":"body"},"c":["Sociologists Philip Gorski and Samuel Perry call it “white Christian nationalism.” Gorski says “whiteness can be signaled simply by invoking religion or patriotism in a certain way.”",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-33"},"c":["[33]"]}]}," That’s the fancy wording."]}]},"\n"]},"\n",{"e":"div","a":{"class":"pq"},"c":["\n",{"e":"p","a":{"class":"pq-t"},"c":["It often overlaps with and provides cover for white supremacy and racial subjugation."]},"\n",{"e":"p","a":{"class":"pq-by"},"c":["Christians Against Christian Nationalism, a statement signed by Christians across churches",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-34"},"c":["[34]"]}]}]},"\n"]},"\n\n",{"e":"h3","a":{"class":"h-s"},"c":["What defenders say"]},"\n",{"e":"div","a":{"class":"sides"},"c":["\n",{"e":"div","a":{"class":"side"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["It isn’t only white"]},"\n",{"e":"p","a":{"class":"body"},"c":["While white Christians are more likely to qualify, but not by much, 46% compared to 39% of Christians of color.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-3"},"c":["[3]"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"side"},"c":["\n",{"e":"p","a":{"class":"lbl"},"c":["It’s a smear"]},"\n",{"e":"p","a":{"class":"body"},"c":["A writer at the conservative Heritage Foundation, the people behind Project 2025, argues the label has no fixed meaning, so critics use it to lump ordinary conservative Christians with racists.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-35"},"c":["[35]"]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["As a brown Catholic, people always assumed I was Hindu even with the name. At this parish, I never felt discriminated against, but again, Sunnyvale is a very diverse place. I've heard from my cousins on the East Coast that they do get funny looks sometimes. I mean, whenever I tell someone I'm a Catholic here, people already get confused."]}]}]},"\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["Another thing I don't like is how normalized it is for a Bible verse to be a whole reason for a policy. Like for example, while there are good points on the pro-life side you could use, Republicans always point to Bible verses. Imagine if a Muslim made a policy and started quoting the Quran, people would start a crusade, but if it's from the Bible, it's just normal."]}]}]},"\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["My take on Christian nationalism is bad in two ways. Not only does it force people to adhere to the rules of a religion that a lot of the country doesn't follow. It also doesn't adhere to it correctly, while Jesus today would have had socially conservative stances, Jesus would have been a socialist to them. Think of Luke 3:11, Matthew 6:24, Matthew 19:21, and so much more. These people just use the passages they like and ignore the rest to enact their right wing agenda. I do believe some of these Christian nationalists aren't racist either, but either way that just means they hate non-Christians, like how in India it isn't based on skin color as much as religion. So it's either racist while also using religious rhetoric or it's genuine religious nationalism, which isn't a great option either since they follow an extreme right wing version of Christianity while obviously forcing everybody to be Christian."]}]}]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-paper","id":"mirror","aria-labelledby":"mirror-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 5"]},"\n",{"e":"h2","a":{"id":"mirror-h","class":"disp h-l"},"c":["The mirror"]},"\n",{"e":"p","a":{"class":"lede"},"c":["Hindu nationalism in India and Christian nationalism in America use the same playbook with a different holy book. Pick a move to see both sides."]},"\n",{"e":"div","a":{"class":"tg","role":"group","aria-label":"Pick a move"},"c":["\n",{"f":["mirTabs"],"as":"m","c":[{"e":"button","a":{"type":"button","class":{"v":["m","cls"]},"aria-pressed":{"v":["m","on"]}},"o":{"onClick":["m","pick"]},"c":[{"h":[["m","label"]]}]}]},"\n"]},"\n",{"i":["flipShow"],"c":["\n",{"e":"div","a":{"class":"tg tg-s","role":"group","aria-label":"Follow one faith"},"c":["\n",{"f":["flipTabs"],"as":"f","c":[{"e":"button","a":{"type":"button","class":{"v":["f","cls"]},"aria-pressed":{"v":["f","on"]}},"o":{"onClick":["f","pick"]},"c":[{"h":[["f","label"]]}]}]},"\n"]},"\n"]},"\n",{"e":"article","a":{"class":"mir","aria-live":"polite"},"c":["\n",{"e":"div","a":{"class":"mir-s"},"c":["\n",{"e":"p","a":{"class":"mir-c in"},"c":["India"]},"\n",{"e":"p","a":{"class":"mir-n"},"c":[{"h":[["mir","inN"]]}]},"\n",{"e":"p","a":{"class":"body"},"c":[{"f":["mir","inT"],"as":"sg3","c":[{"h":[["sg3","t"]]},{"f":["sg3","refs"],"as":"rf3","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf3","href"]}},"c":[{"h":[["rf3","lab"]]}]}]}]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"mir-mid","aria-hidden":"true"},"c":[{"e":"span"}]},"\n",{"e":"div","a":{"class":"mir-s"},"c":["\n",{"e":"p","a":{"class":"mir-c us"},"c":["America"]},"\n",{"e":"p","a":{"class":"mir-n"},"c":[{"h":[["mir","usN"]]}]},"\n",{"e":"p","a":{"class":"body"},"c":[{"f":["mir","usT"],"as":"sg4","c":[{"h":[["sg4","t"]]},{"f":["sg4","refs"],"as":"rf4","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf4","href"]}},"c":[{"h":[["rf4","lab"]]}]}]}]}]}]},"\n"]},"\n"]},"\n",{"e":"div","a":{"class":"same"},"c":[{"e":"p","a":{"class":"lbl"},"c":["The same move"]},{"e":"p","a":{"class":"body"},"c":[{"h":[["mir","same"]]}]}]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My experience"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My experience"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["The thing as stated before technically I'm part of the group Christian nationalists should care about, but when it comes down to it, I'm brown, and to a lot of these religious people, they don't know there are even Christians in India, so they just lump me into Hindu or Muslim categories. In truth I'm like Trevor. He's both black and white, but for a majority of the story he never really fits in with either.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-66"},"c":["[66]"]}]}," The same is true in my case. I feel I am both Indian and Catholic but a lot of the time it just feels like I'm neither."]}]}]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-dark","id":"cycle","aria-labelledby":"cycle-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n"},"c":["Chapter 6"]},"\n",{"e":"h2","a":{"id":"cycle-h","class":"disp h-l"},"c":["The cycle of hate"]},"\n",{"e":"p","a":{"class":"lede"},"c":["Hate doesn’t stay in one country or one religion. The group that’s the target in one place can be the majority somewhere else. Tap each step."]},"\n",{"e":"div","a":{"class":"ring","role":"group","aria-label":"Steps of the cycle"},"c":["\n",{"f":["cycSteps"],"as":"s","c":[{"e":"button","a":{"type":"button","class":{"v":["s","cls"]},"aria-pressed":{"v":["s","on"]}},"o":{"onClick":["s","pick"]},"c":[{"e":"span","a":{"class":"ring-n"},"c":[{"h":[["s","n"]]}]},{"e":"span","a":{"class":"ring-l"},"c":[{"h":[["s","label"]]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"ring-back"},"c":["and back to 1"]},"\n",{"e":"article","a":{"class":"cyc","aria-live":"polite"},"c":["\n",{"e":"div","a":{"class":"cyc-h"},"c":[{"e":"h3","a":{"class":"h-s"},"c":[{"h":[["cyc","title"]]}]},{"e":"p","a":{"class":"body"},"c":[{"h":[["cyc","t"]]}]}]},"\n",{"e":"div","a":{"class":"col"},"c":[{"e":"p","a":{"class":"lbl"},"c":["In India"]},{"e":"p","a":{"class":"body"},"c":[{"f":["cyc","inT"],"as":"sg5","c":[{"h":[["sg5","t"]]},{"f":["sg5","refs"],"as":"rf5","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf5","href"]}},"c":[{"h":[["rf5","lab"]]}]}]}]}]}]}]},"\n",{"e":"div","a":{"class":"col"},"c":[{"e":"p","a":{"class":"lbl"},"c":["In America"]},{"e":"p","a":{"class":"body"},"c":[{"f":["cyc","usT"],"as":"sg6","c":[{"h":[["sg6","t"]]},{"f":["sg6","refs"],"as":"rf6","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf6","href"]}},"c":[{"h":[["rf6","lab"]]}]}]}]}]}]}]},"\n"]},"\n\n",{"e":"h3","a":{"class":"h-s"},"c":["Easier to see when it’s aimed at you"]},"\n",{"e":"div","a":{"class":"stats"},"c":["\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn b"},"c":["81%"]},{"e":"p","a":{"class":"st"},"c":["of Indian Americans saw the 2017 Charlottesville rally as a sign of a growing threat to minorities in America.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["69%"]},{"e":"p","a":{"class":"st"},"c":["were concerned about Hindu majoritarianism in India.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n",{"e":"div","a":{"class":"stat"},"c":[{"e":"p","a":{"class":"sn"},"c":["2 in 3"]},{"e":"p","a":{"class":"st"},"c":["Hindus, roughly, saw Modi’s 2024 “infiltrators” remarks as a threat, the lowest of any religion. Hindus were the only group with a real gap between the two.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n"]},"\n",{"e":"p","a":{"class":"body"},"c":["People see the hate aimed at them more clearly than the hate done in their name. That’s how the cycle keeps going."]},"\n\n",{"e":"h3","a":{"class":"h-s"},"c":["Who’s breaking it"]},"\n",{"e":"div","a":{"class":"grid3"},"c":["\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["A stranger in Kansas"]},{"e":"p","a":{"class":"sbody"},"c":["In the earlier chapter, we mentioned that when the two Indian engineers were shot in a bar, a man chased the shooter. That man, Ian Grillot, a stranger, helped walk him out initially when he was screaming “get out of my country”, and when the man came back and started shooting, he chased him down as he tried to escape and got shot too.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-7"},"c":["[7]"]}]}]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["Christians, about their “own” side"]},{"e":"p","a":{"class":"sbody"},"c":["The Christians Against Christian Nationalism statement is Christians saying no to the movement that claims to speak for them.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-34"},"c":["[34]"]}]}]}]},"\n",{"e":"div","a":{"class":"item"},"c":[{"e":"p","a":{"class":"lbl"},"c":["Indian Americans, about caste"]},{"e":"p","a":{"class":"sbody"},"c":["Most Indian Americans support measures to outlaw caste discrimination, even though only 7% said they had faced it themselves.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}]}]},"\n"]},"\n\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-blue fin-s","id":"end","aria-labelledby":"end-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"p","a":{"class":"ch-n","id":"end-h"},"c":["Conclusion"]},"\n",{"e":"div","a":{"class":"mes"},"c":["\n",{"e":"aside","a":{"class":"me me-done","aria-label":"My conclusion"},"c":[{"e":"p","a":{"class":"me-k"},"c":["My conclusion"]},{"e":"div","a":{"class":"me-t"},"c":[{"e":"p","c":["While I said at the beginning that I am someone who feels as if he is American and Indian yet fit into none, the same way Trevor feels white and black but feels none.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-66"},"c":["[66]"]}]}," There are certainly moments where on the flip side I am accepted by both. Despite how negative this website has put these issues, as shown as the short section in the end, the pattern is changing. Within the Indian diaspora, 69% of people felt concerned about Hindu nationalism in India.",{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":"#ref-1"},"c":["[1]"]}]}," In the US we just saw our strongest rebuke of the type of exclusionary populism that has fueled these issues so far. As stated before, especially for America, I still believe in these countries. I believe that America is a nation where anyone can be an American, unlike any other country, and that through thick and thin, progress will prevail over the forces pulling it back, like the times before in this glorious nation. I believe the world will eventually move past the cycle of hate, because at the end of the day"]}]}]},"\n"]},"\n",{"e":"div","a":{"class":"fin"},"c":["\n",{"e":"p","a":{"class":"fin-l"},"c":["Nobody picks the country, the skin color, the caste, or the faith they are born into."]},"\n",{"e":"p","a":{"class":"fin-l"},"c":["The cycle only works if we forget that."]},"\n",{"e":"p","a":{"class":"fin-l"},"c":["The cycle only works if we decide to continue discriminating against or judging people based on things they can’t control."]},"\n",{"e":"p","a":{"class":"fin-l"},"c":["The cycle only works if we forget one thing: that we all belong to one race at the end of the day."]},"\n",{"e":"p","a":{"class":"fin-x"},"c":["The human race."]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-paper","id":"sources","aria-labelledby":"sources-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"div","a":{"class":"srch"},"c":[{"e":"h2","a":{"id":"sources-h","class":"disp h-m"},"c":["Sources"]}]},"\n",{"e":"ol","a":{"class":"srcl"},"c":["\n",{"e":"li","a":{"id":"ref-1"},"c":[{"e":"span","a":{"class":"srcn"},"c":["1"]},{"e":"span","a":{"class":"srct"},"c":["Badrinathan, Sumitra, et al. “How Indian Americans Live: Results From the 2024 Indian American Attitudes Survey.” ",{"e":"i","c":["Carnegie Endowment for International Peace"]},", 7 July 2025, ",{"e":"a","a":{"href":"https://carnegieendowment.org/research/2025/07/indian-americans-social-survey-data","target":"_blank","rel":"noopener"},"c":["carnegieendowment.org/research/2025/07/indian-americans-social-survey-data"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-2"},"c":[{"e":"span","a":{"class":"srcn"},"c":["2"]},{"e":"span","a":{"class":"srct"},"c":["“Anti-South Asian ‘Hate Speech’ Has Exploded Online in US, Report Finds.” ",{"e":"i","c":["Al Jazeera"]},", 28 Sept. 2026, ",{"e":"a","a":{"href":"https://www.aljazeera.com/news/2026/9/28/anti-south-asian-hate-speech-has-exploded-online-in-us-new-report-finds","target":"_blank","rel":"noopener"},"c":["www.aljazeera.com/news/2026/9/28/anti-south-asian-hate-speech-has-exploded-online-in-us-new-report-finds"]},". On the Center for the Study of Organized Hate report ",{"e":"i","c":["The Rising Tide of Anti-South Asian Hate in the United States"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-3"},"c":[{"e":"span","a":{"class":"srcn"},"c":["3"]},{"e":"span","a":{"class":"srct"},"c":["“Mapping Christian Nationalism Across the 50 States: Insights from PRRI’s 2025 American Values Atlas.” ",{"e":"i","c":["PRRI"]},", 17 Feb. 2026, ",{"e":"a","a":{"href":"https://prri.org/research/mapping-christian-nationalism-across-the-50-states-insights-from-prris-2025-american-values-atlas/","target":"_blank","rel":"noopener"},"c":["prri.org/research/mapping-christian-nationalism-across-the-50-states-insights-from-prris-2025-american-values-atlas/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-4"},"c":[{"e":"span","a":{"class":"srcn"},"c":["4"]},{"e":"span","a":{"class":"srct"},"c":["“Bhagat Singh Thind.” ",{"e":"i","c":["National Park Service"]},", ",{"e":"a","a":{"href":"https://www.nps.gov/people/bhagat-singh-thind.htm","target":"_blank","rel":"noopener"},"c":["www.nps.gov/people/bhagat-singh-thind.htm"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-5"},"c":[{"e":"span","a":{"class":"srcn"},"c":["5"]},{"e":"span","a":{"class":"srct"},"c":["Banerjee, Isha. “The Dotbusters Were Not ‘A Joke.’” ",{"e":"i","c":["The Juggernaut"]},", 23 May 2024, ",{"e":"a","a":{"href":"https://www.thejuggernaut.com/dotbusters-attacks-anti-indian-hate-crimes-history","target":"_blank","rel":"noopener"},"c":["www.thejuggernaut.com/dotbusters-attacks-anti-indian-hate-crimes-history"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-6"},"c":[{"e":"span","a":{"class":"srcn"},"c":["6"]},{"e":"span","a":{"class":"srct"},"c":["“Remembering the Oak Creek Killings, a Harbinger of White Supremacist Violence.” ",{"e":"i","c":["NPR"]},", 5 Aug. 2022, ",{"e":"a","a":{"href":"https://www.npr.org/2022/08/05/1115931555/remembering-the-oak-creek-killings-a-harbinger-of-white-supremacist-violence","target":"_blank","rel":"noopener"},"c":["www.npr.org/2022/08/05/1115931555/remembering-the-oak-creek-killings-a-harbinger-of-white-supremacist-violence"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-7"},"c":[{"e":"span","a":{"class":"srcn"},"c":["7"]},{"e":"span","a":{"class":"srct"},"c":["United States, Department of Justice, Office of Public Affairs. “Kansas Man Pleads Guilty to Hate Crime and Firearm Offenses in Shooting of Two Indian Nationals and Third Man at a Bar.” 21 May 2018, ",{"e":"a","a":{"href":"https://www.justice.gov/opa/pr/kansas-man-pleads-guilty-hate-crime-and-firearm-offenses-shooting-two-indian-nationals-and","target":"_blank","rel":"noopener"},"c":["www.justice.gov/opa/pr/kansas-man-pleads-guilty-hate-crime-and-firearm-offenses-shooting-two-indian-nationals-and"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-8"},"c":[{"e":"span","a":{"class":"srcn"},"c":["8"]},{"e":"span","a":{"class":"srct"},"c":["“Updates to Race/Ethnicity Standards for Our Nation.” ",{"e":"i","c":["U.S. Census Bureau"]},", ",{"e":"a","a":{"href":"https://www.census.gov/about/our-research/race-ethnicity/standards-updates.html","target":"_blank","rel":"noopener"},"c":["www.census.gov/about/our-research/race-ethnicity/standards-updates.html"]},". On the 2024 revision of OMB’s SPD 15."]}]},"\n",{"e":"li","a":{"id":"ref-9"},"c":[{"e":"span","a":{"class":"srcn"},"c":["9"]},{"e":"span","a":{"class":"srct"},"c":["“Indian Americans: A Survey Data Snapshot.” ",{"e":"i","c":["Pew Research Center"]},", 6 Aug. 2024, ",{"e":"a","a":{"href":"https://www.pewresearch.org/race-and-ethnicity/2024/08/06/indian-americans-a-survey-data-snapshot/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/race-and-ethnicity/2024/08/06/indian-americans-a-survey-data-snapshot/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-10"},"c":[{"e":"span","a":{"class":"srcn"},"c":["10"]},{"e":"span","a":{"class":"srct"},"c":["“Anti-South Asian Online Hate Surged in Extremist Spaces after Election, Report Says.” ",{"e":"i","c":["NBC News"]},", 2025, ",{"e":"a","a":{"href":"https://www.nbcnews.com/news/asian-america/anti-south-asian-online-hate-surged-rcna193006","target":"_blank","rel":"noopener"},"c":["www.nbcnews.com/news/asian-america/anti-south-asian-online-hate-surged-rcna193006"]},". On Stop AAPI Hate data."]}]},"\n",{"e":"li","a":{"id":"ref-11"},"c":[{"e":"span","a":{"class":"srcn"},"c":["11"]},{"e":"span","a":{"class":"srct"},"c":["“After Another Temple Vandalization, the BAPS Hindu Community Prays for Peace.” ",{"e":"i","c":["Religion News Service"]},", 11 Mar. 2025, ",{"e":"a","a":{"href":"https://religionnews.com/2025/03/11/after-another-temple-vandalization-the-baps-hindu-community-prays-for-peace/","target":"_blank","rel":"noopener"},"c":["religionnews.com/2025/03/11/after-another-temple-vandalization-the-baps-hindu-community-prays-for-peace/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-12"},"c":[{"e":"span","a":{"class":"srcn"},"c":["12"]},{"e":"span","a":{"class":"srct"},"c":["Bharath, Deepa. “Southern California Hindu Temple Desecrated with Anti-India and Anti-Hindu Graffiti Calls for Peace.” ",{"e":"i","c":["Associated Press"]},", 17 Mar. 2025. ",{"e":"i","c":["News4JAX"]},", ",{"e":"a","a":{"href":"https://www.news4jax.com/news/national/2025/03/17/southern-california-hindu-temple-desecrated-with-anti-india-and-anti-hindu-graffiti-calls-for-peace/","target":"_blank","rel":"noopener"},"c":["www.news4jax.com/news/national/2025/03/17/southern-california-hindu-temple-desecrated-with-anti-india-and-anti-hindu-graffiti-calls-for-peace/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-13"},"c":[{"e":"span","a":{"class":"srcn"},"c":["13"]},{"e":"span","a":{"class":"srct"},"c":["“2025 FBI Hate Crime Data Reveals Threats to Asian American Communities.” ",{"e":"i","c":["Asian Americans Advancing Justice | AAJC"]},", 23 Apr. 2026, ",{"e":"a","a":{"href":"https://advancingjustice-aajc.org/press-release/2025-fbi-hate-crime-data-reveals-threats-asian-american-communities","target":"_blank","rel":"noopener"},"c":["advancingjustice-aajc.org/press-release/2025-fbi-hate-crime-data-reveals-threats-asian-american-communities"]},". On preliminary FBI data."]}]},"\n",{"e":"li","a":{"id":"ref-14"},"c":[{"e":"span","a":{"class":"srcn"},"c":["14"]},{"e":"span","a":{"class":"srct"},"c":["Rajagopal, Raju. “US Hate Crimes Statistics: All Minorities Face a Common Enemy in the Form of Supremacist Ideologies.” ",{"e":"i","c":["Scroll"]},", 29 Oct. 2025, ",{"e":"a","a":{"href":"https://scroll.in/article/1088018/us-hate-crimes-statistics-all-minorities-face-a-common-enemy-in-the-form-of-supremacist-ideologies","target":"_blank","rel":"noopener"},"c":["scroll.in/article/1088018/us-hate-crimes-statistics-all-minorities-face-a-common-enemy-in-the-form-of-supremacist-ideologies"]},". Opinion."]}]},"\n",{"e":"li","a":{"id":"ref-15"},"c":[{"e":"span","a":{"class":"srcn"},"c":["15"]},{"e":"span","a":{"class":"srct"},"c":["“Newsom Vetoes Caste Discrimination Bill.” ",{"e":"i","c":["CalMatters"]},", Oct. 2023, ",{"e":"a","a":{"href":"https://calmatters.org/politics/2023/10/caste-discrimination-newsom/","target":"_blank","rel":"noopener"},"c":["calmatters.org/politics/2023/10/caste-discrimination-newsom/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-16"},"c":[{"e":"span","a":{"class":"srcn"},"c":["16"]},{"e":"span","a":{"class":"srct"},"c":["Kramer, Stephanie. “Religious Composition of India.” ",{"e":"i","c":["Pew Research Center"]},", 21 Sept. 2021, ",{"e":"a","a":{"href":"https://www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/religion/2021/09/21/religious-composition-of-india/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-17"},"c":[{"e":"span","a":{"class":"srcn"},"c":["17"]},{"e":"span","a":{"class":"srct"},"c":["“Demographic Portrait of Muslim Americans.” ",{"e":"i","c":["Pew Research Center"]},", 26 July 2017, ",{"e":"a","a":{"href":"https://www.pewresearch.org/religion/2017/07/26/demographic-portrait-of-muslim-americans/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/religion/2017/07/26/demographic-portrait-of-muslim-americans/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-18"},"c":[{"e":"span","a":{"class":"srcn"},"c":["18"]},{"e":"span","a":{"class":"srct"},"c":["“Timeline: A History of Violence against Sikhs in the Wake of 9/11.” ",{"e":"i","c":["Time"]},", 6 Aug. 2012, ",{"e":"a","a":{"href":"https://newsfeed.time.com/?p=163047","target":"_blank","rel":"noopener"},"c":["newsfeed.time.com/?p=163047"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-19"},"c":[{"e":"span","a":{"class":"srcn"},"c":["19"]},{"e":"span","a":{"class":"srct"},"c":["“CAIR’s 2026 Civil Rights Report Showing the ‘Right to Be Different’ Narrowed in the Past Year.” ",{"e":"i","c":["CAIR Philadelphia"]},", Mar. 2026, ",{"e":"a","a":{"href":"https://pa.cair.com/pressrelease/2026-civil-rights-report/","target":"_blank","rel":"noopener"},"c":["pa.cair.com/pressrelease/2026-civil-rights-report/"]},". Advocacy-group count."]}]},"\n",{"e":"li","a":{"id":"ref-20"},"c":[{"e":"span","a":{"class":"srcn"},"c":["20"]},{"e":"span","a":{"class":"srct"},"c":["“Anti-Muslim Violence (US).” ",{"e":"i","c":["EBSCO Research Starters"]},", ",{"e":"a","a":{"href":"https://www.ebsco.com/research-starters/ethnic-and-cultural-studies/anti-muslim-violence-us","target":"_blank","rel":"noopener"},"c":["www.ebsco.com/research-starters/ethnic-and-cultural-studies/anti-muslim-violence-us"]},". On FBI hate crime data."]}]},"\n",{"e":"li","a":{"id":"ref-21"},"c":[{"e":"span","a":{"class":"srcn"},"c":["21"]},{"e":"span","a":{"class":"srct"},"c":["“Illinois Landlord Sentenced to 53 Years in Prison for Hate-Crime Murder of Palestinian American Boy.” ",{"e":"i","c":["Associated Press"]},", 2 May 2025. ",{"e":"i","c":["PBS News"]},", ",{"e":"a","a":{"href":"https://www.pbs.org/newshour/nation/illinois-landlord-sentenced-to-53-years-in-prison-for-hate-crime-murder-of-palestinian-american-boy","target":"_blank","rel":"noopener"},"c":["www.pbs.org/newshour/nation/illinois-landlord-sentenced-to-53-years-in-prison-for-hate-crime-murder-of-palestinian-american-boy"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-22"},"c":[{"e":"span","a":{"class":"srcn"},"c":["22"]},{"e":"span","a":{"class":"srct"},"c":["“Sikhs Remain Third Most Targeted Religious Group in US Hate Crimes: FBI Data.” ",{"e":"i","c":["New India Abroad"]},", Aug. 2025, ",{"e":"a","a":{"href":"https://www.newindiaabroad.com/english/indian%20diaspora%20community/sikhs-remain-third-most-targeted-religious-group-in-us-hate-crimes-fbi-data","target":"_blank","rel":"noopener"},"c":["www.newindiaabroad.com/english/indian%20diaspora%20community/sikhs-remain-third-most-targeted-religious-group-in-us-hate-crimes-fbi-data"]},". On Sikh Coalition analysis of FBI data."]}]},"\n",{"e":"li","a":{"id":"ref-23"},"c":[{"e":"span","a":{"class":"srcn"},"c":["23"]},{"e":"span","a":{"class":"srct"},"c":["“Anti-Indian Racism on X on the Rise: Report.” ",{"e":"i","c":["The American Bazaar"]},", 18 Sept. 2025, ",{"e":"a","a":{"href":"https://americanbazaaronline.com/?p=467757","target":"_blank","rel":"noopener"},"c":["americanbazaaronline.com/?p=467757"]},". On a Center for the Study of Organized Hate report."]}]},"\n",{"e":"li","a":{"id":"ref-24"},"c":[{"e":"span","a":{"class":"srcn"},"c":["24"]},{"e":"span","a":{"class":"srct"},"c":["“School District of Abington Township v. Schempp.” ",{"e":"i","c":["Encyclopaedia Britannica"]},", ",{"e":"a","a":{"href":"https://www.britannica.com/topic/School-District-of-Abington-Township-v-Schempp","target":"_blank","rel":"noopener"},"c":["www.britannica.com/topic/School-District-of-Abington-Township-v-Schempp"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-25"},"c":[{"e":"span","a":{"class":"srcn"},"c":["25"]},{"e":"span","a":{"class":"srct"},"c":["Kamal, Sameea. “Prayer Period in Schools Backed by Texas Legislature.” ",{"e":"i","c":["The Texas Tribune"]},", 22 May 2025, ",{"e":"a","a":{"href":"https://www.texastribune.org/2025/05/22/texas-school-prayer-period-house-approval/","target":"_blank","rel":"noopener"},"c":["www.texastribune.org/2025/05/22/texas-school-prayer-period-house-approval/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-26"},"c":[{"e":"span","a":{"class":"srcn"},"c":["26"]},{"e":"span","a":{"class":"srct"},"c":["Stengle, Jamie. “Texas Can Require Public Schools to Display Ten Commandments in Classrooms, Court Rules.” ",{"e":"i","c":["Associated Press"]},", 22 Apr. 2026. ",{"e":"i","c":["The Free Speech Center at MTSU"]},", ",{"e":"a","a":{"href":"https://firstamendment.mtsu.edu/?p=25359","target":"_blank","rel":"noopener"},"c":["firstamendment.mtsu.edu/?p=25359"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-27"},"c":[{"e":"span","a":{"class":"srcn"},"c":["27"]},{"e":"span","a":{"class":"srct"},"c":["“Texas Families Urge U.S. Supreme Court to Take Case on Texas Law Requiring Ten Commandments in Public School Classrooms.” ",{"e":"i","c":["ACLU"]},", 17 Aug. 2026, ",{"e":"a","a":{"href":"https://www.aclu.org/press-releases/texas-families-urge-u-s-supreme-court-to-take-case-on-texas-law-requiring-ten-commandments-in-public-school-classrooms","target":"_blank","rel":"noopener"},"c":["www.aclu.org/press-releases/texas-families-urge-u-s-supreme-court-to-take-case-on-texas-law-requiring-ten-commandments-in-public-school-classrooms"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-28"},"c":[{"e":"span","a":{"class":"srcn"},"c":["28"]},{"e":"span","a":{"class":"srct"},"c":["“Nathan v. Alamo Heights Independent School District.” ",{"e":"i","c":["SCOTUSblog"]},", ",{"e":"a","a":{"href":"https://www.scotusblog.com/cases/nathan-v-alamo-heights-independent-school-district/","target":"_blank","rel":"noopener"},"c":["www.scotusblog.com/cases/nathan-v-alamo-heights-independent-school-district/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-29"},"c":[{"e":"span","a":{"class":"srcn"},"c":["29"]},{"e":"span","a":{"class":"srct"},"c":["Smith, Gregory A., et al. “Religious Landscape Study: Executive Summary.” ",{"e":"i","c":["Pew Research Center"]},", 26 Feb. 2025, ",{"e":"a","a":{"href":"https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/religion/2025/02/26/religious-landscape-study-executive-summary/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-30"},"c":[{"e":"span","a":{"class":"srcn"},"c":["30"]},{"e":"span","a":{"class":"srct"},"c":["“Christian Nationalism Across All 50 States: Insights from PRRI’s 2024 American Values Atlas.” ",{"e":"i","c":["PRRI"]},", 4 Feb. 2025, ",{"e":"a","a":{"href":"https://prri.org/research/christian-nationalism-across-all-50-states-insights-from-prris-2024-american-values-atlas/","target":"_blank","rel":"noopener"},"c":["prri.org/research/christian-nationalism-across-all-50-states-insights-from-prris-2024-american-values-atlas/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-31"},"c":[{"e":"span","a":{"class":"srcn"},"c":["31"]},{"e":"span","a":{"class":"srct"},"c":["Little, Becky. “How Prohibition Fueled the Rise of the Ku Klux Klan.” ",{"e":"i","c":["History"]},", ",{"e":"a","a":{"href":"https://www.history.com/news/kkk-terror-during-prohibition","target":"_blank","rel":"noopener"},"c":["www.history.com/news/kkk-terror-during-prohibition"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-32"},"c":[{"e":"span","a":{"class":"srcn"},"c":["32"]},{"e":"span","a":{"class":"srct"},"c":["“Catholic Christian Nationalism Is Having a Moment.” ",{"e":"i","c":["National Catholic Reporter"]},", 2024, ",{"e":"a","a":{"href":"https://ncronline.org/news/catholic-christian-nationalism-having-moment","target":"_blank","rel":"noopener"},"c":["ncronline.org/news/catholic-christian-nationalism-having-moment"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-33"},"c":[{"e":"span","a":{"class":"srcn"},"c":["33"]},{"e":"span","a":{"class":"srct"},"c":["Miller, Eric C. “Why Trump’s MAGA Resonates With White Christian Nationalism.” Interview with Philip S. Gorski. ",{"e":"i","c":["ARC"]},", John C. Danforth Center on Religion and Politics, 6 June 2022, ",{"e":"a","a":{"href":"https://arcmag.org/why-trumps-maga-resonates-with-white-christian-nationalism/","target":"_blank","rel":"noopener"},"c":["arcmag.org/why-trumps-maga-resonates-with-white-christian-nationalism/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-34"},"c":[{"e":"span","a":{"class":"srcn"},"c":["34"]},{"e":"span","a":{"class":"srct"},"c":["“Christians Against Christian Nationalism: Statement of Principles.” ",{"e":"i","c":["BJC"]},", 2019, ",{"e":"a","a":{"href":"https://bjconline.org/statement","target":"_blank","rel":"noopener"},"c":["bjconline.org/statement"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-35"},"c":[{"e":"span","a":{"class":"srcn"},"c":["35"]},{"e":"span","a":{"class":"srct"},"c":["Augros, Gillian Richards. “The Dog Whistle of ‘Christian Nationalism.’” ",{"e":"i","c":["The Heritage Foundation"]},", 9 May 2023, ",{"e":"a","a":{"href":"https://www.heritage.org/conservatism/commentary/the-dog-whistle-christian-nationalism","target":"_blank","rel":"noopener"},"c":["www.heritage.org/conservatism/commentary/the-dog-whistle-christian-nationalism"]},". Opinion."]}]},"\n",{"e":"li","a":{"id":"ref-36"},"c":[{"e":"span","a":{"class":"srcn"},"c":["36"]},{"e":"span","a":{"class":"srct"},"c":["“For Most of India’s Hindus, Religious and National Identities Are Closely Linked.” ",{"e":"i","c":["Pew Research Center"]},", 20 July 2021, ",{"e":"a","a":{"href":"https://www.pewresearch.org/short-reads/2021/07/20/for-most-of-indias-hindus-religious-and-national-identities-are-closely-linked/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/short-reads/2021/07/20/for-most-of-indias-hindus-religious-and-national-identities-are-closely-linked/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-37"},"c":[{"e":"span","a":{"class":"srcn"},"c":["37"]},{"e":"span","a":{"class":"srct"},"c":["“Faith: Few Strong Links to National Identity.” ",{"e":"i","c":["Pew Research Center"]},", 1 Feb. 2017, ",{"e":"a","a":{"href":"https://www.pewresearch.org/global/2017/02/01/faith-few-strong-links-to-national-identity/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/global/2017/02/01/faith-few-strong-links-to-national-identity/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-38"},"c":[{"e":"span","a":{"class":"srcn"},"c":["38"]},{"e":"span","a":{"class":"srct"},"c":["“Civil Society Groups Raise Alarm over Maharashtra’s Proposed ‘Dharma Swatantrya Adhiniyam, 2026.’” ",{"e":"i","c":["People’s Union for Civil Liberties"]},", Mar. 2026, ",{"e":"a","a":{"href":"https://pucl.org/manage-press-stateme/civil-society-groups-raise-alarm-over-maharashtras-proposed-dharma-swatantrya-adhiniyam-2026/","target":"_blank","rel":"noopener"},"c":["pucl.org/manage-press-stateme/civil-society-groups-raise-alarm-over-maharashtras-proposed-dharma-swatantrya-adhiniyam-2026/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-39"},"c":[{"e":"span","a":{"class":"srcn"},"c":["39"]},{"e":"span","a":{"class":"srct"},"c":["“India’s 13th State Enacts Anti-Conversion Law as Church Warns of Misuse.” ",{"e":"i","c":["UCA News"]},", 2026, ",{"e":"a","a":{"href":"https://www.ucanews.com/news/indias-13th-state-enacts-anti-conversion-law-as-church-warns-of-misuse/114599","target":"_blank","rel":"noopener"},"c":["www.ucanews.com/news/indias-13th-state-enacts-anti-conversion-law-as-church-warns-of-misuse/114599"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-40"},"c":[{"e":"span","a":{"class":"srcn"},"c":["40"]},{"e":"span","a":{"class":"srct"},"c":["Minj, Bijay Kumar. “500% Rise in Attacks on Christians in India Triggers Alarm.” ",{"e":"i","c":["UCA News"]},", 7 Nov. 2025, ",{"e":"a","a":{"href":"https://www.ucanews.com/amp/500-rise-in-attacks-on-christians-in-india-triggers-alarm/110878","target":"_blank","rel":"noopener"},"c":["www.ucanews.com/amp/500-rise-in-attacks-on-christians-in-india-triggers-alarm/110878"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-41"},"c":[{"e":"span","a":{"class":"srcn"},"c":["41"]},{"e":"span","a":{"class":"srct"},"c":["Lee, Jennifer, and Karthick Ramakrishnan. “Who Counts as Asian.” ",{"e":"i","c":["Ethnic and Racial Studies"]},", vol. 43, no. 10, 2020, pp. 1733–56, ",{"e":"a","a":{"href":"https://doi.org/10.1080/01419870.2019.1671600","target":"_blank","rel":"noopener"},"c":["doi.org/10.1080/01419870.2019.1671600"]},". On the 2016 National Asian American Survey."]}]},"\n",{"e":"li","a":{"id":"ref-42"},"c":[{"e":"span","a":{"class":"srcn"},"c":["42"]},{"e":"span","a":{"class":"srct"},"c":["Ruiz, Neil G., et al. “Asian Identity in the U.S.” ",{"e":"i","c":["Diverse Cultures and Shared Experiences Shape Asian American Identities"]},", Pew Research Center, 8 May 2023, ",{"e":"a","a":{"href":"https://www.pewresearch.org/race-and-ethnicity/2023/05/08/asian-identity-in-the-us/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/race-and-ethnicity/2023/05/08/asian-identity-in-the-us/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-43"},"c":[{"e":"span","a":{"class":"srcn"},"c":["43"]},{"e":"span","a":{"class":"srct"},"c":["“44% of Americans Can’t Name a Famous Living Asian American.” ",{"e":"i","c":["NBC News"]},", 2023, ",{"e":"a","a":{"href":"https://www.nbcnews.com/news/asian-america/44-americans-cant-name-living-asian-american-rcna82714","target":"_blank","rel":"noopener"},"c":["www.nbcnews.com/news/asian-america/44-americans-cant-name-living-asian-american-rcna82714"]},". On the 2023 STAATUS Index."]}]},"\n",{"e":"li","a":{"id":"ref-44"},"c":[{"e":"span","a":{"class":"srcn"},"c":["44"]},{"e":"span","a":{"class":"srct"},"c":["Karmarkar, Richa. “Three Shootings at Utah Hare Krishna Temple Raise Concerns about Hate, Safety.” ",{"e":"i","c":["Religion News Service"]},", 1 July 2025, ",{"e":"a","a":{"href":"https://religionnews.com/2025/07/01/three-shooting-incidents-at-a-utah-hare-krishna-temple-raise-concerns-for/","target":"_blank","rel":"noopener"},"c":["religionnews.com/2025/07/01/three-shooting-incidents-at-a-utah-hare-krishna-temple-raise-concerns-for/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-45"},"c":[{"e":"span","a":{"class":"srcn"},"c":["45"]},{"e":"span","a":{"class":"srct"},"c":["“‘We Have Arrived’: Mammoth Deity Statues Announce Hindus’ Rising Status in the West.” ",{"e":"i","c":["Religion News Service"]},", Sept. 2025, ",{"e":"a","a":{"href":"https://religionnews.com/?p=4221700","target":"_blank","rel":"noopener"},"c":["religionnews.com/?p=4221700"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-46"},"c":[{"e":"span","a":{"class":"srcn"},"c":["46"]},{"e":"span","a":{"class":"srct"},"c":["Bharath, Deepa. “Community Leaders Say Foiled Illinois Mass Shooting Was Result of Surge in Anti-Hindu Hate Online.” ",{"e":"i","c":["Associated Press"]},", 17 Oct. 2026. ",{"e":"i","c":["Cleveland 19 News"]},", ",{"e":"a","a":{"href":"https://www.cleveland19.com/2026/10/18/community-leaders-say-foiled-illinois-mass-shooting-was-result-surge-anti-hindu-hate-online/","target":"_blank","rel":"noopener"},"c":["www.cleveland19.com/2026/10/18/community-leaders-say-foiled-illinois-mass-shooting-was-result-surge-anti-hindu-hate-online/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-47"},"c":[{"e":"span","a":{"class":"srcn"},"c":["47"]},{"e":"span","a":{"class":"srct"},"c":["“Teen Who Livestreamed California Mosque Shooting Charged with Murder.” ",{"e":"i","c":["FOX 9"]},", 1 Sept. 2026, ",{"e":"a","a":{"href":"https://www.fox9.com/news/teen-california-mosque-shooting-charged-murder","target":"_blank","rel":"noopener"},"c":["www.fox9.com/news/teen-california-mosque-shooting-charged-murder"]},". Based on Associated Press reporting."]}]},"\n",{"e":"li","a":{"id":"ref-48"},"c":[{"e":"span","a":{"class":"srcn"},"c":["48"]},{"e":"span","a":{"class":"srct"},"c":["“North Carolina Girl, 17, Charged in Role in California Mosque Attack.” ",{"e":"i","c":["Reuters"]},", 31 Aug. 2026. ",{"e":"i","c":["The Star"]},", ",{"e":"a","a":{"href":"https://www.thestar.com.my/news/world/2026/09/01/north-carolina-girl-17-charged-in-role-in-california-mosque-attack","target":"_blank","rel":"noopener"},"c":["www.thestar.com.my/news/world/2026/09/01/north-carolina-girl-17-charged-in-role-in-california-mosque-attack"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-49"},"c":[{"e":"span","a":{"class":"srcn"},"c":["49"]},{"e":"span","a":{"class":"srct"},"c":["Ash, Audrey, et al. “San Diego Mosque Attackers Shared Video of Shooting, Writings Citing Racist Ideology.” ",{"e":"i","c":["CNN"]},", May 2026. ",{"e":"i","c":["KEYT"]},", ",{"e":"a","a":{"href":"https://keyt.com/?p=1427981","target":"_blank","rel":"noopener"},"c":["keyt.com/?p=1427981"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-50"},"c":[{"e":"span","a":{"class":"srcn"},"c":["50"]},{"e":"span","a":{"class":"srct"},"c":["“San Diego Mosque Shooters’ Apparent Manifestos Reveal Anti-Muslim Extremism, Antisemitism, and Broader Extremist Ideology.” ",{"e":"i","c":["ADL"]},", May 2026, ",{"e":"a","a":{"href":"https://www.adl.org/resources/article/san-diego-mosque-shooters-manifestos-reveal-anti-muslim-extremism-antisemitism","target":"_blank","rel":"noopener"},"c":["www.adl.org/resources/article/san-diego-mosque-shooters-manifestos-reveal-anti-muslim-extremism-antisemitism"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-51"},"c":[{"e":"span","a":{"class":"srcn"},"c":["51"]},{"e":"span","a":{"class":"srct"},"c":["Watson, Julie, et al. “Mosque Shooters Met Online and Left Writings Expressing Hate, FBI Says.” ",{"e":"i","c":["Associated Press"]},", 19 May 2026. ",{"e":"i","c":["KBTX"]},", ",{"e":"a","a":{"href":"https://www.kbtx.com/2026/05/19/police-were-searching-teens-behind-san-diego-mosque-shooting-before-bloodshed-began/","target":"_blank","rel":"noopener"},"c":["www.kbtx.com/2026/05/19/police-were-searching-teens-behind-san-diego-mosque-shooting-before-bloodshed-began/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-52"},"c":[{"e":"span","a":{"class":"srcn"},"c":["52"]},{"e":"span","a":{"class":"srct"},"c":["Diaz, Amy. “Prosecutors Allege Forsyth Teen Conspired with San Diego Mosque Shooter Months before Attack.” ",{"e":"i","c":["WFDD"]},", 25 Nov. 2026. ",{"e":"i","c":["WUNC"]},", ",{"e":"a","a":{"href":"https://www.wunc.org/2026-11-25/prosecutors-allege-forsyth-teen-conspired-with-san-diego-mosque-shooter-months-before-attack","target":"_blank","rel":"noopener"},"c":["www.wunc.org/2026-11-25/prosecutors-allege-forsyth-teen-conspired-with-san-diego-mosque-shooter-months-before-attack"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-53"},"c":[{"e":"span","a":{"class":"srcn"},"c":["53"]},{"e":"span","a":{"class":"srct"},"c":["“North Carolina Girl Faces Murder Charges for Alleged Role in Islamic Center Attack.” ",{"e":"i","c":["Times of San Diego"]},", 31 Aug. 2026, ",{"e":"a","a":{"href":"https://timesofsandiego.com/crime/2026/08/31/north-carolina-girl-faces-murder-charge-alleged-role-islamic-center-attack/","target":"_blank","rel":"noopener"},"c":["timesofsandiego.com/crime/2026/08/31/north-carolina-girl-faces-murder-charge-alleged-role-islamic-center-attack/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-54"},"c":[{"e":"span","a":{"class":"srcn"},"c":["54"]},{"e":"span","a":{"class":"srct"},"c":["“Teen Charged in San Diego Mosque Shooting Called Police Day of Attack, Lawyer Says.” ",{"e":"i","c":["WFDD"]},", 23 Sept. 2026, ",{"e":"a","a":{"href":"https://www.wfdd.org/crime/2026-09-23/teen-charged-in-san-diego-mosque-shooting-called-police-day-of-attack-lawyer-says","target":"_blank","rel":"noopener"},"c":["www.wfdd.org/crime/2026-09-23/teen-charged-in-san-diego-mosque-shooting-called-police-day-of-attack-lawyer-says"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-55"},"c":[{"e":"span","a":{"class":"srcn"},"c":["55"]},{"e":"span","a":{"class":"srct"},"c":["Reynolds, Dolan. “New Court Filing Provides New Details in Case against Winston-Salem Teen after San Diego Mosque Shooting.” ",{"e":"i","c":["WGHP FOX8"]},", 24 Nov. 2026. ",{"e":"i","c":["Yahoo News"]},", ",{"e":"a","a":{"href":"https://www.yahoo.com/news/us/articles/court-filing-provides-details-case-232508959.html","target":"_blank","rel":"noopener"},"c":["www.yahoo.com/news/us/articles/court-filing-provides-details-case-232508959.html"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-56"},"c":[{"e":"span","a":{"class":"srcn"},"c":["56"]},{"e":"span","a":{"class":"srct"},"c":["Georgia General Assembly. ",{"e":"i","c":["House Resolution 701: Condemning Hinduphobia and Anti-Hindu Bigotry"]},". 2023. ",{"e":"i","c":["LegiScan"]},", ",{"e":"a","a":{"href":"https://legiscan.com/GA/text/HR701/id/2761320/Georgia-2023-HR701-Introduced.pdf","target":"_blank","rel":"noopener"},"c":["legiscan.com/GA/text/HR701/id/2761320/Georgia-2023-HR701-Introduced.pdf"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-57"},"c":[{"e":"span","a":{"class":"srcn"},"c":["57"]},{"e":"span","a":{"class":"srct"},"c":["“5 Ways the Dismantling Global Hindutva Conference Is Hinduphobic.” ",{"e":"i","c":["Hindu American Foundation"]},", 2021, ",{"e":"a","a":{"href":"https://www.hinduamerican.org/?p=10426","target":"_blank","rel":"noopener"},"c":["www.hinduamerican.org/?p=10426"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-58"},"c":[{"e":"span","a":{"class":"srcn"},"c":["58"]},{"e":"span","a":{"class":"srct"},"c":["Tadepalli, Sravya, and Sunita Viswanath. “‘Hinduphobia’: How the Language of Social Justice Works to Serve Hindu Nationalism in the US Diaspora.” ",{"e":"i","c":["The India Forum"]},", 5 Dec. 2023, ",{"e":"a","a":{"href":"https://theindiaforum.in/society/hinduphobia-how-language-social-justice-works-serve-hindu-nationalism-united-states-diaspora","target":"_blank","rel":"noopener"},"c":["theindiaforum.in/society/hinduphobia-how-language-social-justice-works-serve-hindu-nationalism-united-states-diaspora"]},". The authors lead Hindus for Human Rights."]}]},"\n",{"e":"li","a":{"id":"ref-59"},"c":[{"e":"span","a":{"class":"srcn"},"c":["59"]},{"e":"span","a":{"class":"srct"},"c":["“Working Definition of Antisemitism.” ",{"e":"i","c":["International Holocaust Remembrance Alliance"]},", adopted 26 May 2016, ",{"e":"a","a":{"href":"https://holocaustremembrance.com/resources/working-definition-antisemitism","target":"_blank","rel":"noopener"},"c":["holocaustremembrance.com/resources/working-definition-antisemitism"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-60"},"c":[{"e":"span","a":{"class":"srcn"},"c":["60"]},{"e":"span","a":{"class":"srct"},"c":["Stern, Kenneth S. “A Bad Deal: By Adopting the IHRA Definition of Antisemitism, Universities Are Sacrificing Academic Freedom.” ",{"e":"i","c":["Knight First Amendment Institute at Columbia University"]},", 5 Sept. 2025, ",{"e":"a","a":{"href":"https://knightcolumbia.org/research/a-bad-deal-why-using-the-ihra-definition-of-antisemitism-on-campus-is-incompatible-with-academic-freedom-and-students-right-to-open-inquiry","target":"_blank","rel":"noopener"},"c":["knightcolumbia.org/research/a-bad-deal-why-using-the-ihra-definition-of-antisemitism-on-campus-is-incompatible-with-academic-freedom-and-students-right-to-open-inquiry"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-61"},"c":[{"e":"span","a":{"class":"srcn"},"c":["61"]},{"e":"span","a":{"class":"srct"},"c":["“Department of Education Dismisses Complaint Alleging Anti-Semitism at Berkeley.” ",{"e":"i","c":["Berkeley News"]},", University of California, Berkeley, 27 Aug. 2013, ",{"e":"a","a":{"href":"https://news.berkeley.edu/2013/08/27/doe-dismisses-anti-semitism-complaint","target":"_blank","rel":"noopener"},"c":["news.berkeley.edu/2013/08/27/doe-dismisses-anti-semitism-complaint"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-62"},"c":[{"e":"span","a":{"class":"srcn"},"c":["62"]},{"e":"span","a":{"class":"srct"},"c":["“ADL Counts 3,000 Antisemitic Incidents since Oct. 7, Two-Thirds Tied to Israel.” ",{"e":"i","c":["The Forward"]},", Jan. 2024, ",{"e":"a","a":{"href":"https://forward.com/news/575687/anti-defamation-league-adl-antisemitism-count-anti-zionism","target":"_blank","rel":"noopener"},"c":["forward.com/news/575687/anti-defamation-league-adl-antisemitism-count-anti-zionism"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-63"},"c":[{"e":"span","a":{"class":"srcn"},"c":["63"]},{"e":"span","a":{"class":"srct"},"c":["Lee, Micah. “Anti-Defamation League Maps Jewish Peace Rallies with Antisemitic Attacks.” ",{"e":"i","c":["The Intercept"]},", 11 Nov. 2023, ",{"e":"a","a":{"href":"https://theintercept.com/2023/11/11/palestine-israel-protests-ceasefire-antisemitic/","target":"_blank","rel":"noopener"},"c":["theintercept.com/2023/11/11/palestine-israel-protests-ceasefire-antisemitic/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-64"},"c":[{"e":"span","a":{"class":"srcn"},"c":["64"]},{"e":"span","a":{"class":"srct"},"c":["“Audit of Antisemitic Incidents 2024.” ",{"e":"i","c":["ADL"]},", 2025, ",{"e":"a","a":{"href":"https://www.adl.org/resources/report/audit-antisemitic-incidents-2024","target":"_blank","rel":"noopener"},"c":["www.adl.org/resources/report/audit-antisemitic-incidents-2024"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-65"},"c":[{"e":"span","a":{"class":"srcn"},"c":["65"]},{"e":"span","a":{"class":"srct"},"c":["“State Found No Evidence of Antisemitism, Terrorism against Tufts Student Rumeysa Ozturk: Report.” ",{"e":"i","c":["The Hill"]},", Apr. 2025. ",{"e":"i","c":["Yahoo News"]},", ",{"e":"a","a":{"href":"https://www.yahoo.com/news/state-found-no-evidence-antisemitism-151123873.html","target":"_blank","rel":"noopener"},"c":["www.yahoo.com/news/state-found-no-evidence-antisemitism-151123873.html"]},". On a State Department memo first reported by the ",{"e":"i","c":["Washington Post"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-66"},"c":[{"e":"span","a":{"class":"srcn"},"c":["66"]},{"e":"span","a":{"class":"srct"},"c":["Noah, Trevor. ",{"e":"i","c":["Born a Crime: Stories from a South African Childhood"]},". Spiegel & Grau, 2016."]}]},"\n",{"e":"li","a":{"id":"ref-67"},"c":[{"e":"span","a":{"class":"srcn"},"c":["67"]},{"e":"span","a":{"class":"srct"},"c":["“Israel Calls on Amnesty International to Not Release Report Accusing Country of Apartheid.” ",{"e":"i","c":["Associated Press"]},", 31 Jan. 2022. ",{"e":"i","c":["PBS NewsHour"]},", ",{"e":"a","a":{"href":"https://www.pbs.org/newshour/world/israel-calls-on-amnesty-international-to-not-release-report-accusing-country-of-apartheid","target":"_blank","rel":"noopener"},"c":["www.pbs.org/newshour/world/israel-calls-on-amnesty-international-to-not-release-report-accusing-country-of-apartheid"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-68"},"c":[{"e":"span","a":{"class":"srcn"},"c":["68"]},{"e":"span","a":{"class":"srct"},"c":["“Amnesty Terms Israel ‘Apartheid’ State.” ",{"e":"i","c":["Agence France-Presse"]},", 2 Feb. 2022. ",{"e":"i","c":["Dawn"]},", ",{"e":"a","a":{"href":"https://www.dawn.com/news/1672725","target":"_blank","rel":"noopener"},"c":["www.dawn.com/news/1672725"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-69"},"c":[{"e":"span","a":{"class":"srcn"},"c":["69"]},{"e":"span","a":{"class":"srct"},"c":["Kmiotek, Celeste. “Update: Israel Claims It Is No Longer Occupying the Gaza Strip. What Does International Law Say?” ",{"e":"i","c":["Atlantic Council"]},", 29 Oct. 2024, ",{"e":"a","a":{"href":"https://www.atlanticcouncil.org/blogs/menasource/update-israel-occupy-gaza-international-law-icj/","target":"_blank","rel":"noopener"},"c":["www.atlanticcouncil.org/blogs/menasource/update-israel-occupy-gaza-international-law-icj/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-70"},"c":[{"e":"span","a":{"class":"srcn"},"c":["70"]},{"e":"span","a":{"class":"srct"},"c":["“Anti-Minority Hate Crimes Increased in Number, Intensity in First Year of Modi 3.0: Report.” ",{"e":"i","c":["The Wire"]},", 27 June 2025, ",{"e":"a","a":{"href":"https://thewire.in/communalism/apcr-report-communalism-anti-minority-hate-crimes-modi-third-government-first-year","target":"_blank","rel":"noopener"},"c":["thewire.in/communalism/apcr-report-communalism-anti-minority-hate-crimes-modi-third-government-first-year"]},". On the Association for Protection of Civil Rights and Quill Foundation report."]}]},"\n",{"e":"li","a":{"id":"ref-71"},"c":[{"e":"span","a":{"class":"srcn"},"c":["71"]},{"e":"span","a":{"class":"srct"},"c":["Bhardwaj, Ananya. “NCRB Stopped Collecting Data on Lynching, Hate Crime as It Was ‘Unreliable’, Govt Tells LS.” ",{"e":"i","c":["ThePrint"]},", 21 Dec. 2021, ",{"e":"a","a":{"href":"https://theprint.in/india/governance/ncrb-stopped-collecting-data-on-lynching-hate-crime-as-it-was-unreliable-govt-tells-ls/785201","target":"_blank","rel":"noopener"},"c":["theprint.in/india/governance/ncrb-stopped-collecting-data-on-lynching-hate-crime-as-it-was-unreliable-govt-tells-ls/785201"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-72"},"c":[{"e":"span","a":{"class":"srcn"},"c":["72"]},{"e":"span","a":{"class":"srct"},"c":["Federal Bureau of Investigation. “Table 1: Incidents, Offenses, Victims, and Known Offenders by Bias Motivation, 2024.” ",{"e":"i","c":["Hate Crime Statistics, 2024"]},", Aug. 2025. ",{"e":"i","c":["Jewish Virtual Library"]},", ",{"e":"a","a":{"href":"https://jewishvirtuallibrary.org/storage/fbi2024hate.pdf","target":"_blank","rel":"noopener"},"c":["jewishvirtuallibrary.org/storage/fbi2024hate.pdf"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-73"},"c":[{"e":"span","a":{"class":"srcn"},"c":["73"]},{"e":"span","a":{"class":"srct"},"c":["“Religion in Latin America: Widespread Change in a Historically Catholic Region.” ",{"e":"i","c":["Pew Research Center"]},", 13 Nov. 2014, ",{"e":"a","a":{"href":"https://www.pewresearch.org/religion/2014/11/13/religion-in-latin-america/","target":"_blank","rel":"noopener"},"c":["www.pewresearch.org/religion/2014/11/13/religion-in-latin-america/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-74"},"c":[{"e":"span","a":{"class":"srcn"},"c":["74"]},{"e":"span","a":{"class":"srct"},"c":["Fleck, Anna. “H-1B Visas Are the Main Pathway for Indian Tech Talent.” ",{"e":"i","c":["Statista"]},", 23 Sept. 2025, ",{"e":"a","a":{"href":"https://www.statista.com/chart/9008/h1b-recipients-by-country-of-birth/","target":"_blank","rel":"noopener"},"c":["www.statista.com/chart/9008/h1b-recipients-by-country-of-birth/"]},". Data from U.S. Citizenship and Immigration Services."]}]},"\n"]},"\n"]},"\n"]},"\n"]},"\n",{"e":"footer","a":{"class":"ftr"},"c":["\n",{"e":"div","a":{"class":"ftr-in"},"c":["\n",{"e":"p","c":["Literature, Period 2, Mr. Mahon, 2026"]},"\n",{"e":"p","c":["Advocacy-group counts and official counts are labeled as such."]},"\n",{"e":"p","a":{"class":"ftr-l"},"c":[{"e":"a","a":{"href":"../india/index.html"},"c":["Part 1: India"]}]},"\n"]},"\n"]},"\n"]}]</script>
+<script>
+class Component extends View {
+  refsData() {
+    return {
+      r_carn24: {
+        n: 1
+      },
+      r_csoh: {
+        n: 2
+      },
+      r_prri26: {
+        n: 3
+      },
+      r_nps_thind: {
+        n: 4
+      },
+      r_jugg: {
+        n: 5
+      },
+      r_npr_oak: {
+        n: 6
+      },
+      r_doj_olathe: {
+        n: 7
+      },
+      r_census: {
+        n: 8
+      },
+      r_pew_ind: {
+        n: 9
+      },
+      r_stopaapi: {
+        n: 10
+      },
+      r_rns_temple: {
+        n: 11
+      },
+      r_ap_chino: {
+        n: 12
+      },
+      r_aajc_fbi: {
+        n: 13
+      },
+      r_scroll_fbi: {
+        n: 14
+      },
+      r_calm_sb403: {
+        n: 15
+      },
+      r_pew_indcomp: {
+        n: 16
+      },
+      r_pew_muslim: {
+        n: 17
+      },
+      r_time_sodhi: {
+        n: 18
+      },
+      r_cair: {
+        n: 19
+      },
+      r_ebsco_fbi: {
+        n: 20
+      },
+      r_wadea: {
+        n: 21
+      },
+      r_sikh_coal: {
+        n: 22
+      },
+      r_ab_truck: {
+        n: 23
+      },
+      r_schempp: {
+        n: 24
+      },
+      r_tx_sb11: {
+        n: 25
+      },
+      r_ap_10c: {
+        n: 26
+      },
+      r_aclu_10c: {
+        n: 27
+      },
+      r_scotus: {
+        n: 28
+      },
+      r_pew_rls: {
+        n: 29
+      },
+      r_prri25: {
+        n: 30
+      },
+      r_history_kkk: {
+        n: 31
+      },
+      r_ncr: {
+        n: 32
+      },
+      r_arc_gorski: {
+        n: 33
+      },
+      r_bjc: {
+        n: 34
+      },
+      r_heritage: {
+        n: 35
+      },
+      r_pew_hindu_ind: {
+        n: 36
+      },
+      r_pew_truly: {
+        n: 37
+      },
+      r_pucl: {
+        n: 38
+      },
+      r_uca_13: {
+        n: 39
+      },
+      r_uca_ucf: {
+        n: 40
+      },
+      r_naas: {
+        n: 41
+      },
+      r_pew_aid: {
+        n: 42
+      },
+      r_staatus23: {
+        n: 43
+      },
+      r_rns_utah: {
+        n: 44
+      },
+      r_duncan: {
+        n: 45
+      },
+      r_ap_aurora: {
+        n: 46
+      },
+      r_ap_girl: {
+        n: 47
+      },
+      r_reuters_girl: {
+        n: 48
+      },
+      r_cnn_sd: {
+        n: 49
+      },
+      r_adl_sd: {
+        n: 50
+      },
+      r_ap_met: {
+        n: 51
+      },
+      r_wunc_filing: {
+        n: 52
+      },
+      r_tosd: {
+        n: 53
+      },
+      r_bpr: {
+        n: 54
+      },
+      r_wghp_filing: {
+        n: 55
+      },
+      r_ga_hr701: {
+        n: 56
+      },
+      r_haf_dgh: {
+        n: 57
+      },
+      r_hfhr: {
+        n: 58
+      },
+      r_ihra: {
+        n: 59
+      },
+      r_stern: {
+        n: 60
+      },
+      r_berk13: {
+        n: 61
+      },
+      r_forward_adl: {
+        n: 62
+      },
+      r_intercept: {
+        n: 63
+      },
+      r_adl24: {
+        n: 64
+      },
+      r_hill_ozturk: {
+        n: 65
+      },
+      r_noah: {
+        n: 66
+      },
+      r_pbs_amnesty: {
+        n: 67
+      },
+      r_afp_amnesty: {
+        n: 68
+      },
+      r_ac_icj: {
+        n: 69
+      },
+      r_wire_apcr: {
+        n: 70
+      },
+      r_print_ncrb: {
+        n: 71
+      },
+      r_fbi24: {
+        n: 72
+      },
+      r_pew_latam: {
+        n: 73
+      },
+      r_h1b: {
+        n: 74
+      }
+    };
+  }
+  segs(text) {
+    var REF = this.refsData();
+    var s = String(text || "");
+    var out = [];
+    var re = /\{(r_[a-z0-9_]+)\}/g;
+    var last = 0;
+    var m = re.exec(s);
+    var tag = function(id) {
+      var o = REF[id];
+      return o ? {
+        lab: "[" + o.n + "]",
+        href: "#ref-" + o.n
+      } : null;
+    };
+    while (m !== null) {
+      var t = s.slice(last, m.index);
+      var refs = [ tag(m[1]) ].filter(function(x) {
+        return !!x;
+      });
+      if (!t && out.length) {
+        out[out.length - 1].refs = out[out.length - 1].refs.concat(refs);
+      } else {
+        out.push({
+          t: t,
+          refs: refs
+        });
+      }
+      last = m.index + m[0].length;
+      m = re.exec(s);
+    }
+    if (last < s.length || out.length === 0) {
+      out.push({
+        t: s.slice(last),
+        refs: []
+      });
+    }
+    return out;
+  }
+  values0() {
+    var self = this;
+    var st = this.state || {};
+    var S = function(x) {
+      return self.segs(x);
+    };
+    var TL = [ {
+      yr: "1923",
+      where: "The Supreme Court, Washington",
+      title: "Fighting for “our” country",
+      t: "Bhagat Singh Thind, a Sikh who immigrated to the US, served in the army. While in the army, he had applied to be a citizen since he was fighting for the country. The thing was though, Asians at the time could only become citizens by being born in the US, and there was no way to be naturalized. So he instead tried to argue that he was white. As expected, it did not work, and all Indians/South Asians were classified as Hindus no matter religion.{r_nps_thind}"
+    }, {
+      yr: "1987",
+      where: "Jersey City and Hoboken, New Jersey",
+      title: "The Dotbusters",
+      t: "In July, a Jersey City gang calling itself the Dotbusters (referring to bindis) published a letter vowing to force Indians out of the city. That September, in the nearby town of Hoboken, teenagers shouting racial slurs attacked Navroze Mody, a 30 year old bank manager, into a coma, which he would pass away from 4 days later.{r_jugg}"
+    }, {
+      yr: "2001",
+      where: "Mesa, Arizona",
+      title: "Mistaken for the “enemy”",
+      t: "Four days after 9/11, Balbir Singh Sodhi, a Sikh man who wore a turban, was shot dead while planting flowers outside the gas station. It was the first deadly hate crime after 9/11, and to show the IQ of racists, it wasn't even the right race or religion (not that killing a Muslim or Arab person would have made it better, it just shows the lack of research these people do).{r_npr_oak}"
+    }, {
+      yr: "2012",
+      where: "Oak Creek, Wisconsin",
+      title: "Shot at prayer",
+      t: "A white supremacist walked into a Sikh gurdwara and opened fire, killing six worshippers. A seventh died of his wounds years later.{r_npr_oak}"
+    }, {
+      yr: "2017",
+      where: "Olathe, Kansas",
+      title: "“Get out of my country!”",
+      t: "At a bar, a man demanded to know where the two Indian engineers were from and how they got into the country. The man then called Srinivas Kuchibhotla a terrorist and shouted those iconic words all racists love to use, “Get out of my country!”. He got thrown out the bar but then came back in with a gun and shot up the bar, killing Kuchibhotla, injuring the other engineer Madasani. He would then get chased by another person who proceeded to get shot.{r_doj_olathe}"
+    }, {
+      yr: "2025",
+      where: "Online, and Utah",
+      title: "The hate goes viral",
+      t: "Hateful posts about South Asians reached an all time high due to the fight over H-1B work visas. An H-1B visa is primarily Indian at 71%{r_h1b}, which is a visa for high skill foreign workers such as doctors and engineers (also a phrase constantly used by the far right) and has always been weaponized, which the far right has been called a weapon for the “3rd world” used to “infiltrate” the US. In September 2025, a new $100,000 fee on new applications basically making the visa very expensive and by proxy killed the market for them.{r_csoh} Two months earlier, an Indian Muslim mall worker in Utah was stabbed repeatedly in a violent hate crime.{r_csoh}"
+    }, {
+      yr: "2026",
+      where: "Online, and Wyoming",
+      title: "Still climbing",
+      t: "By June 2026 there were 43,843 hateful posts about South Asians on X in a single month, up from 12,904 in January 2024. In September, a Sikh truck driver was stabbed many times at a Wyoming truck stop.{r_csoh}"
+    } ];
+    var ti = typeof st.tl === "number" ? st.tl : 0;
+    var tl = Object.assign({}, TL[ti]);
+    tl.t = S(tl.t);
+    tl.nextLabel = ti < TL.length - 1 ? "Next: " + TL[ti + 1].yr : "Back to " + TL[0].yr;
+    var tlTabs = TL.map(function(x, i) {
+      return {
+        label: x.yr,
+        on: i === ti ? "true" : "false",
+        cls: "tgb" + (i === ti ? " on" : ""),
+        pick: function() {
+          self.setState({
+            tl: i
+          });
+        }
+      };
+    });
+    var tlNext = function() {
+      var c = typeof (self.state || {}).tl === "number" ? self.state.tl : 0;
+      self.setState({
+        tl: (c + 1) % TL.length
+      });
+    };
+    var CH = [ [ "cn", "Chinese", 0 ], [ "jp", "Japanese", 0 ], [ "kr", "Korean", 0 ], [ "ph", "Filipino", 0 ], [ "vn", "Vietnamese", 0 ], [ "th", "Thai", 0 ], [ "in", "Indian", 1 ], [ "pk", "Pakistani", 1 ], [ "bd", "Bangladeshi", 1 ], [ "lk", "Sri Lankan", 1 ], [ "kz", "Kazakh", 2 ], [ "uz", "Uzbek", 2 ] ];
+    var picked = st.picked || {};
+    var checked = !!st.checked;
+    var chips = CH.map(function(c) {
+      var on = !!picked[c[0]];
+      var cls = "chip" + (checked ? on ? " hit" : " miss" : on ? " on" : "");
+      return {
+        label: c[1],
+        on: on ? "true" : "false",
+        cls: cls,
+        pick: function() {
+          var p = Object.assign({}, (self.state || {}).picked || {});
+          p[c[0]] = !p[c[0]];
+          self.setState({
+            picked: p,
+            checked: false
+          });
+        }
+      };
+    });
+    var nPick = CH.filter(function(c) {
+      return !!picked[c[0]];
+    }).length;
+    var southMissed = CH.filter(function(c) {
+      return c[2] === 1 && !picked[c[0]];
+    }).length;
+    var centralMissed = CH.filter(function(c) {
+      return c[2] === 2 && !picked[c[0]];
+    }).length;
+    var asianHead = nPick === CH.length ? CH.length + " for " + CH.length : "All " + CH.length + " are Asian";
+    var asianText = "Under federal rules updated in 2024, “Asian” means anyone with roots in Central or East Asia, Southeast Asia or South Asia, so every group here counts.{r_census} ";
+    var otherMissed = CH.filter(function(c) {
+      return c[2] === 0 && !picked[c[0]];
+    }).map(function(c) {
+      return c[1];
+    });
+    var listOf = function(a) {
+      return a.length < 3 ? a.join(" and ") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+    };
+    if (nPick === 0) {
+      asianText += "You didn’t pick any of them.";
+    } else {
+      if (southMissed === 4) {
+        asianText += "You left out all four South Asian groups, which is exactly the point of this chapter.";
+      } else if (southMissed > 0) {
+        asianText += "You left out " + southMissed + " of the 4 South Asian groups.";
+      } else {
+        asianText += "You picked all four South Asian groups. A lot of people don’t.";
+      }
+      if (centralMissed === 2) {
+        asianText += " You " + (southMissed ? "also " : "") + "left out both Central Asian groups. You’re not alone: fewer than half of Asian Americans count Central Asians as Asian.{r_pew_aid}";
+      } else if (centralMissed === 1) {
+        asianText += " You " + (southMissed ? "also " : "") + "left out 1 of the 2 Central Asian groups.";
+      } else {
+        asianText += " You picked both Central Asian groups, which fewer than half of Asian Americans would.{r_pew_aid}";
+      }
+      if (otherMissed.length) {
+        asianText += " You " + (southMissed || centralMissed ? "also " : "") + "left out " + listOf(otherMissed) + ".";
+      }
+    }
+    var PG = [ "Chinese", "Japanese", "Korean", "Filipino", "Indian", "Pakistani" ];
+    var PW = [ {
+      label: "White Americans",
+      v: [ 5, 6, 7, 15, 43, 47 ]
+    }, {
+      label: "Black Americans",
+      v: [ 11, 11, 11, 17, 35, 45 ]
+    }, {
+      label: "Latino Americans",
+      v: [ 9, 8, 11, 15, 35, 42 ]
+    }, {
+      label: "Asian Americans",
+      v: [ 5, 7, 6, 6, 15, 27 ]
+    } ];
+    var pi = typeof st.poll === "number" ? st.poll : 0;
+    var pw = PW[pi];
+    var pollTabs = PW.map(function(x, i) {
+      return {
+        label: x.label,
+        on: i === pi ? "true" : "false",
+        cls: "tgb" + (i === pi ? " on" : ""),
+        pick: function() {
+          self.setState({
+            poll: i
+          });
+        }
+      };
+    });
+    var pollBars = PG.map(function(g, i) {
+      return {
+        label: g,
+        v: pw.v[i] + "%",
+        cls: "bf w" + pw.v[i] + (i < 4 ? " dim" : "")
+      };
+    });
+    var pollAria = pw.label + ": " + PG.map(function(g, i) {
+      return g + " " + pw.v[i] + "%";
+    }).join(", ") + ".";
+    var pollLine = pw.label + ": " + pw.v[0] + "% said Chinese people aren’t likely to be Asian. For Indians, it was " + pw.v[4] + "%.";
+    var QT = [ "The government should officially make America a Christian nation.", "America’s laws should be built on Christian values.", "If the country drifts from its Christian roots, it stops being a real country.", "Being Christian is a big part of being a real American.", "God wants Christians in charge of every area of American life." ];
+    var OPT = [ "Completely agree", "Mostly agree", "Mostly disagree", "Completely disagree" ];
+    var VAL = [ 1, 2 / 3, 1 / 3, 0 ];
+    var ans = st.ans || [ null, null, null, null, null ];
+    var cnQs = QT.map(function(q, qi) {
+      return {
+        n: String(qi + 1),
+        text: q,
+        aria: "Statement " + (qi + 1),
+        opts: OPT.map(function(o, oi) {
+          var on = ans[qi] === oi;
+          return {
+            label: o,
+            on: on ? "true" : "false",
+            cls: "opt" + (on ? " on" : ""),
+            pick: function() {
+              var a = ((self.state || {}).ans || [ null, null, null, null, null ]).slice();
+              a[qi] = oi;
+              self.setState({
+                ans: a
+              });
+            }
+          };
+        })
+      };
+    });
+    var left = ans.filter(function(x) {
+      return x === null;
+    }).length;
+    var G = [ {
+      id: "adh",
+      name: "Adherents",
+      share: "11%",
+      text: "On average, you agree strongly. About 11% of Americans land here."
+    }, {
+      id: "sym",
+      name: "Sympathizers",
+      share: "21%",
+      text: "On average, you lean toward agreeing. About 21% of Americans land here."
+    }, {
+      id: "ske",
+      name: "Skeptics",
+      share: "37%",
+      text: "On average, you lean toward disagreeing. About 37% of Americans land here, the biggest group."
+    }, {
+      id: "rej",
+      name: "Rejecters",
+      share: "27%",
+      text: "You completely disagree with all five. About 27% of Americans land here."
+    } ];
+    var gid = null;
+    if (left === 0) {
+      var sum = 0;
+      ans.forEach(function(x) {
+        sum += VAL[x];
+      });
+      var avg = sum / 5;
+      gid = avg === 0 ? "rej" : avg < .5 ? "ske" : avg < .75 ? "sym" : "adh";
+    }
+    var mine = G.filter(function(g) {
+      return g.id === gid;
+    })[0];
+    var cnGroups = G.map(function(g) {
+      return {
+        name: g.name,
+        share: g.share,
+        cls: "grp" + (g.id === gid ? " on" : "")
+      };
+    });
+    var MI = [ {
+      label: "Who’s real",
+      inN: "64%",
+      inT: "of Hindus in India say being Hindu is very important to being truly Indian.{r_pew_hindu_ind}",
+      usN: "32%",
+      usT: "of Americans said being Christian is very important to being truly American, in 2016.{r_pew_truly}",
+      same: "Tie the nation to one religion, so everyone else is a guest."
+    }, {
+      label: "The fear",
+      inN: "“Love jihad”",
+      inT: "is the claim that Muslim men marry Hindu women to convert them. In 2020 India’s own government told Parliament that no central agency had reported a single case.{r_pucl}",
+      usN: "67%",
+      usT: "of Christian nationalism adherents agree that immigrants are invading the country and replacing its culture and ethnic makeup.{r_prri26}",
+      same: "Tell the majority it’s about to be replaced, so it treats a minority like an invasion."
+    }, {
+      label: "The law",
+      inN: "13 states",
+      inT: "have anti-conversion laws; Maharashtra became the 13th in 2026. Church leaders warn the laws get used against Christians and other minorities.{r_uca_13}",
+      usN: "4 states",
+      usT: "have passed laws putting the Ten Commandments on classroom walls: Louisiana, Texas, Arkansas and Alabama.{r_ap_10c}",
+      same: "Write the majority’s religion into the law, and call it protecting culture."
+    }, {
+      label: "The violence",
+      inN: "602",
+      inT: "602 hate crimes against religious minorities, mostly Muslims and Christians, from June of 2024-2025. 25 victims were killed.{r_wire_apcr} Two rights groups made the count because India's government stopped tracking hate crimes in 2017 because they said their own data was unreliable.{r_print_ncrb} This also only comes from reported hate crimes, which mostly go unreported.",
+      usN: "2,463",
+      usT: "hate crime incidents against non-Christian faiths in 2024, from police reports to the FBI. Jews were targeted in 1,938 of them, Muslims in 228, Sikhs in 142, Buddhists in 26 and Hindus in 25.{r_fbi24}",
+      same: "Once a minority is cast as the enemy, someone acts on it."
+    }, {
+      label: "The flip",
+      inN: "2.3%",
+      inT: "of Indians are Christian.{r_pew_indcomp} In India, Christians are the minority under attack.",
+      usN: "62%",
+      usT: "of American adults are Christian.{r_pew_rls} Here, Christians are the majority.",
+      same: "Same faiths, opposite seats. Whoever holds the majority is the one tempted to push."
+    } ];
+    var FL = [ {
+      label: "Christians",
+      inN: "2.3%",
+      inT: "of Indians are Christian.{r_pew_indcomp} In India, Christians are the minority under attack.",
+      usN: "62%",
+      usT: "of American adults are Christian.{r_pew_rls} Here, Christians are the majority."
+    }, {
+      label: "Hindus",
+      inN: "79.8%",
+      inT: "of Indians are Hindu.{r_pew_indcomp} In India, Hindus are the majority.",
+      usN: "1%",
+      usT: "of American adults are Hindu.{r_pew_rls} Here, Hindus are the small minority whose temples get defaced."
+    } ];
+    var mi = typeof st.mir === "number" ? st.mir : 0;
+    var mir = Object.assign({}, MI[mi]);
+    var flipShow = MI[mi].label === "The flip";
+    var fl = st.mfl === 1 ? 1 : 0;
+    if (flipShow) {
+      mir.inN = FL[fl].inN;
+      mir.inT = FL[fl].inT;
+      mir.usN = FL[fl].usN;
+      mir.usT = FL[fl].usT;
+    }
+    var flipTabs = FL.map(function(x, i) {
+      return {
+        label: x.label,
+        on: i === fl ? "true" : "false",
+        cls: "tgb" + (i === fl ? " on" : ""),
+        pick: function() {
+          self.setState({
+            mfl: i
+          });
+        }
+      };
+    });
+    mir.inT = S(mir.inT);
+    mir.usT = S(mir.usT);
+    var mirTabs = MI.map(function(x, i) {
+      return {
+        label: x.label,
+        on: i === mi ? "true" : "false",
+        cls: "tgb" + (i === mi ? " on" : ""),
+        pick: function() {
+          self.setState({
+            mir: i
+          });
+        }
+      };
+    });
+    var CY = [ {
+      label: "Fear",
+      title: "1 · Fear: “They’re taking over”",
+      t: "It starts with a story that the majority is about to be outnumbered or replaced.",
+      inT: "“Love jihad” says Hindu women are being taken by Muslim men. India’s government found no cases.{r_pucl}",
+      usT: "Nearly half of hateful posts about South Asians said they were invading the country or taking jobs. Researchers tie it to the Great Replacement idea.{r_csoh}"
+    }, {
+      label: "Us vs them",
+      title: "2 · Us vs them: real ones and outsiders",
+      t: "Then the nation gets tied to one religion, and everyone else becomes a guest.",
+      inT: "64% of Hindus say being Hindu is very important to being truly Indian.{r_pew_hindu_ind}",
+      usT: "About a third of Americans said being Christian is very important to being truly American.{r_pew_truly}"
+    }, {
+      label: "The law",
+      title: "3 · The law takes sides",
+      t: "Politicians turn the fear into rules.",
+      inT: "13 states have laws restricting religious conversion.{r_uca_13}",
+      usT: "Texas puts a Protestant Ten Commandments in every classroom, over objections from Jewish, Hindu and nonreligious families.{r_aclu_10c}"
+    }, {
+      label: "Violence",
+      title: "4 · Someone acts on it",
+      t: "When a group is cast as the enemy, attacks follow.",
+      inT: "A Christian group counted 834 attacks on Christians in 2024.{r_uca_ucf}",
+      usT: "In July 2025 an Indian Muslim mall worker in Utah was stabbed repeatedly; prosecutors charged it as a hate crime.{r_csoh}"
+    }, {
+      label: "It travels",
+      title: "5 · It crosses the ocean",
+      t: "People move, and the fights move with them. The target in one country can be the majority in another, and that starts the next round.",
+      inT: "Hindus are about 80% of India, and a small minority here. Christians are the reverse.{r_pew_indcomp}{r_pew_rls}",
+      usT: "Anti-India graffiti ends up on Hindu temples in California, and activists warned against blaming Sikhs before police knew who did it.{r_ap_chino}"
+    } ];
+    var ci = typeof st.cyc === "number" ? st.cyc : 0;
+    var cyc = Object.assign({}, CY[ci]);
+    cyc.inT = S(cyc.inT);
+    cyc.usT = S(cyc.usT);
+    var cycSteps = CY.map(function(x, i) {
+      return {
+        n: String(i + 1),
+        label: x.label,
+        on: i === ci ? "true" : "false",
+        cls: "ring-b" + (i === ci ? " on" : ""),
+        pick: function() {
+          self.setState({
+            cyc: i
+          });
+        }
+      };
+    });
+    return {
+      tlTabs: tlTabs,
+      tl: tl,
+      tlNext: tlNext,
+      chips: chips,
+      asianShow: checked,
+      asianHead: asianHead,
+      asianText: S(asianText),
+      pollTabs: pollTabs,
+      pollBars: pollBars,
+      pollAria: pollAria,
+      pollLine: pollLine,
+      asianCheck: function() {
+        self.setState({
+          checked: true
+        });
+      },
+      asianReset: function() {
+        self.setState({
+          picked: {},
+          checked: false
+        });
+      },
+      cnQs: cnQs,
+      cnGroups: cnGroups,
+      cnKick: left === 0 ? "PRRI would put you with the" : "Your result",
+      cnName: mine ? mine.name : left === 5 ? "Not yet" : left + " to go",
+      cnText: mine ? mine.text : "Answer all five statements to see which of PRRI’s four groups you’d fall into.",
+      cnReset: function() {
+        self.setState({
+          ans: [ null, null, null, null, null ]
+        });
+      },
+      mirTabs: mirTabs,
+      mir: mir,
+      flipShow: flipShow,
+      flipTabs: flipTabs,
+      cycSteps: cycSteps,
+      cyc: cyc
+    };
+  }
+  values() {
+    return this.values0() || {};
+  }
+}
+View.reveal = [".blk .in > :is(h3,.lede,.body,.src,.bars,.tg,.tlc,.chips,.key,.reveal,.inc,.sides,.qs,.res,.mir,.same,.ring,.ring-back,.cyc,.mes,.me,.pq,.srch,.srcl,.row,.note,.callout,.sub)", ".blk .in > h2.disp", ".blk :is(.grid2,.grid3,.stats) > *", ".blk .bf"];
+View.start(Component);
+</script>
+</head>
+<body>
+</body>
+</html>

@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline | Born Into It</title>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>
+body{margin:0;background:#0A0C11;color:#F4F5F8;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+*,*::before,*::after{box-sizing:border-box}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ul,ol{margin:0}
+h1,h2,h3,h4{font-weight:inherit;text-wrap:balance}
+p,li,dd,blockquote{text-wrap:pretty}
+button{font:inherit}
+::selection{background:#71C8FF;color:#05060A}
+a{color:#FFFFFF;text-decoration-color:#71C8FF;text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:#71C8FF}
+a:focus-visible,button:focus-visible{outline:3px solid #71C8FF;outline-offset:3px}
+.t-paper a,.lite a{color:#101318;text-decoration-color:#71C8FF}
+.t-paper a:hover,.lite a:hover{color:#055DAF}
+.t-paper a:focus-visible,.t-paper button:focus-visible,.lite a:focus-visible{outline-color:#183060}
+.site{background:#0A0C11}
+
+.sprog{position:fixed;top:0;left:0;right:0;z-index:60;height:5px;background:#71C8FF;transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+.hdr{background:#05060A;border-bottom:1px solid #202227}
+.hdr-in{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;min-height:76px}
+.logo{display:inline-flex;align-items:center;gap:12px;padding:14px 0;color:#FFFFFF;text-decoration:none;font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:36px;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.logo::before{content:"";display:block;flex:none;width:12px;height:30px;background:#71C8FF}
+.logo:hover{color:#71C8FF}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-left:auto}
+.nl{padding:16px 0 12px;border-bottom:4px solid transparent;color:#BBBDC2;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.nl:hover{color:#FFFFFF;border-bottom-color:#71C8FF}
+.nl.on{color:#FFFFFF;border-bottom-color:#71C8FF}
+.hcta,a.hcta{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:0;background:#71C8FF;color:#05060A;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;transition:background-color .2s,color .2s}
+.hcta:hover,a.hcta:hover{background:#FFFFFF;color:#05060A}
+
+.t-dark{background:#0A0C11;color:#F4F5F8}
+.t-paper{background:#FFFFFF;color:#101318}
+.t-blue{background:#183060;color:#FFFFFF}
+.t-red{background:#004C53;color:#FFFFFF}
+.blk{padding:112px 0}
+.blk.tight{padding:64px 0}
+.in{width:100%;max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:30px}
+
+.disp{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;line-height:.9;letter-spacing:.008em;text-transform:uppercase}
+.h-xl{font-size:clamp(72px,11vw,184px)}
+.h-l{font-size:clamp(52px,6.6vw,104px)}
+.h-m{font-size:clamp(38px,4.4vw,62px)}
+.h-s{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(30px,2.8vw,38px);line-height:.98;letter-spacing:.01em;text-transform:uppercase}
+.hs{font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:clamp(34px,3.9vw,54px);line-height:1.06;letter-spacing:-.022em}
+.lede{font-size:clamp(20px,1.75vw,24px);font-weight:500;line-height:1.45;letter-spacing:-.006em}
+.body{font-size:18.5px;line-height:1.62}
+.sbody{font-size:16px;line-height:1.6}
+.t-dark .lede,.t-dark .body{color:#E7E8EB}
+.t-paper .lede,.t-paper .body,.lite .body{color:#24262B}
+.t-blue .lede,.t-blue .body,.t-red .lede,.t-red .body{color:#FFFFFF}
+.src{font-size:13px;font-weight:500;line-height:1.5}
+.t-dark .src{color:#A9ABB0}
+.t-paper .src,.lite .src{color:#595C62}
+.t-blue .src{color:#BFD2F3}
+.t-red .src{color:#FFFFFF}
+.kick{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;padding:6px 10px 5px;background:#71C8FF;color:#05060A;font-size:13px;font-weight:800;line-height:1.2;letter-spacing:.04em;text-transform:uppercase}
+.t-red .kick{background:#05060A;color:#71C8FF}
+.lbl{font-size:12px;font-weight:800;line-height:1.4;letter-spacing:.05em;text-transform:uppercase}
+.t-dark .lbl{color:#A9ABB0}.t-paper .lbl{color:#595C62}.t-blue .lbl{color:#BFD2F3}.t-red .lbl{color:#FFFFFF}
+.mx{max-width:820px}
+.mx6{max-width:680px}
+mark{padding:0 .12em;background:#71C8FF;color:#05060A}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border:2px solid currentColor;border-radius:0;background-color:transparent;background-image:linear-gradient(#71C8FF,#71C8FF);background-repeat:no-repeat;background-position:0 0;background-size:0% 100%;color:inherit;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-size:14.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-size .4s cubic-bezier(.16,1,.3,1),color .2s,border-color .2s}
+.btn:hover,.t-dark .btn:hover,.t-paper .btn:hover,.t-blue .btn:hover,.t-red .btn:hover{background-size:100% 100%;border-color:#71C8FF;color:#05060A}
+.b-red,.t-dark .b-red,.t-paper .b-red,.t-blue .b-red{background-color:#71C8FF;background-image:linear-gradient(#FFFFFF,#FFFFFF);border-color:#71C8FF;color:#05060A}
+.t-red .b-red{background-color:#05060A;border-color:#05060A;color:#FFFFFF}
+.b-white,.t-dark .b-white,.t-blue .b-white,.t-red .b-white{background-color:#FFFFFF;border-color:#FFFFFF;color:#05060A}
+.t-paper .b-white{background-color:#101318;border-color:#101318;color:#FFFFFF}
+.b-ghost{background-color:transparent}
+
+.tag{display:inline-flex;align-self:flex-start;align-items:center;padding:4px 8px 3px;background:#71C8FF;color:#05060A;font-size:11.5px;font-weight:800;line-height:1.35;letter-spacing:.05em;text-transform:uppercase}
+.ph{min-height:300px;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;background-color:#13151A;color:#C2C4C9;border:1px solid #282A2F}
+.t-paper .ph{background-color:#F1F2F5;color:#42454B;border-color:#D4D6DB}
+.ph-k{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.ph-t{max-width:340px;font-size:14.5px;line-height:1.5}
+.cap{margin-top:10px;padding-top:10px;border-top:1px solid #383B40}
+.t-paper .cap{border-top-color:#D4D6DB}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:26px 30px}
+.stat{padding-top:14px;border-top:6px solid #71C8FF;display:flex;flex-direction:column;gap:8px}
+.t-paper .stat{border-top-color:#101318}
+.t-red .stat,.t-blue .stat{border-top-color:#FFFFFF}
+.sn{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-weight:400;font-size:clamp(54px,6vw,88px);line-height:.92;letter-spacing:.005em;color:#71C8FF}
+.t-paper .sn{color:#101318}
+.t-red .sn,.t-blue .sn{color:#FFFFFF}
+.st{font-size:15px;font-weight:600;line-height:1.45}
+.t-dark .st{color:#E7E8EB}
+
+.pq{position:relative;padding:30px 0 26px;border-top:6px solid #71C8FF;display:flex;flex-direction:column;gap:14px}
+.pq-t{font-size:clamp(25px,2.6vw,36px);font-weight:800;line-height:1.18;letter-spacing:-.015em}
+.pq-t::before{content:"\201C";display:block;margin-bottom:-.18em;font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:2.6em;line-height:.8;color:#71C8FF}
+.t-paper .pq-t::before{color:#71C8FF}
+.pq-by{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+
+.bars{display:flex;flex-direction:column;gap:14px}
+.bars-h{font-size:14px;font-weight:800;line-height:1.4;letter-spacing:.03em;text-transform:uppercase}
+.bar{display:grid;grid-template-columns:minmax(0,96px) minmax(0,1fr) minmax(0,64px);align-items:center;gap:14px}
+.bl{font-size:15px;font-weight:700}
+.btk{display:block;height:28px;background:#EBECEF}
+.t-dark .btk{background:#1D1F24}
+.t-blue .btk{background:#314C7E}
+.t-red .btk{background:#19636B}
+.bf{display:block;height:100%;background:#71C8FF;transform-origin:left center;animation:grow 1.1s .5s cubic-bezier(.16,1,.3,1) both}
+.t-dark .bf{background:#71C8FF}
+.t-red .bf,.t-blue .bf{background:#FFFFFF}
+.bw30{width:30%}.bw23{width:23%}.bw18{width:18%}.bw5{width:5%}
+.bw86{width:86%}.bw70{width:70%}.bw64{width:64%}.bw42{width:42%}.bw15{width:15%}
+.bv{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:30px;line-height:1;text-align:right}
+
+.pside{padding:20px 22px;display:flex;flex-direction:column;gap:8px;border-top:6px solid #71C8FF}
+.t-dark .pside{background:#13151A}
+.t-paper .pside{background:#F1F2F5;border-top-color:#101318}
+.t-blue .pside{background:#314C7E}
+.t-red .pside{background:#19636B}
+.psk{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.pst{font-size:16px;line-height:1.55}
+.card{padding:24px 24px 26px;display:flex;flex-direction:column;gap:12px}
+.t-dark .card{background:#13151A;border:1px solid #282A2F}
+.t-paper .card{background:#F1F2F5}
+.t-blue .card{background:#314C7E}
+.t-red .card{background:#19636B}
+.side2{padding:20px 22px 22px;border-top:6px solid #183060;display:flex;flex-direction:column;gap:8px}
+.t-dark .side2{background:#13151A;border-top-color:#71C8FF}
+.t-paper .side2{background:#F1F2F5;border-top-color:#183060}
+.t-blue .side2{background:#314C7E;border-top-color:#71C8FF}
+.t-red .side2{background:#05060A;border-top-color:#71C8FF}
+.side2 .lbl{color:inherit}
+
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:640px;display:flex;flex-direction:column;justify-content:flex-end;padding:132px 0 84px;background:#05060A;color:#FFFFFF}
+.hero.t-red{background:#004C53}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:#71C8FF;transform-origin:0 50%;animation:grow 1.5s .4s cubic-bezier(.16,1,.3,1) both}
+.hero .in{gap:24px}
+.hero .lede{color:#E7E8EB}
+.hero.t-red .lede{color:#FFFFFF}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:30px 44px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px 30px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.toc a{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:2px solid #FFFFFF;color:#FFFFFF;font-size:12.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;background-image:linear-gradient(#71C8FF,#71C8FF);background-repeat:no-repeat;background-size:0% 100%;transition:background-size .35s cubic-bezier(.16,1,.3,1),color .2s,border-color .2s}
+.toc a:hover{background-size:100% 100%;border-color:#71C8FF;color:#05060A}
+
+.blk .in > h2.disp{position:relative;padding-top:28px}
+.blk .in > h2.disp::before{content:"";position:absolute;top:0;left:0;width:84px;height:8px;background:#71C8FF;transform-origin:0 50%}
+.t-paper .in > h2.disp::before{background:#71C8FF}
+.t-blue .in > h2.disp::before{background:#71C8FF}
+.t-red .in > h2.disp::before{background:#05060A}
+
+sup.ref{font-size:.62em;line-height:0;vertical-align:super;margin-left:1px;white-space:nowrap;font-style:normal}
+sup.ref a{font-weight:800;text-decoration:none}
+sup.ref a:hover{text-decoration:underline}
+.t-dark sup.ref a{color:#71C8FF}
+.t-paper sup.ref a,.lite sup.ref a{color:#183060}
+.t-blue sup.ref a{color:#71C8FF}
+.t-red sup.ref a{color:#FFFFFF}
+.srcsec{background:#FFFFFF;color:#101318}
+.srcl{margin:0;padding:0;list-style:none;columns:2 440px;column-gap:44px}
+.srcl li{break-inside:avoid;display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid #E4E5E8;font-size:14px;line-height:1.5;scroll-margin-top:24px}
+.srcl li:target{background:#E0F1FE}
+.srcn{color:#055DAF;font-family:"League Gothic","Oswald",Impact,sans-serif;font-size:21px;line-height:1.15}
+.srct{min-width:0;color:#313338;overflow-wrap:anywhere}
+.srct a{color:#183060;font-weight:600}
+.srct i{font-style:italic}
+.srct a:hover{color:#101318}
+.srch{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
+
+.ytc{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;margin-right:8px;background:#71C8FF;color:#05060A;font-size:11px;font-style:normal;font-weight:900;letter-spacing:.05em;white-space:nowrap}
+.yt-box{max-width:780px;padding:18px 20px 20px;border:2px dashed #71C8FF;display:flex;flex-direction:column;gap:8px}
+.t-paper .yt-box,.lite .yt-box{border-color:#055DAF;background:#F1FAFF}
+.yt-k{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.t-dark .yt-k{color:#71C8FF}.t-paper .yt-k,.lite .yt-k{color:#055DAF}.t-blue .yt-k,.t-red .yt-k{color:#FFFFFF}
+.yt-p{font-size:18px;font-style:italic;line-height:1.45}
+.t-dark .yt-p{color:#E7E8EB}.t-paper .yt-p,.lite .yt-p{color:#313338}.t-blue .yt-p,.t-red .yt-p{color:#FFFFFF}
+.yt-in{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;font-style:italic}
+.yt-done{font-style:normal}
+.yt-ans{max-width:780px;padding-top:14px;border-top:3px solid #71C8FF;display:flex;flex-direction:column;gap:8px}
+.yt-al{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.yt-a{font-size:18px;line-height:1.55}
+.yt-photo{display:flex;flex-direction:column}
+.yt-photo .ph-k{display:flex;align-items:center;justify-content:center;gap:4px}
+.ytp-fr{overflow:hidden;background:#13151A}
+.ytp-fr img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;object-position:50% 30%;animation:kenburns 14s ease-out both}
+
+.ftr{background:#05060A;border-top:8px solid #71C8FF;color:#B6B8BD}
+.ftr-in{max-width:1240px;margin:0 auto;padding:30px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;font-size:14px;line-height:1.5}
+.ftr a{color:#FFFFFF;font-weight:700}
+.ftr a:hover{color:#71C8FF}
+.ftr-l{display:flex;flex-wrap:wrap;gap:6px 20px}
+.ftr .yt-in,.ftr .yt-done{color:#E7E8EB}
+
+.imgph{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px;min-height:240px;padding:18px 20px;border:2px dashed #474A50;background-color:#101217;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px);color:#E7E8EB}
+.imgph-k{padding:4px 8px;background:#71C8FF;color:#05060A;font-size:12px;font-weight:900;letter-spacing:.05em}
+.imgph-t{max-width:520px;font-size:14.5px;font-weight:600;line-height:1.45}
+.t-paper .imgph{border-color:#C7C9CE;background-color:#F1F2F5;background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.05) 0 2px,transparent 2px 14px);color:#313338}
+.img-cr{font-size:11.5px;line-height:1.4;color:#BBBDC2}
+.hero .in:has(> .hero-pic){display:flow-root}
+.hero .in:has(> .hero-pic) > * + *{margin-top:24px}
+.hero-pic{float:right;width:min(440px,40%);margin:0 0 24px 48px}
+.hero-pic.tall{width:min(320px,30%)}
+.hero-pic.pair{width:min(560px,46%)}
+.hp-fr{overflow:hidden;background:#101217}
+.hp-fr img{display:block;width:100%;height:auto;animation:kenburns 22s ease-out both}
+.hero-pic .img-cr{margin-top:8px}
+.hp-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hp-row figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.hp-row img{aspect-ratio:4/5;object-fit:cover}
+.hp-row figcaption{font-size:13px;font-weight:600;line-height:1.4;color:#BBBDC2}
+.hp-q{margin-top:14px;font-size:clamp(40px,4vw,56px);color:#71C8FF}
+@media (max-width:900px){.hero-pic,.hero-pic.tall,.hero-pic.pair{float:none;width:100%;max-width:560px;margin-left:0;margin-right:0;margin-bottom:0}}
+.pbreak{position:relative;margin:0;overflow:hidden;background:#05060A;color:#FFFFFF}
+.pbreak img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
+.pbreak .imgph{aspect-ratio:21/9;min-height:300px;border-width:0;padding:28px max(24px,calc((100% - 1152px)/2))}
+.pb-fr{overflow:hidden}
+.pbreak.fit{padding:56px 24px 0}
+.pbreak.fit img{aspect-ratio:auto}
+.pbreak.fit .pb-fr{max-width:860px;margin:0 auto}
+.pbreak.fit .pbreak-cap{max-width:860px;padding:12px 0 40px}
+.pbreak video{display:block;width:100%;height:auto;background:#000}
+.pbreak.fit.vid .pb-fr,.pbreak.fit.vid .pbreak-cap{max-width:640px}
+.img-cr a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.pbreak-cap{max-width:1200px;margin:0 auto;padding:12px 24px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;font-size:13px;line-height:1.5;color:#A9ABB0}
+@keyframes kenburns{from{transform:scale(1.12)}to{transform:scale(1)}}
+
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes heroIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes titleIn{from{opacity:0;letter-spacing:.14em;filter:blur(10px)}to{opacity:1;letter-spacing:.008em;filter:blur(0)}}
+.hero .in > *{animation:heroIn 1s cubic-bezier(.16,1,.3,1) both}
+.hero .in > h1{animation:titleIn 1.3s cubic-bezier(.16,1,.3,1) both}
+.hero .in > :nth-child(2){animation-delay:.25s}
+.hero .in > :nth-child(3){animation-delay:.4s}
+.hero .in > :nth-child(4){animation-delay:.55s}
+.hero .in > :nth-child(n+5){animation-delay:.7s}
+
+@keyframes rvUp{from{opacity:0;transform:translateY(64px)}to{opacity:1;transform:none}}
+@keyframes rvLeft{from{opacity:0;transform:translateX(-80px)}to{opacity:1;transform:none}}
+@keyframes rvRight{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:none}}
+@keyframes rvZoom{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+@keyframes rvTitle{from{opacity:0;transform:translateY(90px);letter-spacing:.1em}to{opacity:1;transform:none;letter-spacing:.008em}}
+@keyframes sprog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pbZoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:no-preference){
+@supports (animation-timeline:view()){
+.sprog{animation:sprog linear both;animation-timeline:scroll(root block)}
+.blk .in > :is(h3,.lede,.body,.src,.bars,.bars-h,.srch,.row,.callout,.side2,.pside,.yt-box,.yt-photo,.fams,.qs,.qlist,.steps,.big,.gl,.srcl,.vtog,.fbar,.tabs,.kinds,.chipsf,.score,.qwrap,.hund,.pyr-wrap,.ladder,.readout,.chains,.vtl,.cards,.panel,.vs,.vs2,.gap2,.chart){animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 260px}
+.blk .in > h2.disp{animation:rvTitle linear both;animation-timeline:view();animation-range:entry 0% entry 320px}
+.blk .in > h2.disp::before{animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 30%}
+.blk .in > .pq{animation:rvZoom linear both;animation-timeline:view();animation-range:entry 0% entry 300px}
+.blk :is(.grid2,.grid3,.stats,.know,.labels,.vj,.xgrid,.gcards,.ideas,.tiles,.people,.reads,.how,.next2,.caa-g,.fam3,.endg,.secs,.hstats2,.mgrid) > *{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 240px}
+.blk :is(.grid2,.vj,.ideas,.next2) > :nth-child(odd){animation-name:rvLeft}
+.blk :is(.grid2,.vj,.ideas,.next2) > :nth-child(even){animation-name:rvRight}
+.blk .bf{animation:grow linear both;animation-timeline:view();animation-range:entry 60% cover 45%}
+.blk .stat{animation:rvUp linear both;animation-timeline:view();animation-range:entry 0% entry 200px}
+.pbreak img{animation:pbZoom linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.approx{position:relative;top:.355em}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.fb{min-height:44px;padding:0 16px;border:2px solid #FFFFFF;background:transparent;color:#FFFFFF;display:inline-flex;align-items:center;gap:10px;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-size:13.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.fb:hover{background:#24262B}
+.fb.on,.fb.on:hover{background:#FFFFFF;color:#0A0C11}
+.fdot{display:inline-block;width:12px;height:12px}
+.k-caste{background:#71C8FF}.k-faith{background:#183060}.k-mlr{background:#71C8FF}.k-all{background:linear-gradient(90deg,#71C8FF 0 33%,#183060 33% 66%,#71C8FF 66%)}
+.fcount{font-size:13px;color:#A9ABB0}
+.era{display:flex;flex-direction:column;gap:0}
+.era-h{padding:26px 0 14px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid #0A0C11}
+.era-n{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:clamp(35.2px,3.74vw,52.8px);line-height:1;text-transform:uppercase}
+.era-d{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#595C62}
+.tl{margin:0;padding:0;list-style:none}
+.ti{position:relative;display:grid;grid-template-columns:150px 28px minmax(0,1fr);gap:0 18px;padding:20px 0;border-bottom:1px solid #E4E5E8;animation:tIn .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes tIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ty{font-family:"League Gothic","Oswald","Arial Narrow",Impact,sans-serif;font-size:33px;line-height:1.05;color:#0A0C11}
+.tdot{display:block;width:18px;height:18px;margin-top:8px;border:3px solid #0A0C11}
+.tb{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tt{font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;font-size:20.9px;font-weight:600;line-height:1.25;color:#101318}
+.tx{font-size:16px;line-height:1.6;color:#313338}
+.tchips{display:flex;flex-wrap:wrap;gap:6px}
+.tchip{display:inline-flex;align-items:center;gap:6px;min-height:24px;padding:0 8px;background:#F1F2F5;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#313338}
+.tchip .fdot{width:9px;height:9px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:#E7E8EB}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.next2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:2px}
+.nx2{padding:26px 24px;background:#13151A;color:#FFFFFF;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:background-color .2s}
+.nx2:hover{background:#71C8FF;color:#FFFFFF}
+.nx2 .h-s{color:#FFFFFF}
+.nx2 .sbody{color:#E7E8EB}
+
+.next2{gap:12px}
+.nx2{position:relative;padding:28px 26px 30px;border:2px solid #282A2F;background:linear-gradient(#71C8FF,#71C8FF) no-repeat 0 0/0% 100% #13151A;color:#FFFFFF;transition:background-size .45s cubic-bezier(.16,1,.3,1),border-color .2s,color .2s}
+.nx2:hover{background:linear-gradient(#71C8FF,#71C8FF) no-repeat 0 0/100% 100% #13151A;border-color:#71C8FF;color:#05060A}
+.nx2 .h-s{color:inherit;font-size:clamp(34px,3.2vw,46px)}
+.nx2 .sbody{color:#BBBDC2;transition:color .2s}
+.nx2:hover .sbody,.nx2:hover .h-s{color:#05060A}
+.t-paper .nx2{background-color:#F1F2F5;border-color:#D4D6DB;color:#101318}
+.t-paper .nx2 .sbody{color:#42454B}
+.t-red .nx2{background-color:#19636B;border-color:#19636B}
+.t-blue .nx2{background-color:#314C7E;border-color:#314C7E}
+.t-red .nx2 .sbody,.t-blue .nx2 .sbody{color:#F1F2F5}
+.t-paper .nx2:hover,.t-red .nx2:hover,.t-blue .nx2:hover{background-color:#71C8FF;border-color:#71C8FF}
+.ti{transition:background-color .2s}
+.ti:hover{background:#F1FAFF}
+.tdot{background:#FFFFFF}
+.ti:hover .tdot{background:#71C8FF}
+@media (prefers-reduced-motion:no-preference){@supports (animation-timeline:view()){
+.blk .tl > .ti{animation:rvLeft linear both;animation-timeline:view();animation-range:entry 0% entry 160px}
+.blk .era-h{animation:rvTitle linear both;animation-timeline:view();animation-range:entry 0% entry 220px}
+}}
+
+:root{--rule:color-mix(in srgb,currentColor 24%,transparent);--rule2:color-mix(in srgb,currentColor 55%,transparent)}
+.blk .in > :is(.body,.lede){max-width:760px}
+
+.blk .in > h2.disp::before{display:none}
+.blk .in > h2.disp{padding-top:0}
+
+.card,:is(.t-dark,.t-paper,.t-blue,.t-red) .card{padding:18px 0 0;border:0;border-top:1px solid var(--rule);background:none}
+.pside,.side2,:is(.t-dark,.t-paper,.t-blue,.t-red,.stage) :is(.pside,.side2){padding:16px 0 0;border:0;border-top:1px solid var(--rule);background:none}
+.side2 .lbl,.psk{color:inherit;opacity:.75}
+.stat,:is(.t-dark,.t-paper,.t-blue,.t-red) .stat{padding-top:0;border-top:0}
+.pq{padding:4px 0 4px clamp(0px,3vw,40px);border:0}
+
+.toc{gap:10px 28px}
+.toc a{min-height:0;padding:4px 0;border:0;background:none;font-size:13px;text-decoration:underline;text-decoration-color:#71C8FF;text-decoration-thickness:2px;text-underline-offset:6px}
+.toc a:hover{background:none;color:#71C8FF}
+.b-ghost,:is(.t-dark,.t-paper,.t-blue,.t-red,.stage) .b-ghost{padding:0 4px;border-color:transparent;background:none;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+:is(.t-dark,.t-paper,.t-blue,.t-red,.stage) .b-ghost:hover{background:none;border-color:transparent;color:#71C8FF}
+.t-paper .b-ghost:hover,.t-paper.stage .b-ghost:hover{color:#055DAF}
+
+:is(.fb,.tgb,.fchip,.kchip,.vt,.tab),:is(.t-dark,.t-paper,.t-blue,.t-red) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab){min-height:44px;padding:0 2px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:inherit;font-weight:700;opacity:.72;transition:opacity .2s,border-color .2s,color .2s}
+:is(.fb,.tgb,.fchip,.kchip,.vt,.tab):hover,:is(.t-dark,.t-paper,.t-blue,.t-red) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab):hover{background:none;opacity:1}
+:is(.fb,.tgb,.fchip,.kchip,.vt,.tab).on,:is(.t-dark,.t-paper,.t-blue,.t-red) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab).on,:is(.t-dark,.t-paper,.t-blue,.t-red) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab).on:hover{background:none;color:inherit;opacity:1;border-bottom-color:#71C8FF}
+:is(.t-paper,.lite) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab).on,:is(.t-paper,.lite) :is(.fb,.tgb,.fchip,.kchip,.vt,.tab).on:hover{border-bottom-color:#71C8FF}
+:is(.fbar,.tabs,.tg,.chipsf,.kinds,.vtog){gap:6px 26px;border-bottom:1px solid var(--rule)}
+
+.next2{gap:28px 56px;padding-top:30px;border-top:1px solid var(--rule)}
+.nx2,:is(.t-dark,.t-paper,.t-blue,.t-red) .nx2,.nx2:hover,:is(.t-dark,.t-paper,.t-blue,.t-red) .nx2:hover{padding:0;border:0;background:none;color:inherit}
+.nx2 .h-s{font-size:clamp(40px,4vw,60px);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:9px;text-decoration-color:transparent;transition:text-decoration-color .25s,color .25s}
+.nx2:hover .h-s{color:inherit;text-decoration-color:#71C8FF}
+.t-paper .nx2:hover .h-s{text-decoration-color:#71C8FF}
+.nx2 .sbody,.nx2:hover .sbody,:is(.t-dark,.t-paper,.t-blue,.t-red) .nx2 .sbody{color:inherit;opacity:.8}
+
+.t-red .src,.t-red .ra,.t-red .nd-who{color:#FFFFFF;opacity:1}
+.t-red .side2 .lbl,.t-red .psk{color:#FFFFFF;opacity:1}
+.t-red .nx2 .sbody,.t-red .nx2:hover .sbody{color:#FFFFFF;opacity:1}
+
+.yt-box,:is(.t-dark,.t-paper,.t-blue,.t-red,.lite,.stage) .yt-box{padding:14px 0 0;border:0;border-top:3px solid #71C8FF;background:none}
+.t-paper .yt-box,.lite .yt-box{border-top-color:#055DAF}
+
+.t-red .b-red{background-color:#71C8FF;border-color:#71C8FF;color:#0A0C11}
+.t-red sup.ref a{color:#71C8FF}
+.t-red .ro-n{color:#71C8FF}
+.t-red .ro-t{color:#FFFFFF}
+
+.vc-kill,.cd.open .cd-ic,.front .mtag,.ytag,.verdict.no,.badge.no{color:#0A0C11}
+
+.verdict.ok,.badge.yes{background:#86DB9D;color:#0A0C11}
+.verdict.no,.badge.no{background:#F05465}
+.opt.right,.opt.right:hover{background:#86DB9D;border-color:#86DB9D;border-bottom-color:#86DB9D;color:#0A0C11}
+.opt.wrong,.opt.wrong:hover{background:#F05465;border-color:#F05465;border-bottom-color:#F05465;color:#0A0C11}
+.pseg.ok{background:#86DB9D}
+.pseg.no{background:#F05465}
+.qexp{border-top-color:#86DB9D}
+.qexp.miss{border-top-color:#F05465}
+
+.pb.dl{background:#183060;color:#FFFFFF}
+.pb.ad{background:#1B6C3A;color:#FFFFFF}
+.pb.nh{background:#D4D6DB;color:#101318}
+.pb.on,.pb.ad.on{outline-color:#1577C8}
+
+.lab.sc .lab-k{color:#1E4798}
+.lab.st .lab-k{color:#1B6C3A}
+.lab.obc .lab-k{color:#101318}
+
+.c-all{background:#8293B2;--pc:#8293B2}
+.c-sc{background:#FFFFFF;--pc:#FFFFFF}
+.c-st{background:#86DB9D;--pc:#86DB9D}
+.c-obc{background:#AEBEDC;--pc:#AEBEDC}
+.c-fw{background:#627BA7;--pc:#627BA7}
+.c-nh,.c-un{background:transparent;border:2px solid #AEBEDC;--pc:transparent}
+.sqb.c-nh::before,.sqb.c-nh::after,.sqb.c-un::before,.sqb.c-un::after{box-shadow:inset 0 0 0 2px #AEBEDC}
+
+@keyframes sqDalit{from{background-color:#383B40}to{background-color:#FFFFFF}}
+.sq.r::before,.sq.r::after{background:#FFFFFF;animation-name:sqDalit}
+
+.idea.i1 .idea-k,.idea.i2 .idea-k{color:#71C8FF}
+
+.t-paper .cb:not(.dim):not(.est),.lite .cb:not(.dim):not(.est){background:#1577C8}
+.t-paper .cb.est{background:repeating-linear-gradient(45deg,#1577C8 0 6px,#ADDFFF 6px 12px)}
+.gfill,.gc.on .gfill{background:#1577C8}
+.t-paper .bf,.lite .bf{background:#1577C8}
+
+.fdot{box-shadow:0 0 0 1.5px currentColor}
+
+.fchip .fcount{opacity:1}
+
+.front .mtag{background:#F05465;color:#0A0C11}
+.mq2{text-decoration-color:#BA2936}
+
+.k-caste{background:#71C8FF}.k-faith{background:#183060}.k-mlr{background:#1B6C3A}
+.k-all{background:linear-gradient(90deg,#71C8FF 0 33%,#183060 33% 66%,#1B6C3A 66%)}
+@media (prefers-reduced-motion:no-preference){
+html.no-sda .blk .in > :is(h3,.lede,.body,.src,.bars,.bars-h,.srch,.row,.callout,.side2,.pside,.yt-box,.yt-photo,.fams,.qs,.qlist,.steps,.big,.gl,.srcl,.vtog,.fbar,.tabs,.kinds,.chipsf,.score,.qwrap,.hund,.pyr-wrap,.ladder,.readout,.chains,.vtl,.cards,.panel,.vs,.vs2,.gap2,.chart){animation:rvUp .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > :is(h3,.lede,.body,.src,.bars,.bars-h,.srch,.row,.callout,.side2,.pside,.yt-box,.yt-photo,.fams,.qs,.qlist,.steps,.big,.gl,.srcl,.vtog,.fbar,.tabs,.kinds,.chipsf,.score,.qwrap,.hund,.pyr-wrap,.ladder,.readout,.chains,.vtl,.cards,.panel,.vs,.vs2,.gap2,.chart).sda-in{animation-play-state:running}
+html.no-sda .blk .in > h2.disp{animation:rvTitle .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > h2.disp.sda-in{animation-play-state:running}
+html.no-sda .blk .in > h2.disp::before{animation:grow .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > h2.disp.sda-in::before{animation-play-state:running}
+html.no-sda .blk .in > .pq{animation:rvZoom .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .in > .pq.sda-in{animation-play-state:running}
+html.no-sda .blk :is(.grid2,.grid3,.stats,.know,.labels,.vj,.xgrid,.gcards,.ideas,.tiles,.people,.reads,.how,.next2,.caa-g,.fam3,.endg,.secs,.hstats2,.mgrid) > *{animation:rvUp .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk :is(.grid2,.grid3,.stats,.know,.labels,.vj,.xgrid,.gcards,.ideas,.tiles,.people,.reads,.how,.next2,.caa-g,.fam3,.endg,.secs,.hstats2,.mgrid) > *.sda-in{animation-play-state:running}
+html.no-sda .blk :is(.grid2,.vj,.ideas,.next2) > :nth-child(odd){animation-name:rvLeft}
+html.no-sda .blk :is(.grid2,.vj,.ideas,.next2) > :nth-child(even){animation-name:rvRight}
+html.no-sda .blk .bf{animation:grow .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .bf.sda-in{animation-play-state:running}
+html.no-sda .blk .stat{animation:rvUp .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .stat.sda-in{animation-play-state:running}
+html.no-sda .pbreak img{animation:pbZoom .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .pbreak img.sda-in{animation-play-state:running}
+html.no-sda .blk .tl > .ti{animation:rvLeft .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .tl > .ti.sda-in{animation-play-state:running}
+html.no-sda .blk .era-h{animation:rvTitle .8s cubic-bezier(.2,.7,.2,1) both;animation-play-state:paused;}
+html.no-sda .blk .era-h.sda-in{animation-play-state:running}
+}
+
+</style>
+<script src="../assets/js/view.js"></script>
+<script type="application/json" id="view-template">[{"e":"div","a":{"class":"site pg"},"c":["\n",{"e":"div","a":{"class":"sprog","aria-hidden":"true"}},"\n",{"e":"header","a":{"class":"hdr"},"c":["\n",{"e":"div","a":{"class":"hdr-in"},"c":["\n",{"e":"a","a":{"href":"index.html","class":"logo"},"c":["Born Into It"]},"\n",{"e":"nav","a":{"class":"nav","aria-label":"Sections"},"c":["\n",{"e":"a","a":{"href":"caste-101.html","class":"nl"},"c":["Caste 101"]},"\n",{"e":"a","a":{"href":"myths.html","class":"nl"},"c":["Myths"]},"\n",{"e":"a","a":{"href":"timeline.html","class":"nl on","aria-current":"page"},"c":["Timeline"]},"\n",{"e":"a","a":{"href":"violence.html","class":"nl"},"c":["Violence"]},"\n",{"e":"a","a":{"href":"minorities.html","class":"nl"},"c":["Minorities"]},"\n",{"e":"a","a":{"href":"who-counts.html","class":"nl"},"c":["Who counts?"]},"\n",{"e":"a","a":{"href":"numbers.html","class":"nl"},"c":["Numbers"]},"\n",{"e":"a","a":{"href":"government.html","class":"nl"},"c":["Government"]},"\n",{"e":"a","a":{"href":"sources.html","class":"nl"},"c":["Sources"]},"\n"]},"\n",{"e":"a","a":{"href":"index.html","class":"hcta"},"c":["Start the story"]},"\n"]},"\n"]},"\n",{"e":"main","c":["\n",{"e":"header","a":{"class":"hero t-dark"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"h1","a":{"class":"disp h-xl"},"c":["Timeline of caste and religion in India"]},"\n",{"e":"figure","a":{"class":"hero-pic pair"},"c":[{"e":"div","a":{"class":"hp-row"},"c":[{"e":"figure","c":[{"e":"div","a":{"class":"hp-fr"},"c":[{"e":"img","a":{"src":"../assets/img/babri-masjid-1992.jpg","alt":"Crowds with saffron flags on top of the Babri Masjid in Ayodhya, India, on December 6, 1992, the day Hindu nationalist volunteers tore the mosque down.","width":"399","height":"499"}}]},{"e":"figcaption","c":["Ayodhya, India · December 6, 1992"]}]},{"e":"figure","c":[{"e":"div","a":{"class":"hp-fr"},"c":[{"e":"img","a":{"src":"../assets/img/us-capitol-2021.jpg","alt":"Rioters climb the walls of the U.S. Capitol in Washington, D.C., waving flags, on January 6, 2021.","width":"621","height":"776"}}]},{"e":"figcaption","c":["Washington, D.C. · January 6, 2021"]}]}]},{"e":"figcaption","c":[{"e":"p","a":{"class":"hp-q disp"},"c":["Look familiar?"]}]}]},"\n",{"e":"p","a":{"class":"lede mx"},"c":["Caste and religion side by side, from the hymn that first described the four ranks to the census that will count every caste again. Use the buttons to follow one thread, or show all three."]},"\n",{"e":"div","a":{"class":"fbar","role":"group","aria-label":"Show"},"c":["\n",{"f":["filters"],"as":"f","c":[{"e":"button","a":{"type":"button","class":{"v":["f","cls"]},"aria-pressed":{"v":["f","on"]}},"o":{"onClick":["f","pick"]},"c":[{"e":"span","a":{"class":{"v":["f","dot"]},"aria-hidden":"true"}},{"h":[["f","label"]]}]}]},"\n",{"e":"span","a":{"class":"fcount","aria-live":"polite"},"c":[{"h":[["count"]]}]},"\n"]},"\n",{"e":"p","a":{"class":"src"},"c":["Dates for the ancient texts are scholars’ estimates and are still debated."]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-paper","aria-label":"Timeline"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"f":["eras"],"as":"e","c":["\n",{"i":["e","has"],"c":["\n",{"e":"div","a":{"class":"era"},"c":["\n",{"e":"div","a":{"class":"era-h"},"c":[{"e":"h2","a":{"class":"era-n"},"c":[{"h":[["e","name"]]}]},{"e":"p","a":{"class":"era-d"},"c":[{"h":[["e","span"]]}]}]},"\n",{"e":"ol","a":{"class":"tl"},"c":["\n",{"f":["e","items"],"as":"it","c":["\n",{"e":"li","a":{"class":"ti"},"c":[{"e":"p","a":{"class":"ty"},"c":[{"h":[["it","year"]]}]},{"e":"span","a":{"class":{"v":["it","dot"]},"aria-hidden":"true"}},{"e":"div","a":{"class":"tb"},"c":[{"e":"h3","a":{"class":"tt"},"c":[{"h":[["it","title"]]}]},{"e":"p","a":{"class":"tx"},"c":[{"f":["it","text"],"as":"sg26","c":[{"h":[["sg26","t"]]},{"f":["sg26","refs"],"as":"rf26","c":[{"e":"sup","a":{"class":"ref"},"c":[{"e":"a","a":{"href":{"v":["rf26","href"]}},"c":[{"h":[["rf26","lab"]]}]}]}]}]}]},{"e":"div","a":{"class":"tchips"},"c":[{"f":["it","chips"],"as":"ch","c":[{"e":"span","a":{"class":"tchip"},"c":[{"e":"span","a":{"class":{"v":["ch","dot"]},"aria-hidden":"true"}},{"h":[["ch","label"]]}]}]}]}]}]},"\n"]},"\n"]},"\n"]},"\n"]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk t-dark","aria-labelledby":"fam-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"h2","a":{"id":"fam-h","class":"disp h-l"},"c":["Where my family was"]},"\n",{"e":"aside","a":{"class":"yt-ans"},"c":[{"e":"p","a":{"class":"yt-al"},"c":["From my family"]},{"e":"p","a":{"class":"yt-a"},"c":["The first event my dad remembers seeing on TV was Indira Gandhi’s funeral. The second was the Babri Mosque being torn down. It was a horrifying sight to see. I’ve seen the video, and I recommend you see it too. The scariest part for my dad is that it showed us the police couldn’t do anything. There were police and military there to guard the mosque; it was like January 6. The RSS, effectively the BJP’s armed wing, stormed the building, and the police and military, whether out of agreement or fear, did not act. The mosque was violently torn down by them, all on live TV. Ever since then, to be honest, my family and all minority religious communities have been scared. The government then sent the army in trucks to my dad’s neighborhood, since it was majority Muslim. Way to deescalate there."]}]},"\n",{"e":"div","a":{"class":"next2"},"c":["\n",{"e":"a","a":{"class":"nx2","href":"myths.html"},"c":[{"e":"p","a":{"class":"h-s"},"c":["Previous: Myths"]},{"e":"p","a":{"class":"sbody"},"c":["Eight common myths about caste."]}]},"\n",{"e":"a","a":{"class":"nx2","href":"violence.html"},"c":[{"e":"p","a":{"class":"h-s"},"c":["Next: Violence in Mangalore"]},{"e":"p","a":{"class":"sbody"},"c":["Thirty years through Catholic eyes, and four sides to pick from."]}]},"\n"]},"\n"]},"\n"]},"\n\n",{"e":"section","a":{"class":"blk srcsec lite","id":"sources","aria-labelledby":"sources-h"},"c":["\n",{"e":"div","a":{"class":"in"},"c":["\n",{"e":"div","a":{"class":"srch"},"c":[{"e":"h2","a":{"id":"sources-h","class":"disp h-m"},"c":["Sources on this page"]},{"e":"p","a":{"class":"src"},"c":["In the order they appear. All sources, A to Z, are on the ",{"e":"a","a":{"href":"sources.html"},"c":["Sources"]}," page."]}]},"\n",{"e":"ol","a":{"class":"srcl"},"c":["\n",{"e":"li","a":{"id":"ref-1"},"c":[{"e":"span","a":{"class":"srcn"},"c":["1"]},{"e":"span","a":{"class":"srct"},"c":["Elder, Joseph W. “Caste System.” ",{"e":"i","c":["Encyclopedia of India"]},", edited by Stanley Wolpert, Charles Scribner’s Sons, 2006. ",{"e":"i","c":["Encyclopedia.com"]},", ",{"e":"a","a":{"href":"https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/caste-system","target":"_blank","rel":"noopener"},"c":["encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/caste-system"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-2"},"c":[{"e":"span","a":{"class":"srcn"},"c":["2"]},{"e":"span","a":{"class":"srct"},"c":["Carvalho, Nirmala. “Karnataka: Christian Community Threatened by Violence on the Anniversary of the Sultan of Mysore.” ",{"e":"i","c":["AsiaNews"]},", 10 Nov. 2015, ",{"e":"a","a":{"href":"https://www.asianews.it/news-en/Karnataka:-Christian-community-threatened-by-violence-on-the-anniversary-of-the-Sultan-of-Mysore-35833.html","target":"_blank","rel":"noopener"},"c":["www.asianews.it/news-en/Karnataka:-Christian-community-threatened-by-violence-on-the-anniversary-of-the-Sultan-of-Mysore-35833.html"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-3"},"c":[{"e":"span","a":{"class":"srcn"},"c":["3"]},{"e":"span","a":{"class":"srct"},"c":["“Phule, Savitribai (1831–1897).” ",{"e":"i","c":["Dictionary of Women Worldwide: 25,000 Women through the Ages"]},", edited by Anne Commire and Deborah Klezmer, Yorkin Publications, 2007. ",{"e":"i","c":["Encyclopedia.com"]},", ",{"e":"a","a":{"href":"https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/phule-savitribai-1831-1897","target":"_blank","rel":"noopener"},"c":["encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/phule-savitribai-1831-1897"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-4"},"c":[{"e":"span","a":{"class":"srcn"},"c":["4"]},{"e":"span","a":{"class":"srct"},"c":["Jenkins, Laura Dudley. “Ambedkar, B. R., and the Buddhist Dalits.” ",{"e":"i","c":["Encyclopedia of India"]},", edited by Stanley Wolpert, Charles Scribner’s Sons, 2006. ",{"e":"i","c":["Encyclopedia.com"]},", ",{"e":"a","a":{"href":"https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ambedkar-b-r-and-buddhist-dalits","target":"_blank","rel":"noopener"},"c":["encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ambedkar-b-r-and-buddhist-dalits"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-5"},"c":[{"e":"span","a":{"class":"srcn"},"c":["5"]},{"e":"span","a":{"class":"srct"},"c":["Sreenivas, Mytheli. “India-Pakistan Partition.” ",{"e":"i","c":["Origins: Current Events in Historical Perspective"]},", Nov. 2017, ",{"e":"a","a":{"href":"https://origins.osu.edu/milestones/december-2017-india-pakistan-partition","target":"_blank","rel":"noopener"},"c":["origins.osu.edu/milestones/december-2017-india-pakistan-partition"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-6"},"c":[{"e":"span","a":{"class":"srcn"},"c":["6"]},{"e":"span","a":{"class":"srct"},"c":[{"e":"i","c":["India’s Constitution of 1949 with Amendments through 2023"]},". ",{"e":"i","c":["Constitute"]},", ",{"e":"a","a":{"href":"https://constituteproject.org/constitution/India_2023.pdf","target":"_blank","rel":"noopener"},"c":["constituteproject.org/constitution/India_2023.pdf"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-7"},"c":[{"e":"span","a":{"class":"srcn"},"c":["7"]},{"e":"span","a":{"class":"srct"},"c":["The Constitution (Scheduled Castes) Order, 1950. ",{"e":"i","c":["Ministry of Social Justice and Empowerment, Government of India"]},", ",{"e":"a","a":{"href":"https://socialjustice.gov.in/public/ckeditor/upload/31681731055105.pdf","target":"_blank","rel":"noopener"},"c":["socialjustice.gov.in/public/ckeditor/upload/31681731055105.pdf"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-8"},"c":[{"e":"span","a":{"class":"srcn"},"c":["8"]},{"e":"span","a":{"class":"srct"},"c":["Saberin, Zeenat. “Indian Court Convicts Sajjan Kumar over 1984 Anti-Sikh Riots.” ",{"e":"i","c":["Al Jazeera"]},", 17 Dec. 2018, ",{"e":"a","a":{"href":"https://www.aljazeera.com/news/2018/12/17/indian-court-convicts-sajjan-kumar-over-1984-anti-sikh-riots","target":"_blank","rel":"noopener"},"c":["www.aljazeera.com/news/2018/12/17/indian-court-convicts-sajjan-kumar-over-1984-anti-sikh-riots"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-9"},"c":[{"e":"span","a":{"class":"srcn"},"c":["9"]},{"e":"span","a":{"class":"srct"},"c":["Elder, Joseph W. “Mandal Commission Report.” ",{"e":"i","c":["Encyclopedia of India"]},", edited by Stanley Wolpert, Charles Scribner’s Sons, 2006. ",{"e":"i","c":["Encyclopedia.com"]},", ",{"e":"a","a":{"href":"https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/mandal-commission-report","target":"_blank","rel":"noopener"},"c":["encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/mandal-commission-report"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-10"},"c":[{"e":"span","a":{"class":"srcn"},"c":["10"]},{"e":"span","a":{"class":"srct"},"c":["“India’s Modi Opens Ram Temple Built on Site of Demolished Mosque in Ayodhya.” ",{"e":"i","c":["Al Jazeera"]},", 22 Jan. 2024, ",{"e":"a","a":{"href":"https://www.aljazeera.com/news/2024/1/22/indias-modi-opens-ram-temple-built-on-site-of-demolished-mosque-in-ayodhya","target":"_blank","rel":"noopener"},"c":["www.aljazeera.com/news/2024/1/22/indias-modi-opens-ram-temple-built-on-site-of-demolished-mosque-in-ayodhya"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-11"},"c":[{"e":"span","a":{"class":"srcn"},"c":["11"]},{"e":"span","a":{"class":"srct"},"c":["Ram, Theja. “In Dakshina Kannada, Violence Is the Normal and No One Seems to Want Peace: Here’s Why.” ",{"e":"i","c":["The News Minute"]},", 12 July 2017, ",{"e":"a","a":{"href":"https://www.thenewsminute.com/karnataka/dakshina-kannada-violence-normal-and-no-one-seems-want-peace-here-s-why-65064","target":"_blank","rel":"noopener"},"c":["www.thenewsminute.com/karnataka/dakshina-kannada-violence-normal-and-no-one-seems-want-peace-here-s-why-65064"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-12"},"c":[{"e":"span","a":{"class":"srcn"},"c":["12"]},{"e":"span","a":{"class":"srct"},"c":["“India Hands Down Godhra Verdict.” ",{"e":"i","c":["Al Jazeera"]},", 22 Feb. 2011, ",{"e":"a","a":{"href":"https://www.aljazeera.com/news/2011/2/22/india-hands-down-godhra-verdict","target":"_blank","rel":"noopener"},"c":["www.aljazeera.com/news/2011/2/22/india-hands-down-godhra-verdict"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-13"},"c":[{"e":"span","a":{"class":"srcn"},"c":["13"]},{"e":"span","a":{"class":"srct"},"c":["“Activists Elated at Supreme Court’s Kandhamal Ruling.” ",{"e":"i","c":["Matters India"]},", 4 Aug. 2016, ",{"e":"a","a":{"href":"https://mattersindia.com/2016/08/activists-elated-at-supreme-courts-kandhamal-ruling/","target":"_blank","rel":"noopener"},"c":["mattersindia.com/2016/08/activists-elated-at-supreme-courts-kandhamal-ruling/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-14"},"c":[{"e":"span","a":{"class":"srcn"},"c":["14"]},{"e":"span","a":{"class":"srct"},"c":["“Mangalore: Attacks on Christian Prayer Centres, Institutions around South Kanara.” ",{"e":"i","c":["Daijiworld"]},", 14 Sept. 2008. ",{"e":"i","c":["Wayback Machine"]},", ",{"e":"a","a":{"href":"https://web.archive.org/web/20120405115907/http://www.daijiworld.com/news/news_disp.asp?n_id=51155","target":"_blank","rel":"noopener"},"c":["web.archive.org/web/20120405115907/http://www.daijiworld.com/news/news_disp.asp?n_id=51155"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-15"},"c":[{"e":"span","a":{"class":"srcn"},"c":["15"]},{"e":"span","a":{"class":"srct"},"c":["“Legality of SC/ST Act Amendment: Judgment in Plain English.” ",{"e":"i","c":["Supreme Court Observer"]},", 10 Feb. 2020, ",{"e":"a","a":{"href":"https://www.scobserver.in/reports/prathvi-raj-chauhan-union-of-india-legality-sc-st-amendment-act-judgment-in-plain-english/","target":"_blank","rel":"noopener"},"c":["www.scobserver.in/reports/prathvi-raj-chauhan-union-of-india-legality-sc-st-amendment-act-judgment-in-plain-english/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-16"},"c":[{"e":"span","a":{"class":"srcn"},"c":["16"]},{"e":"span","a":{"class":"srct"},"c":["“Pranay’s Caste Killing: Telangana Court Gives Death Penalty to Contract Killer.” ",{"e":"i","c":["The News Minute"]},", 10 Mar. 2025, ",{"e":"a","a":{"href":"https://www.thenewsminute.com/telangana/pranays-caste-killing-telangana-court-gives-death-penalty-to-contract-killer","target":"_blank","rel":"noopener"},"c":["www.thenewsminute.com/telangana/pranays-caste-killing-telangana-court-gives-death-penalty-to-contract-killer"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-17"},"c":[{"e":"span","a":{"class":"srcn"},"c":["17"]},{"e":"span","a":{"class":"srct"},"c":["Saaliq, Sheikh. “India Announces Steps to Implement a Citizenship Law That Excludes Muslims.” ",{"e":"i","c":["PBS NewsHour"]},", 11 Mar. 2024, ",{"e":"a","a":{"href":"https://www.pbs.org/newshour/world/india-announces-steps-to-implement-a-citizenship-law-that-excludes-muslims","target":"_blank","rel":"noopener"},"c":["www.pbs.org/newshour/world/india-announces-steps-to-implement-a-citizenship-law-that-excludes-muslims"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-18"},"c":[{"e":"span","a":{"class":"srcn"},"c":["18"]},{"e":"span","a":{"class":"srct"},"c":["“Kerala Becomes First State to Move SC Challenging Citizenship Amendment Act.” ",{"e":"i","c":["Business Standard"]},", 14 Jan. 2020, ",{"e":"a","a":{"href":"https://business-standard.com/article/pti-stories/kerala-becomes-first-state-to-move-sc-challenging-citizenship-amendment-act-120011401218_1.html","target":"_blank","rel":"noopener"},"c":["business-standard.com/article/pti-stories/kerala-becomes-first-state-to-move-sc-challenging-citizenship-amendment-act-120011401218_1.html"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-19"},"c":[{"e":"span","a":{"class":"srcn"},"c":["19"]},{"e":"span","a":{"class":"srct"},"c":["“Rajasthan: Dalit Boy Dies After Upper Caste Teacher Beats Him for Drinking Water from His Pot.” ",{"e":"i","c":["Scroll"]},", 14 Aug. 2022, ",{"e":"a","a":{"href":"https://scroll.in/latest/1030438/rajasthan-dalit-boy-dies-after-upper-caste-teacher-allegedly-beats-him-for-drinking-his-water","target":"_blank","rel":"noopener"},"c":["scroll.in/latest/1030438/rajasthan-dalit-boy-dies-after-upper-caste-teacher-allegedly-beats-him-for-drinking-his-water"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-20"},"c":[{"e":"span","a":{"class":"srcn"},"c":["20"]},{"e":"span","a":{"class":"srct"},"c":["Thomas, Bellie. “FIR, Sacking, Transfer: How a Teacher Explaining a Poem Led to Communal Protests at a Mangaluru School.” ",{"e":"i","c":["The South First"]},", 16 Feb. 2024, ",{"e":"a","a":{"href":"https://thesouthfirst.com/karnataka/mlas-booked-govt-official-transferred-how-a-teacher-explaining-a-poem-led-to-communal-protests-at-a-mangaluru-school/","target":"_blank","rel":"noopener"},"c":["thesouthfirst.com/karnataka/mlas-booked-govt-official-transferred-how-a-teacher-explaining-a-poem-led-to-communal-protests-at-a-mangaluru-school/"]},"."]}]},"\n",{"e":"li","a":{"id":"ref-21"},"c":[{"e":"span","a":{"class":"srcn"},"c":["21"]},{"e":"span","a":{"class":"srct"},"c":["Bhardwaj, Himanshi. “Caste Count Returns to Census after 1931 As Centre Notifies 40 Questions.” ",{"e":"i","c":["Business Standard"]},", 14 Aug. 2026, ",{"e":"a","a":{"href":"https://www.business-standard.com/india-news/caste-count-returns-to-census-after-1931-as-centre-notifies-40-questions-126081401765_1.html","target":"_blank","rel":"noopener"},"c":["www.business-standard.com/india-news/caste-count-returns-to-census-after-1931-as-centre-notifies-40-questions-126081401765_1.html"]},"."]}]},"\n"]},"\n"]},"\n"]},"\n"]},"\n",{"e":"footer","a":{"class":"ftr"},"c":["\n",{"e":"div","a":{"class":"ftr-in"},"c":["\n",{"e":"p","c":[{"e":"span","a":{"class":"yt-done"},"c":["Literature, Period 2, Mr. Mahon"]},", 2026"]},"\n",{"e":"p","c":["Official counts and advocacy counts are labeled as such."]},"\n",{"e":"p","a":{"class":"ftr-l"},"c":[{"e":"a","a":{"href":"sources.html"},"c":["Sources and glossary"]},{"e":"a","a":{"href":"../america/index.html"},"c":["Part 2: America"]}]},"\n"]},"\n"]},"\n"]}]</script>
+<script>
+class Component extends View {
+  refsData() {
+    return {
+      r_enc_caste: {
+        n: 1
+      },
+      r_asianews_tipu: {
+        n: 2
+      },
+      r_enc_savitribai: {
+        n: 3
+      },
+      r_enc_ambedkar: {
+        n: 4
+      },
+      r_osu_partition: {
+        n: 5
+      },
+      r_const: {
+        n: 6
+      },
+      r_sc1950: {
+        n: 7
+      },
+      r_aj_sajjan: {
+        n: 8
+      },
+      r_mandal_enc: {
+        n: 9
+      },
+      r_aj_ramtemple: {
+        n: 10
+      },
+      r_tnm_dk45: {
+        n: 11
+      },
+      r_godhra_aj: {
+        n: 12
+      },
+      r_mi_kandh16: {
+        n: 13
+      },
+      r_daiji_08: {
+        n: 14
+      },
+      r_sco_poa: {
+        n: 15
+      },
+      r_pranay_tnm: {
+        n: 16
+      },
+      r_caa_ap: {
+        n: 17
+      },
+      r_bs_caa_kerala: {
+        n: 18
+      },
+      r_jalore_scroll: {
+        n: 19
+      },
+      r_south1_gerosa: {
+        n: 20
+      },
+      r_census27: {
+        n: 21
+      }
+    };
+  }
+  values() {
+    var self = this;
+    var st = this.state || {};
+    var f = st.f || "all";
+    var REF = this.refsData();
+    var tag = function(id) {
+      var o = REF[id];
+      return o ? {
+        lab: "[" + o.n + "]",
+        href: "#ref-" + o.n
+      } : null;
+    };
+    var segs = function(text) {
+      var s = String(text || "");
+      var out = [];
+      var re = /\{([a-z0-9_ ]+)\}/g;
+      var last = 0;
+      var m = re.exec(s);
+      while (m !== null) {
+        out.push({
+          t: s.slice(last, m.index),
+          refs: m[1].split(" ").filter(function(x) {
+            return !!x;
+          }).map(tag).filter(function(x) {
+            return !!x;
+          })
+        });
+        last = m.index + m[0].length;
+        m = re.exec(s);
+      }
+      if (last < s.length || out.length === 0) {
+        out.push({
+          t: s.slice(last),
+          refs: []
+        });
+      }
+      return out;
+    };
+    var TR = {
+      caste: "Caste",
+      faith: "Religion",
+      mlr: "Mangalore"
+    };
+    var E = [ {
+      name: "Ancient roots",
+      span: "before 1500",
+      items: [ [ "c. 1000 BCE", "caste", "The four varnas appear", "A hymn in the Rig Veda describes four ranks coming from the body of a cosmic being, with Brahmins at its mouth and Shudras at its feet.{r_enc_caste}" ] ]
+    }, {
+      name: "Empire and reform",
+      span: "1700s to 1947",
+      items: [ [ "1784", "mlr faith", "The captivity", "Tipu Sultan destroys Mangalore’s Milagres Church and has some 60,000 Christians arrested.{r_asianews_tipu}" ], [ "1848", "caste", "A school for girls", "Savitribai and Jotirao Phule open a girls’ school in Pune, with Savitribai as its head mistress.{r_enc_savitribai}" ], [ "1936", "caste", "Annihilation of Caste", "B.R. Ambedkar, born into a Dalit family, publishes his attack on the caste system.{r_enc_ambedkar}" ] ]
+    }, {
+      name: "Independent India",
+      span: "1947 to 1999",
+      items: [ [ "1947", "faith", "Partition", "British India is split into Hindu majority India and Muslim majority Pakistan. Up to a million people die and up to 15 million flee across the new borders.{r_osu_partition}" ], [ "1950", "caste faith", "The Constitution", "Untouchability is abolished, but a separate order says only Hindus can be Scheduled Castes.{r_const r_sc1950}" ], [ "1956", "caste faith", "Into Buddhism", "Ambedkar converts to Buddhism in Nagpur with hundreds of thousands of Dalit followers.{r_enc_ambedkar}" ], [ "1984", "faith", "Riots against Sikhs", "After Prime Minister Indira Gandhi is shot by her Sikh bodyguards, mobs kill nearly 3,000 Sikhs, by the government’s estimate.{r_aj_sajjan}" ], [ "1990", "caste", "Mandal", "The government moves to reserve 27% of central jobs for Other Backward Classes, and in 1992 the Supreme Court upholds it.{r_mandal_enc}" ], [ "1992", "faith mlr", "Ayodhya", "A Hindu mob tears down the Babri mosque in Ayodhya. Riots kill about 2,000 people across India, most of them Muslims;{r_aj_ramtemple} eight die in Dakshina Kannada.{r_tnm_dk45}" ] ]
+    }, {
+      name: "Since 2000",
+      span: "2000 to 2027",
+      items: [ [ "2002", "faith", "Gujarat", "After a train fire kills 59 Hindu pilgrims at Godhra, riots in Gujarat kill more than 1,000 people, most of them Muslims.{r_godhra_aj}" ], [ "2008", "faith mlr", "Churches under attack", "Mobs in Kandhamal, Odisha, kill at least 39 Christians and destroy 232 churches.{r_mi_kandh16} On September 14, churches and prayer halls in and around Mangalore are attacked.{r_daiji_08}" ], [ "2018", "caste", "Protests, and a murder", "Dalit protests push Parliament to restore the Atrocities Act’s protections,{r_sco_poa} and Pranay Perumalla is murdered for marrying across caste.{r_pranay_tnm}" ], [ "2019", "faith", "The citizenship law", "Parliament fast tracks citizenship for refugees of six religions from three neighbors, but not Muslims.{r_caa_ap} Kerala’s assembly is the first to vote against it.{r_bs_caa_kerala}" ], [ "2022", "caste", "A water pot", "Indra Meghwal, a 9 year old Dalit boy in Rajasthan, dies after his teacher beats him, allegedly for drinking from the teacher’s water pot.{r_jalore_scroll}" ], [ "2024", "faith", "The Ram temple", "Prime Minister Narendra Modi opens a Hindu temple in Ayodhya on the site of the mosque torn down in 1992.{r_aj_ramtemple}" ], [ "2024", "faith mlr", "A school in Mangaluru", "Protests led by two BJP MLAs push a Catholic school in Mangaluru to remove a teacher.{r_south1_gerosa}" ], [ "2027", "caste", "Every caste, counted", "Census 2027 counts every caste for the first time since 1931.{r_census27}" ] ]
+    } ];
+    var shown = 0;
+    var eras = E.map(function(e) {
+      var items = e.items.filter(function(it) {
+        return f === "all" || it[1].split(" ").indexOf(f) >= 0;
+      }).map(function(it) {
+        var tr = it[1].split(" ");
+        return {
+          year: it[0],
+          title: it[2],
+          text: segs(it[3]),
+          dot: "tdot k-" + (f !== "all" ? f : tr[0]),
+          chips: tr.map(function(k) {
+            return {
+              label: TR[k],
+              dot: "fdot k-" + k
+            };
+          })
+        };
+      });
+      shown += items.length;
+      return {
+        name: e.name,
+        span: e.span,
+        has: items.length > 0,
+        items: items
+      };
+    });
+    var F = [ [ "all", "All" ], [ "caste", "Caste" ], [ "faith", "Religion" ], [ "mlr", "Mangalore" ] ];
+    return {
+      eras: eras,
+      count: shown + " events",
+      filters: F.map(function(x) {
+        var on = x[0] === f;
+        return {
+          label: x[1],
+          dot: "fdot k-" + x[0],
+          on: on,
+          cls: "fb" + (on ? " on" : ""),
+          pick: function() {
+            self.setState({
+              f: x[0]
+            });
+          }
+        };
+      })
+    };
+  }
+  componentDidMount() {
+    var self = this;
+    var arm = function() {
+      if (self._dead || self._io) {
+        return true;
+      }
+      if (typeof IntersectionObserver === "undefined" || typeof document === "undefined") {
+        return true;
+      }
+      var els = document.querySelectorAll("[data-step]");
+      if (!els.length) {
+        return false;
+      }
+      self._io = new IntersectionObserver(function(es) {
+        es.forEach(function(e) {
+          if (!e.isIntersecting) {
+            return;
+          }
+          var g = e.target.getAttribute("data-g");
+          var v = e.target.getAttribute("data-step");
+          if (g && v !== null && (!self.state || self.state[g] !== v)) {
+            var o2 = {};
+            o2[g] = v;
+            self.setState(o2);
+          }
+        });
+      }, {
+        rootMargin: "-45% 0px -45% 0px"
+      });
+      for (var i = 0; i < els.length; i++) {
+        self._io.observe(els[i]);
+      }
+      return true;
+    };
+    try {
+      if (!arm()) {
+        this._armT = setTimeout(function() {
+          try {
+            arm();
+          } catch (e) {}
+        }, 800);
+      }
+    } catch (e) {}
+  }
+  componentWillUnmount() {
+    this._dead = true;
+    if (this._io) {
+      this._io.disconnect();
+    }
+    if (this._armT) {
+      clearTimeout(this._armT);
+    }
+    if (this.cleanup) {
+      this.cleanup();
+    }
+  }
+}
+View.reveal = [".blk .in > :is(h3,.lede,.body,.src,.bars,.bars-h,.srch,.row,.callout,.side2,.pside,.yt-box,.yt-photo,.fams,.qs,.qlist,.steps,.big,.gl,.srcl,.vtog,.fbar,.tabs,.kinds,.chipsf,.score,.qwrap,.hund,.pyr-wrap,.ladder,.readout,.chains,.vtl,.cards,.panel,.vs,.vs2,.gap2,.chart)", ".blk .in > h2.disp", ".blk .in > .pq", ".blk :is(.grid2,.grid3,.stats,.know,.labels,.vj,.xgrid,.gcards,.ideas,.tiles,.people,.reads,.how,.next2,.caa-g,.fam3,.endg,.secs,.hstats2,.mgrid) > *", ".blk .bf", ".blk .stat", ".pbreak img", ".blk .tl > .ti", ".blk .era-h"];
+View.start(Component);
+</script>
+</head>
+<body>
+</body>
+</html>
